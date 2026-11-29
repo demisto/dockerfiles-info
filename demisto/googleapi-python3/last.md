@@ -1,9 +1,9 @@
-# `demisto/googleapi-python3:1.0.0.14846051`
+# `demisto/googleapi-python3:1.0.0.15242789`
 
 ## Docker Metadata
-- Image Size: 85.16 MB
-- Image ID: `sha256:bebc28489b4934e8bd1cac54818fc4eab875f8a97fe842fdce0984e90722a8de`
-- Created: `2026-11-17T13:26:56.355856866Z`
+- Image Size: 91.73 MB
+- Image ID: `sha256:20b6154861010d102f673a80c89180b818b5dfc2fe69aa3b149f0ea893dd4d03`
+- Created: `2026-11-29T01:11:40.739565328Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/googleapi-python3:1.0.0.14846051`
+  - `DOCKER_IMAGE=demisto/googleapi-python3:1.0.0.15242789`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:cad0282858bb048c318b54aabee8fc1a75035251`
-  - `org.opencontainers.image.version:1.0.0.14846051`
-  - `panw.builtby.pipeline:14849094`
+  - `org.opencontainers.image.revision:9a96bdce68f6f4266dd321e36732f36a9638f014`
+  - `org.opencontainers.image.version:1.0.0.15242789`
+  - `panw.builtby.pipeline:15243231`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -53,7 +53,7 @@ No trust data is available
 ### `certifi`
 
 * Summary: Python package for providing Mozilla's CA Bundle.
-* Version: 2026.10.23
+* Version: 2026.11.20
 * Pypi: https://pypi.org/project/certifi/
 * Homepage: https://github.com/certifi/python-certifi
 * Author: Kenneth Reitz me@kennethreitz.com
@@ -70,7 +70,7 @@ No trust data is available
 ### `charset-normalizer`
 
 * Summary: The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.
-* Version: 3.5.2
+* Version: 3.5.3
 * Pypi: https://pypi.org/project/charset-normalizer/
 * Homepage: None
 * Author: "Ahmed R. TAHRI" <tahri.ahmed@proton.me>
@@ -139,7 +139,7 @@ No trust data is available
 ### `google-auth`
 
 * Summary: Google Authentication Library
-* Version: 2.62.2
+* Version: 2.63.1
 * Pypi: https://pypi.org/project/google-auth/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth
 * Author: Google Cloud Platform googleapis-packages@google.com
@@ -166,7 +166,7 @@ No trust data is available
 ### `google-cloud-storage`
 
 * Summary: Google Cloud Storage API client library
-* Version: 3.17.1
+* Version: 3.17.2
 * Pypi: https://pypi.org/project/google-cloud-storage/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-storage
 * Author: Google LLC googleapis-packages@google.com
@@ -521,8 +521,8 @@ No trust data is available
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u4
-* libc6:amd64	2.41-12+deb13u4
+* libc-bin	2.41-12+deb13u5
+* libc6:amd64	2.41-12+deb13u5
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt1:amd64	1:4.4.38-1

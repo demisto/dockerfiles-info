@@ -1,9 +1,9 @@
-# `demisto/media-analysis:1.0.0.15090810`
+# `demisto/media-analysis:1.0.0.15242789`
 
 ## Docker Metadata
 - Image Size: 1133.37 MB
-- Image ID: `sha256:995e9a1be42e34fe6ea420f38c1fcc1ffd9f671be2b272425ffb3c11cfac637e`
-- Created: `2026-11-24T11:05:06.438401851Z`
+- Image ID: `sha256:4ece09a35f7abfd58c4d511d8df2fd12dc094208cea83ce052e0dfd2e9488534`
+- Created: `2026-11-29T01:13:40.695435606Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.15090810`
+  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.15242789`
   - `PYTHONUNBUFFERED=1`
   - `PIP_NO_CACHE_DIR=1`
   - `EASYOCR_MODULE_PATH=/root/.EasyOCR`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:66098b37353a238c059001e4994689ffa054aa40`
-  - `org.opencontainers.image.version:1.0.0.15090810`
-  - `panw.builtby.pipeline:15095088`
+  - `org.opencontainers.image.revision:9a96bdce68f6f4266dd321e36732f36a9638f014`
+  - `org.opencontainers.image.version:1.0.0.15242789`
+  - `panw.builtby.pipeline:15243230`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -517,7 +517,7 @@ No trust data is available
 ### `yt-dlp`
 
 * Summary: A feature-rich command-line audio/video downloader
-* Version: 2026.10.26
+* Version: 2026.11.23
 * Pypi: https://pypi.org/project/yt-dlp/
 * Homepage: None
 * Author: pukkandan <pukkandan.ytdlp@gmail.com>

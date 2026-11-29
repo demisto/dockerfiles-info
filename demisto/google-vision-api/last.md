@@ -1,9 +1,9 @@
-# `demisto/google-vision-api:1.0.0.15064473`
+# `demisto/google-vision-api:1.0.0.15242789`
 
 ## Docker Metadata
-- Image Size: 134.75 MB
-- Image ID: `sha256:b4a2881f85657c45a90c04b485746d935cbdbc6ca4a2804065bfaec2d512c015`
-- Created: `2026-11-23T15:44:29.413962838Z`
+- Image Size: 134.76 MB
+- Image ID: `sha256:5a6cb89b83f3af468fde3ce0a0784c9a2d8f3f2b4764b7ca783e0b7168330071`
+- Created: `2026-11-29T01:12:31.691826821Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/google-vision-api:1.0.0.15064473`
+  - `DOCKER_IMAGE=demisto/google-vision-api:1.0.0.15242789`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:c1358129579e5d002dcff6d74ef7bf4494039374`
-  - `org.opencontainers.image.version:1.0.0.15064473`
-  - `panw.builtby.pipeline:15065104`
+  - `org.opencontainers.image.revision:9a96bdce68f6f4266dd321e36732f36a9638f014`
+  - `org.opencontainers.image.version:1.0.0.15242789`
+  - `panw.builtby.pipeline:15243228`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -306,7 +306,7 @@ No trust data is available
 ### `grpcio`
 
 * Summary: HTTP/2-based RPC framework
-* Version: 1.85.3
+* Version: 1.85.4
 * Pypi: https://pypi.org/project/grpcio/
 * Homepage: None
 * Author: The gRPC Authors <grpc-io@googlegroups.com>
