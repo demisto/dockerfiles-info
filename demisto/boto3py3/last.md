@@ -1,9 +1,9 @@
-# `demisto/boto3py3:1.0.0.15242789`
+# `demisto/boto3py3:1.0.0.15317596`
 
 ## Docker Metadata
-- Image Size: 76.18 MB
-- Image ID: `sha256:abcf7f148082397acec07f6f43dbdc337b6aa0c6a5c28bfd0dc1c45784e6a806`
-- Created: `2026-11-29T01:11:31.710721635Z`
+- Image Size: 76.46 MB
+- Image ID: `sha256:0c4edc3a6a705adafbab54b1a169ea3d080ff4a6541aae7268b305626a498b0f`
+- Created: `2026-11-30T16:05:41.333143038Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/boto3py3:1.0.0.15242789`
+  - `DOCKER_IMAGE=demisto/boto3py3:1.0.0.15317596`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:9a96bdce68f6f4266dd321e36732f36a9638f014`
-  - `org.opencontainers.image.version:1.0.0.15242789`
-  - `panw.builtby.pipeline:15243227`
+  - `org.opencontainers.image.revision:5f8aac3e001da1dd9a72ad57529a4d332f238a53`
+  - `org.opencontainers.image.version:1.0.0.15317596`
+  - `panw.builtby.pipeline:15318897`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -58,7 +58,7 @@ No trust data is available
 ### `boto3`
 
 * Summary: The AWS SDK for Python (Boto3)
-* Version: 1.44.10
+* Version: 1.44.12
 * Pypi: https://pypi.org/project/boto3/
 * Homepage: https://github.com/boto/boto3
 * Author: Amazon Web Services
@@ -67,7 +67,7 @@ No trust data is available
 ### `botocore`
 
 * Summary: Low-level, data-driven core of boto 3.
-* Version: 1.44.12
+* Version: 1.44.15
 * Pypi: https://pypi.org/project/botocore/
 * Homepage: https://github.com/boto/botocore
 * Author: Amazon Web Services

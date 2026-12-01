@@ -1,9 +1,9 @@
-# `demisto/threatzone-sdk:1.2.0.15064473`
+# `demisto/threatzone-sdk:1.3.0.15317596`
 
 ## Docker Metadata
-- Image Size: 41.79 MB
-- Image ID: `sha256:07419762167e33694166919275d803c7f5589f21d009bba755c507a8dd0980fb`
-- Created: `2026-11-23T15:43:28.034331017Z`
+- Image Size: 42.02 MB
+- Image ID: `sha256:3c9cc3137869723f6ab404541a952cf3bacf8ecda75c2ee813e1ac9dbf5b04ce`
+- Created: `2026-11-30T16:05:13.063748326Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/threatzone-sdk:1.2.0.15064473`
+  - `DOCKER_IMAGE=demisto/threatzone-sdk:1.3.0.15317596`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:c1358129579e5d002dcff6d74ef7bf4494039374`
-  - `org.opencontainers.image.version:1.2.0.15064473`
-  - `panw.builtby.pipeline:15065100`
+  - `org.opencontainers.image.revision:5f8aac3e001da1dd9a72ad57529a4d332f238a53`
+  - `org.opencontainers.image.version:1.3.0.15317596`
+  - `panw.builtby.pipeline:15318900`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -137,7 +137,7 @@ No trust data is available
 ### `httpx`
 
 * Summary: The next generation HTTP client.
-* Version: 0.28.1
+* Version: 0.29.0
 * Pypi: https://pypi.org/project/httpx/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>
@@ -282,7 +282,7 @@ No trust data is available
 ### `threatzone`
 
 * Summary: Python SDK for the Threat.Zone malware analysis platform
-* Version: 1.2.0
+* Version: 1.3.0
 * Pypi: https://pypi.org/project/threatzone/
 * Homepage: None
 * Author: Malwation <info@malwation.com>

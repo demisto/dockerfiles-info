@@ -1,9 +1,9 @@
-# `demisto/genericsql:1.2.0.14990175`
+# `demisto/genericsql:1.2.0.15317596`
 
 ## Docker Metadata
-- Image Size: 313.23 MB
-- Image ID: `sha256:bbada9f65c3d29da1faab00b2b1120ac2b5e63cc6e51711b18e629590e7a4af8`
-- Created: `2026-11-22T01:05:37.684165306Z`
+- Image Size: 313.02 MB
+- Image ID: `sha256:e5f0c5c43835e552ff9df4498b1975c4e5d853ff22b959bca6d8dddde6b87bb4`
+- Created: `2026-11-30T16:05:38.779225046Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/genericsql:1.2.0.14990175`
+  - `DOCKER_IMAGE=demisto/genericsql:1.2.0.15317596`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:b2f98cace2215bba000f357b3e3d0a48a89df591`
-  - `org.opencontainers.image.version:1.2.0.14990175`
-  - `panw.builtby.pipeline:14990603`
+  - `org.opencontainers.image.revision:5f8aac3e001da1dd9a72ad57529a4d332f238a53`
+  - `org.opencontainers.image.version:1.2.0.15317596`
+  - `panw.builtby.pipeline:15318896`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -191,7 +191,7 @@ No trust data is available
 ### `oracledb`
 
 * Summary: Python interface to Oracle Database
-* Version: 26.1.0
+* Version: 26.2.0
 * Pypi: https://pypi.org/project/oracledb/
 * Homepage: None
 * Author: Anthony Tuininga <anthony.tuininga@oracle.com>
@@ -243,7 +243,7 @@ No trust data is available
 
 ### `pycryptodome`
 
-* Summary: Cryptographic library for Python
+* Summary: Self-contained cryptographic library for Python, classical and post-quantum
 * Version: 4.5.0
 * Pypi: https://pypi.org/project/pycryptodome/
 * Homepage: None
@@ -484,13 +484,13 @@ No trust data is available
 * libgnutls30t64:amd64	3.8.9-3+deb13u4
 * libgpg-error-l10n	1.51-4
 * libgpg-error0:amd64	1.51-4
-* libgssapi-krb5-2:amd64	1.21.3-5+deb13u1
+* libgssapi-krb5-2:amd64	1.21.3-5+deb13u2
 * libhogweed6t64:amd64	3.10.1-1
 * libidn2-0:amd64	2.3.8-2
-* libk5crypto3:amd64	1.21.3-5+deb13u1
+* libk5crypto3:amd64	1.21.3-5+deb13u2
 * libkeyutils1:amd64	1.6.3-6
-* libkrb5-3:amd64	1.21.3-5+deb13u1
-* libkrb5support0:amd64	1.21.3-5+deb13u1
+* libkrb5-3:amd64	1.21.3-5+deb13u2
+* libkrb5support0:amd64	1.21.3-5+deb13u2
 * libksba8:amd64	1.6.7-2+b1
 * liblastlog2-2:amd64	2.41.5-0+deb13u1
 * libldap2:amd64	2.6.10+dfsg-1
@@ -535,12 +535,12 @@ No trust data is available
 * libuuid1:amd64	2.41.5-0+deb13u1
 * libxxhash0:amd64	0.8.3-2
 * libzstd1:amd64	1.5.7+dfsg-1
-* linux-libc-dev	6.12.117-1
+* linux-libc-dev	6.12.118-1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
 * login.defs	1:4.17.4-2
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
-* msodbcsql18	18.7.1.1-1
+* msodbcsql18	18.7.2.1-1
 * ncurses-base	6.5+20250216-2
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5

@@ -1,9 +1,9 @@
-# `demisto/google-vision-api:1.0.0.15242789`
+# `demisto/google-vision-api:1.0.0.15317596`
 
 ## Docker Metadata
-- Image Size: 134.76 MB
-- Image ID: `sha256:5a6cb89b83f3af468fde3ce0a0784c9a2d8f3f2b4764b7ca783e0b7168330071`
-- Created: `2026-11-29T01:12:31.691826821Z`
+- Image Size: 134.73 MB
+- Image ID: `sha256:2ec50871544af310affbea155663c4cf311980178d8d7f0c48a0c837be2dcb94`
+- Created: `2026-11-30T16:05:34.667035132Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/google-vision-api:1.0.0.15242789`
+  - `DOCKER_IMAGE=demisto/google-vision-api:1.0.0.15317596`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:9a96bdce68f6f4266dd321e36732f36a9638f014`
-  - `org.opencontainers.image.version:1.0.0.15242789`
-  - `panw.builtby.pipeline:15243228`
+  - `org.opencontainers.image.revision:5f8aac3e001da1dd9a72ad57529a4d332f238a53`
+  - `org.opencontainers.image.version:1.0.0.15317596`
+  - `panw.builtby.pipeline:15318899`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -62,7 +62,7 @@ No trust data is available
 ### `cachetools`
 
 * Summary: Extensible memoizing collections and decorators
-* Version: 8.0.2
+* Version: 8.0.3
 * Pypi: https://pypi.org/project/cachetools/
 * Homepage: None
 * Author: Thomas Kemmer <tkemmer@computer.org>

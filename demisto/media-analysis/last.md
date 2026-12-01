@@ -1,9 +1,9 @@
-# `demisto/media-analysis:1.0.0.15242789`
+# `demisto/media-analysis:1.0.0.15317596`
 
 ## Docker Metadata
-- Image Size: 1133.37 MB
-- Image ID: `sha256:4ece09a35f7abfd58c4d511d8df2fd12dc094208cea83ce052e0dfd2e9488534`
-- Created: `2026-11-29T01:13:40.695435606Z`
+- Image Size: 1133.43 MB
+- Image ID: `sha256:b5c4238d449d6a3db4eb381081e961ba23e44498b506c3419d1e2b13befb86cd`
+- Created: `2026-11-30T16:08:48.408067315Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.15242789`
+  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.15317596`
   - `PYTHONUNBUFFERED=1`
   - `PIP_NO_CACHE_DIR=1`
   - `EASYOCR_MODULE_PATH=/root/.EasyOCR`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:9a96bdce68f6f4266dd321e36732f36a9638f014`
-  - `org.opencontainers.image.version:1.0.0.15242789`
-  - `panw.builtby.pipeline:15243230`
+  - `org.opencontainers.image.revision:5f8aac3e001da1dd9a72ad57529a4d332f238a53`
+  - `org.opencontainers.image.version:1.0.0.15317596`
+  - `panw.builtby.pipeline:15318895`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -354,7 +354,7 @@ No trust data is available
 ### `reportlab`
 
 * Summary: The Reportlab Toolkit
-* Version: 5.1.0
+* Version: 5.1.2
 * Pypi: https://pypi.org/project/reportlab/
 * Homepage: https://www.reportlab.com/
 * Author: Andy Robinson, Robin Becker, the ReportLab team and the community reportlab-users@lists2.reportlab.com
