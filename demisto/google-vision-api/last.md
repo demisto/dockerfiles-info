@@ -1,9 +1,9 @@
-# `demisto/google-vision-api:1.0.0.15317596`
+# `demisto/google-vision-api:1.0.0.15459708`
 
 ## Docker Metadata
-- Image Size: 134.73 MB
-- Image ID: `sha256:2ec50871544af310affbea155663c4cf311980178d8d7f0c48a0c837be2dcb94`
-- Created: `2026-11-30T16:05:34.667035132Z`
+- Image Size: 134.78 MB
+- Image ID: `sha256:81cbe1d76eb97762993e640a6e6937dd34161f6ce6d8235dc8be2401d180d6a7`
+- Created: `2026-12-03T17:17:48.681011553Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/google-vision-api:1.0.0.15317596`
+  - `DOCKER_IMAGE=demisto/google-vision-api:1.0.0.15459708`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5f8aac3e001da1dd9a72ad57529a4d332f238a53`
-  - `org.opencontainers.image.version:1.0.0.15317596`
-  - `panw.builtby.pipeline:15318899`
+  - `org.opencontainers.image.revision:4f66ef7ef22bdb2faf99e34cb075d933bfccb070`
+  - `org.opencontainers.image.version:1.0.0.15459708`
+  - `panw.builtby.pipeline:15460145`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -265,7 +265,7 @@ No trust data is available
 * Summary: A python wrapper of the C library 'Google CRC32C'
 * Version: 1.9.0
 * Pypi: https://pypi.org/project/google-crc32c/
-* Homepage: https://github.com/googleapis/python-crc32c
+* Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-crc32c
 * Author: Google LLC googleapis-packages@google.com
 * License :: BSD 3-Clause License
 
@@ -306,7 +306,7 @@ No trust data is available
 ### `grpcio`
 
 * Summary: HTTP/2-based RPC framework
-* Version: 1.85.4
+* Version: 1.86.0
 * Pypi: https://pypi.org/project/grpcio/
 * Homepage: None
 * Author: The gRPC Authors <grpc-io@googlegroups.com>
