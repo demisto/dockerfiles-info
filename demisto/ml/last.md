@@ -1,9 +1,9 @@
-# `demisto/ml:1.0.0.14942575`
+# `demisto/ml:1.0.0.15586092`
 
 ## Docker Metadata
-- Image Size: 1056.49 MB
-- Image ID: `sha256:1dc7e2f0dc0ac7fda320afe4566d352bd2bb664b4daac8a2ea6b565a1bc5201b`
-- Created: `2026-11-19T16:01:26.759905397Z`
+- Image Size: 1060.08 MB
+- Image ID: `sha256:81788933212b8feeb665d081c95e98e56b179ef0337ce0154823a65a4ecacc6e`
+- Created: `2026-12-07T21:30:21.823440196Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/ml:1.0.0.14942575`
+  - `DOCKER_IMAGE=demisto/ml:1.0.0.15586092`
   - `HF_HOME=/ml/.cache`
   - `NLTK_DATA=/ml/nltk_data`
   - `MPLCONFIGDIR=/ml/matplotlib`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:33ba3a90bd1532bf06b5b941884b05566da6d42d`
-  - `org.opencontainers.image.version:1.0.0.14942575`
-  - `panw.builtby.pipeline:14943819`
+  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
+  - `org.opencontainers.image.version:1.0.0.15586092`
+  - `panw.builtby.pipeline:15587049`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -31,7 +31,7 @@
   - `VERSION_ID="13"`
   - `VERSION="13 (trixie)"`
   - `VERSION_CODENAME=trixie`
-  - `DEBIAN_VERSION_FULL=13.7`
+  - `DEBIAN_VERSION_FULL=13.8`
   - `ID=debian`
   - `HOME_URL="https://www.debian.org/"`
   - `SUPPORT_URL="https://www.debian.org/support"`
@@ -517,7 +517,7 @@ No trust data is available
 ### `onnx`
 
 * Summary: Open Neural Network Exchange
-* Version: 1.22.0
+* Version: 1.23.2
 * Pypi: https://pypi.org/project/onnx/
 * Homepage: None
 * Author: ONNX Contributors <onnx-technical-discuss@lists.lfaidata.foundation>
@@ -604,7 +604,7 @@ No trust data is available
 
 ### `pycryptodome`
 
-* Summary: Cryptographic library for Python
+* Summary: Self-contained cryptographic library for Python, classical and post-quantum
 * Version: 3.23.0
 * Pypi: https://pypi.org/project/pycryptodome/
 * Homepage: None
@@ -1009,7 +1009,7 @@ No trust data is available
 
 * adduser	3.152
 * apt	3.0.4
-* base-files	13.8+deb13u7
+* base-files	13.8+deb13u8
 * base-passwd	3.6.7
 * bash	5.2.37-2+b10
 * bsdutils	1:2.41.5-0+deb13u1
@@ -1035,8 +1035,8 @@ No trust data is available
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u4
-* libc6:amd64	2.41-12+deb13u4
+* libc-bin	2.41-12+deb13u5
+* libc6:amd64	2.41-12+deb13u5
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt1:amd64	1:4.4.38-1
@@ -1071,7 +1071,7 @@ No trust data is available
 * libsepol2:amd64	3.8.1-1
 * libsmartcols1:amd64	2.41.5-0+deb13u1
 * libsqlite3-0:amd64	3.46.1-7+deb13u2
-* libssl3t64:amd64	3.5.7-1~deb13u3
+* libssl3t64:amd64	3.5.10-1~deb13u1
 * libstdc++6:amd64	14.2.0-19
 * libsystemd0:amd64	257.13-1~deb13u1
 * libtinfo6:amd64	6.5+20250216-2
@@ -1079,17 +1079,17 @@ No trust data is available
 * libunistring5:amd64	1.3-2
 * libuuid1:amd64	2.41.5-0+deb13u1
 * libxxhash0:amd64	0.8.3-2
-* libzstd1:amd64	1.5.7+dfsg-1
+* libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2
+* login.defs	1:4.17.4-2+deb13u1
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
 * ncurses-base	6.5+20250216-2
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5
-* openssl	3.5.7-1~deb13u3
-* openssl-provider-legacy	3.5.7-1~deb13u3
-* passwd	1:4.17.4-2
+* openssl	3.5.10-1~deb13u1
+* openssl-provider-legacy	3.5.10-1~deb13u1
+* passwd	1:4.17.4-2+deb13u1
 * perl	5.40.1-6+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * perl-modules-5.40	5.40.1-6+deb13u1

@@ -1,9 +1,9 @@
-# `demisto/btfl-soup:1.0.1.15071973`
+# `demisto/btfl-soup:1.0.1.15586092`
 
 ## Docker Metadata
-- Image Size: 43.92 MB
-- Image ID: `sha256:330a1b2e0c633bc3a086991d6259f195ad1c8dd255151aacb75b589d8d0cc70e`
-- Created: `2026-11-23T18:37:14.811526526Z`
+- Image Size: 44.81 MB
+- Image ID: `sha256:f1df960100f55f6ccda22ebb80d550acb9a8ff457d3bdc24ef5a7b4e5e77316c`
+- Created: `2026-12-07T21:27:07.975165002Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/btfl-soup:1.0.1.15071973`
+  - `DOCKER_IMAGE=demisto/btfl-soup:1.0.1.15586092`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:a8ff78edfd1195a3044f95cdfc7b941ade8f3d79`
-  - `org.opencontainers.image.version:1.0.1.15071973`
-  - `panw.builtby.pipeline:15072852`
+  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
+  - `org.opencontainers.image.version:1.0.1.15586092`
+  - `panw.builtby.pipeline:15587042`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -215,7 +215,7 @@ No trust data is available
 ### `pycryptodome`
 
 * Summary: Self-contained cryptographic library for Python, classical and post-quantum
-* Version: 4.4.0
+* Version: 4.7.0
 * Pypi: https://pypi.org/project/pycryptodome/
 * Homepage: None
 * Author: Helder Eijs <helderijs@gmail.com>

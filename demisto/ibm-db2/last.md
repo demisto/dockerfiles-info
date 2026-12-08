@@ -1,9 +1,9 @@
-# `demisto/ibm-db2:1.0.0.15090810`
+# `demisto/ibm-db2:1.0.0.15586092`
 
 ## Docker Metadata
-- Image Size: 116.24 MB
-- Image ID: `sha256:4d891cb19faaed399a7f3011357d5d7a925cdc6b74916095739d8cf457974074`
-- Created: `2026-11-24T11:02:04.415403758Z`
+- Image Size: 116.40 MB
+- Image ID: `sha256:be8b2a05b4617364b30b0535c380ce5e1cc75bd4f05dd25607328b938ed62e7b`
+- Created: `2026-12-07T21:26:12.032414059Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/ibm-db2:1.0.0.15090810`
+  - `DOCKER_IMAGE=demisto/ibm-db2:1.0.0.15586092`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:66098b37353a238c059001e4994689ffa054aa40`
-  - `org.opencontainers.image.version:1.0.0.15090810`
-  - `panw.builtby.pipeline:15095098`
+  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
+  - `org.opencontainers.image.version:1.0.0.15586092`
+  - `panw.builtby.pipeline:15587046`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -132,7 +132,7 @@ No trust data is available
 ### `ibm_db`
 
 * Summary: Python DBI driver for DB2 (LUW, zOS, i5)
-* Version: 3.3.0
+* Version: 3.4.0
 * Pypi: https://pypi.org/project/ibm-db/
 * Homepage: http://pypi.python.org/pypi/ibm_db/
 * Author: IBM Application Development Team earamma.kanasavi@ibm.com

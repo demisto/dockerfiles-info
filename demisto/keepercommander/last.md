@@ -1,9 +1,9 @@
-# `demisto/keepercommander:1.0.0.15064473`
+# `demisto/keepercommander:1.0.0.15577199`
 
 ## Docker Metadata
-- Image Size: 121.69 MB
-- Image ID: `sha256:85c453e5a4e00d7fb143edeca2aedaef176adf316c3e4a8e7e00d3c31615549c`
-- Created: `2026-11-23T15:43:35.954394711Z`
+- Image Size: 123.91 MB
+- Image ID: `sha256:b4e54937d034b61f96e0326d49fb8a35d698dff6d280da0c3ddc5eab051e3dc6`
+- Created: `2026-12-07T16:31:32.36410514Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/keepercommander:1.0.0.15064473`
+  - `DOCKER_IMAGE=demisto/keepercommander:1.0.0.15577199`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:c1358129579e5d002dcff6d74ef7bf4494039374`
-  - `org.opencontainers.image.version:1.0.0.15064473`
-  - `panw.builtby.pipeline:15065098`
+  - `org.opencontainers.image.revision:7006ffe16524b321830877dab4b68f0d7bb32ec8`
+  - `org.opencontainers.image.version:1.0.0.15577199`
+  - `panw.builtby.pipeline:15579681`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -70,11 +70,11 @@ No trust data is available
 ### `bcrypt`
 
 * Summary: Modern password hashing for your software and your servers
-* Version: 5.0.0
+* Version: 5.1.0
 * Pypi: https://pypi.org/project/bcrypt/
 * Homepage: None
 * Author: The Python Cryptographic Authority developers <cryptography-dev@python.org>
-* License :: OSI Approved :: Apache Software License
+* License: Apache-2.0
 
 ### `blinker`
 
@@ -131,7 +131,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -199,7 +199,7 @@ No trust data is available
 ### `fonttools`
 
 * Summary: Tools to manipulate font files
-* Version: 4.68.0
+* Version: 4.69.1
 * Pypi: https://pypi.org/project/fonttools/
 * Homepage: http://github.com/fonttools/fonttools
 * Author: Just van Rossum just@letterror.com
@@ -225,11 +225,10 @@ No trust data is available
 ### `googleapis-common-protos`
 
 * Summary: Common protobufs used in Google APIs
-* Version: 1.75.0
+* Version: 1.76.0
 * Pypi: https://pypi.org/project/googleapis-common-protos/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
-* License: Apache 2.0
 
 ### `h11`
 
@@ -261,7 +260,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.20
+* Version: 3.21
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -337,7 +336,7 @@ No trust data is available
 ### `keeper-secrets-manager-core`
 
 * Summary: Keeper Secrets Manager for Python 3
-* Version: 17.3.0
+* Version: 18.0.0
 * Pypi: https://pypi.org/project/keeper-secrets-manager-core/
 * Homepage: https://github.com/Keeper-Security/secrets-manager
 * Author: Keeper Security sm@keepersecurity.com
@@ -346,7 +345,7 @@ No trust data is available
 ### `keepercommander`
 
 * Summary: Keeper Commander for Python 3
-* Version: 18.1.11
+* Version: 18.1.12
 * Pypi: https://pypi.org/project/keepercommander/
 * Homepage: https://keepersecurity.com/
 * Author: Craig Lurey craig@keepersecurity.com
@@ -442,7 +441,7 @@ No trust data is available
 ### `packaging`
 
 * Summary: Core utilities for Python packages
-* Version: 26.3
+* Version: 26.4
 * Pypi: https://pypi.org/project/packaging/
 * Homepage: None
 * Author: Donald Stufft <donald@stufft.io>
@@ -467,7 +466,7 @@ No trust data is available
 ### `platformdirs`
 
 * Summary: A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`.
-* Version: 4.14.8
+* Version: 4.14.9
 * Pypi: https://pypi.org/project/platformdirs/
 * Homepage: None
 * Author: None
@@ -484,7 +483,7 @@ No trust data is available
 ### `protobuf`
 
 * Summary: None
-* Version: 5.29.6
+* Version: 6.33.6
 * Pypi: https://pypi.org/project/protobuf/
 * Homepage: https://developers.google.com/protocol-buffers/
 * Author: protobuf@googlegroups.com protobuf@googlegroups.com
@@ -544,7 +543,7 @@ No trust data is available
 ### `pyngrok`
 
 * Summary: The complete ngrok agent for Python: programmatic tunnels for ingress, inspection, webhooks, demos, and APIs
-* Version: 9.1.4
+* Version: 9.1.5
 * Pypi: https://pypi.org/project/pyngrok/
 * Homepage: None
 * Author: Alex Laird <contact@alexlaird.com>
@@ -732,7 +731,7 @@ No trust data is available
 ### `wcwidth`
 
 * Summary: Measures the displayed width of unicode strings in a terminal
-* Version: 0.9.5
+* Version: 0.9.6
 * Pypi: https://pypi.org/project/wcwidth/
 * Homepage: None
 * Author: Jeff Quast <contact@jeffquast.com>

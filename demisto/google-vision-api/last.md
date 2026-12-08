@@ -1,9 +1,9 @@
-# `demisto/google-vision-api:1.0.0.15459708`
+# `demisto/google-vision-api:1.0.0.15586092`
 
 ## Docker Metadata
-- Image Size: 134.78 MB
-- Image ID: `sha256:81cbe1d76eb97762993e640a6e6937dd34161f6ce6d8235dc8be2401d180d6a7`
-- Created: `2026-12-03T17:17:48.681011553Z`
+- Image Size: 136.14 MB
+- Image ID: `sha256:273899a3f27ebf7338aeeeefe2a92bda04bd1af68e97c87310a34d7a790d1797`
+- Created: `2026-12-07T21:27:12.848063362Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/google-vision-api:1.0.0.15459708`
+  - `DOCKER_IMAGE=demisto/google-vision-api:1.0.0.15586092`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:4f66ef7ef22bdb2faf99e34cb075d933bfccb070`
-  - `org.opencontainers.image.version:1.0.0.15459708`
-  - `panw.builtby.pipeline:15460145`
+  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
+  - `org.opencontainers.image.version:1.0.0.15586092`
+  - `panw.builtby.pipeline:15587051`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -62,7 +62,7 @@ No trust data is available
 ### `cachetools`
 
 * Summary: Extensible memoizing collections and decorators
-* Version: 8.0.3
+* Version: 8.0.5
 * Pypi: https://pypi.org/project/cachetools/
 * Homepage: None
 * Author: Thomas Kemmer <tkemmer@computer.org>
@@ -104,7 +104,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -164,7 +164,7 @@ No trust data is available
 ### `google-api-core`
 
 * Summary: Google API client core library
-* Version: 2.44.0
+* Version: 2.45.0
 * Pypi: https://pypi.org/project/google-api-core/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
@@ -173,7 +173,7 @@ No trust data is available
 ### `google-api-python-client`
 
 * Summary: Google API Client Library for Python
-* Version: 2.202.0
+* Version: 2.203.0
 * Pypi: https://pypi.org/project/google-api-python-client/
 * Homepage: https://github.com/googleapis/google-api-python-client/
 * Author: Google LLC googleapis-packages@google.com
@@ -182,7 +182,7 @@ No trust data is available
 ### `google-auth`
 
 * Summary: Google Authentication Library
-* Version: 2.63.1
+* Version: 2.63.3
 * Pypi: https://pypi.org/project/google-auth/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth
 * Author: Google Cloud Platform googleapis-packages@google.com
@@ -209,7 +209,7 @@ No trust data is available
 ### `google-cloud-aiplatform`
 
 * Summary: Vertex AI API client library
-* Version: 2.10.0
+* Version: 2.11.0
 * Pypi: https://pypi.org/project/google-cloud-aiplatform/
 * Homepage: https://github.com/googleapis/python-aiplatform
 * Author: Google LLC googleapis-packages@google.com
@@ -218,7 +218,7 @@ No trust data is available
 ### `google-cloud-bigquery`
 
 * Summary: Google BigQuery API client library
-* Version: 3.47.0
+* Version: 3.47.1
 * Pypi: https://pypi.org/project/google-cloud-bigquery/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
@@ -245,7 +245,7 @@ No trust data is available
 ### `google-cloud-storage`
 
 * Summary: Google Cloud Storage API client library
-* Version: 3.17.1
+* Version: 3.17.3
 * Pypi: https://pypi.org/project/google-cloud-storage/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-storage
 * Author: Google LLC googleapis-packages@google.com
@@ -263,7 +263,7 @@ No trust data is available
 ### `google-crc32c`
 
 * Summary: A python wrapper of the C library 'Google CRC32C'
-* Version: 1.9.0
+* Version: 1.9.1
 * Pypi: https://pypi.org/project/google-crc32c/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-crc32c
 * Author: Google LLC googleapis-packages@google.com
@@ -314,7 +314,7 @@ No trust data is available
 ### `grpcio-status`
 
 * Summary: Status proto mapping for gRPC
-* Version: 1.85.3
+* Version: 1.86.0
 * Pypi: https://pypi.org/project/grpcio-status/
 * Homepage: None
 * Author: The gRPC Authors <grpc-io@googlegroups.com>
@@ -349,7 +349,7 @@ No trust data is available
 ### `httpx`
 
 * Summary: The next generation HTTP client.
-* Version: 0.28.1
+* Version: 0.29.0
 * Pypi: https://pypi.org/project/httpx/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>
@@ -358,7 +358,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.20
+* Version: 3.21
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -401,7 +401,7 @@ No trust data is available
 ### `opentelemetry-api`
 
 * Summary: OpenTelemetry Python API
-* Version: 1.45.2
+* Version: 1.46.1
 * Pypi: https://pypi.org/project/opentelemetry-api/
 * Homepage: None
 * Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
@@ -409,7 +409,7 @@ No trust data is available
 ### `packaging`
 
 * Summary: Core utilities for Python packages
-* Version: 26.3
+* Version: 26.4
 * Pypi: https://pypi.org/project/packaging/
 * Homepage: None
 * Author: Donald Stufft <donald@stufft.io>
@@ -503,11 +503,10 @@ No trust data is available
 ### `python-dateutil`
 
 * Summary: Extensions to the standard Python datetime module
-* Version: 2.9.0.post0
+* Version: 4.0.0
 * Pypi: https://pypi.org/project/python-dateutil/
 * Homepage: None
 * Author: Gustavo Niemeyer <gustavo@niemeyer.net>
-* License: Dual License
 
 ### `pytz`
 
@@ -639,6 +638,15 @@ No trust data is available
 * Pypi: https://pypi.org/project/typing-inspection/
 * Homepage: None
 * Author: Victorien Plot <contact@vctrn.dev>
+
+### `tzdata`
+
+* Summary: Provider of IANA time zone data
+* Version: 2026.6
+* Pypi: https://pypi.org/project/tzdata/
+* Homepage: https://github.com/python/tzdata
+* Author: Python Software Foundation datetime-sig@python.org
+* License: Apache-2.0
 
 ### `tzlocal`
 

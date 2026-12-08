@@ -1,9 +1,9 @@
-# `demisto/office-utils:2.0.0.15090810`
+# `demisto/office-utils:2.0.0.15586092`
 
 ## Docker Metadata
-- Image Size: 391.70 MB
-- Image ID: `sha256:fba653bb80b2aace0d70f89eb33f97bbe872bcc8f50498ab8c8c508413a8e1eb`
-- Created: `2026-11-24T11:04:12.37990275Z`
+- Image Size: 396.68 MB
+- Image ID: `sha256:28e7a280ab4a7efbe69582c7f74775f75b2b666f8bfbfeddbc1ca3e0ad4843be`
+- Created: `2026-12-07T21:28:45.159191135Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/office-utils:2.0.0.15090810`
+  - `DOCKER_IMAGE=demisto/office-utils:2.0.0.15586092`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:66098b37353a238c059001e4994689ffa054aa40`
-  - `org.opencontainers.image.version:2.0.0.15090810`
-  - `panw.builtby.pipeline:15095086`
+  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
+  - `org.opencontainers.image.version:2.0.0.15586092`
+  - `panw.builtby.pipeline:15587043`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -200,7 +200,7 @@ No trust data is available
 ### `pandas`
 
 * Summary: Powerful data structures for data analysis, time series, and statistics
-* Version: 3.1.1
+* Version: 3.1.2
 * Pypi: https://pypi.org/project/pandas/
 * Homepage: None
 * Author: The Pandas Development Team <pandas-dev@python.org>
@@ -414,7 +414,7 @@ No trust data is available
 * fontconfig-config	2.15.0-2.3
 * fonts-dejavu-core	2.37-8
 * fonts-dejavu-mono	2.37-8
-* fonts-opensymbol	4:102.12+LibO25.2.3-2+deb13u12
+* fonts-opensymbol	4:102.12+LibO26.8.3.1-0+deb13u1
 * gcc-14-base:amd64	14.2.0-19
 * gnupg	2.4.7-21+deb13u1
 * gnupg-l10n	2.4.7-21+deb13u1
@@ -501,6 +501,7 @@ No trust data is available
 * libgstreamer-plugins-base1.0-0:amd64	1.26.2-1+deb13u2
 * libgstreamer1.0-0:amd64	1.26.2-2
 * libharfbuzz-icu0:amd64	10.2.0-1+deb13u1
+* libharfbuzz-subset0:amd64	10.2.0-1+deb13u1
 * libharfbuzz0b:amd64	10.2.0-1+deb13u1
 * libhogweed6t64:amd64	3.10.1-1
 * libhunspell-1.7-0:amd64	1.7.2+really1.7.2-10+b4
@@ -526,6 +527,8 @@ No trust data is available
 * liblz4-1:amd64	1.10.0-4
 * liblzma5:amd64	5.8.1-1+deb13u2
 * libmd0:amd64	1.1.0-2+b1
+* libmd4c-html0:amd64	0.5.2-2+b1
+* libmd4c0:amd64	0.5.2-2+b1
 * libmhash2:amd64	0.9.9.9-10
 * libmount1:amd64	2.41.5-0+deb13u1
 * libmspub-0.1-1:amd64	0.1.4-3+b5
@@ -545,8 +548,6 @@ No trust data is available
 * libodfgen-0.1-1:amd64	0.1.8-2+b2
 * libopenjp2-7:amd64	2.5.3-2.1~deb13u2
 * liborc-0.4-0t64:amd64	1:0.4.41-1
-* liborcus-0.18-0:amd64	0.19.2-6+b1
-* liborcus-parser-0.18-0:amd64	0.19.2-6+b1
 * libp11-kit0:amd64	0.25.5-3
 * libpagemaker-0.0-0:amd64	0.0.4-1+b2
 * libpam-modules-bin	1.7.0-5
@@ -569,26 +570,26 @@ No trust data is available
 * librasqal3t64:amd64	0.9.33-2.1+b2
 * librdf0t64:amd64	1.0.17-4+b1
 * libreadline8t64:amd64	8.2-6
-* libreoffice	4:25.2.3-2+deb13u12
-* libreoffice-base	4:25.2.3-2+deb13u12
-* libreoffice-base-core	4:25.2.3-2+deb13u12
-* libreoffice-base-drivers	4:25.2.3-2+deb13u12
-* libreoffice-calc	4:25.2.3-2+deb13u12
-* libreoffice-common	4:25.2.3-2+deb13u12
-* libreoffice-core	4:25.2.3-2+deb13u12
-* libreoffice-draw	4:25.2.3-2+deb13u12
-* libreoffice-impress	4:25.2.3-2+deb13u12
-* libreoffice-math	4:25.2.3-2+deb13u12
-* libreoffice-report-builder-bin	4:25.2.3-2+deb13u12
-* libreoffice-style-colibre	4:25.2.3-2+deb13u12
-* libreoffice-uiconfig-base	4:25.2.3-2+deb13u12
-* libreoffice-uiconfig-calc	4:25.2.3-2+deb13u12
-* libreoffice-uiconfig-common	4:25.2.3-2+deb13u12
-* libreoffice-uiconfig-draw	4:25.2.3-2+deb13u12
-* libreoffice-uiconfig-impress	4:25.2.3-2+deb13u12
-* libreoffice-uiconfig-math	4:25.2.3-2+deb13u12
-* libreoffice-uiconfig-writer	4:25.2.3-2+deb13u12
-* libreoffice-writer	4:25.2.3-2+deb13u12
+* libreoffice	4:26.8.3.1-0+deb13u1
+* libreoffice-base	4:26.8.3.1-0+deb13u1
+* libreoffice-base-core	4:26.8.3.1-0+deb13u1
+* libreoffice-base-drivers	4:26.8.3.1-0+deb13u1
+* libreoffice-calc	4:26.8.3.1-0+deb13u1
+* libreoffice-common	4:26.8.3.1-0+deb13u1
+* libreoffice-core	4:26.8.3.1-0+deb13u1
+* libreoffice-draw	4:26.8.3.1-0+deb13u1
+* libreoffice-impress	4:26.8.3.1-0+deb13u1
+* libreoffice-math	4:26.8.3.1-0+deb13u1
+* libreoffice-report-builder-bin	4:26.8.3.1-0+deb13u1
+* libreoffice-style-colibre	4:26.8.3.1-0+deb13u1
+* libreoffice-uiconfig-base	4:26.8.3.1-0+deb13u1
+* libreoffice-uiconfig-calc	4:26.8.3.1-0+deb13u1
+* libreoffice-uiconfig-common	4:26.8.3.1-0+deb13u1
+* libreoffice-uiconfig-draw	4:26.8.3.1-0+deb13u1
+* libreoffice-uiconfig-impress	4:26.8.3.1-0+deb13u1
+* libreoffice-uiconfig-math	4:26.8.3.1-0+deb13u1
+* libreoffice-uiconfig-writer	4:26.8.3.1-0+deb13u1
+* libreoffice-writer	4:26.8.3.1-0+deb13u1
 * librevenge-0.0-0:amd64	0.0.5-3+b2
 * librtmp1:amd64	2.4+20151223.gitfa8646d.1-2+b5
 * libsasl2-2:amd64	2.1.28+dfsg1-9
@@ -615,11 +616,11 @@ No trust data is available
 * libtinfo6:amd64	6.5+20250216-2
 * libudev1:amd64	257.13-1~deb13u1
 * libunistring5:amd64	1.3-2
-* libuno-cppu3t64	4:25.2.3-2+deb13u12
-* libuno-cppuhelpergcc3-3t64	4:25.2.3-2+deb13u12
-* libuno-purpenvhelpergcc3-3t64	4:25.2.3-2+deb13u12
-* libuno-sal3t64	4:25.2.3-2+deb13u12
-* libuno-salhelpergcc3-3t64	4:25.2.3-2+deb13u12
+* libuno-cppu3t64	4:26.8.3.1-0+deb13u1
+* libuno-cppuhelpergcc3-3t64	4:26.8.3.1-0+deb13u1
+* libuno-purpenvhelpergcc3-3t64	4:26.8.3.1-0+deb13u1
+* libuno-sal3t64	4:26.8.3.1-0+deb13u1
+* libuno-salhelpergcc3-3t64	4:26.8.3.1-0+deb13u1
 * libuuid1:amd64	2.41.5-0+deb13u1
 * libvisio-0.1-1:amd64	0.1.7-1+deb13u1
 * libwebp7:amd64	1.5.0-0.1
@@ -665,7 +666,7 @@ No trust data is available
 * procps	2:4.0.4-9
 * python3	3.13.5-1
 * python3-minimal	3.13.5-1
-* python3-uno	4:25.2.3-2+deb13u12
+* python3-uno	4:26.8.3.1-0+deb13u1
 * python3.13	3.13.5-2+deb13u5
 * python3.13-minimal	3.13.5-2+deb13u5
 * readline-common	8.2-6
@@ -676,8 +677,8 @@ No trust data is available
 * tar	1.35+dfsg-3.1
 * tzdata	2026f-0+deb13u1
 * ucf	3.0052
-* uno-libs-private	4:25.2.3-2+deb13u12
-* ure	4:25.2.3-2+deb13u12
+* uno-libs-private	4:26.8.3.1-0+deb13u1
+* ure	4:26.8.3.1-0+deb13u1
 * util-linux	2.41.5-0+deb13u1
 * x11-common	1:7.7+24+deb13u1
 * zlib1g:amd64	1:1.3.dfsg+really1.3.1-1+deb13u1

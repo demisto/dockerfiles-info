@@ -1,9 +1,9 @@
-# `demisto/media-analysis:1.0.0.15317596`
+# `demisto/media-analysis:1.0.0.15586092`
 
 ## Docker Metadata
-- Image Size: 1133.43 MB
-- Image ID: `sha256:b5c4238d449d6a3db4eb381081e961ba23e44498b506c3419d1e2b13befb86cd`
-- Created: `2026-11-30T16:08:48.408067315Z`
+- Image Size: 1134.61 MB
+- Image ID: `sha256:ca17b61107ed8575f9679a6460f10ec36fe828bd847a56178dcb517e0772f01e`
+- Created: `2026-12-07T21:30:31.905419091Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.15317596`
+  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.15586092`
   - `PYTHONUNBUFFERED=1`
   - `PIP_NO_CACHE_DIR=1`
   - `EASYOCR_MODULE_PATH=/root/.EasyOCR`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5f8aac3e001da1dd9a72ad57529a4d332f238a53`
-  - `org.opencontainers.image.version:1.0.0.15317596`
-  - `panw.builtby.pipeline:15318895`
+  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
+  - `org.opencontainers.image.version:1.0.0.15586092`
+  - `panw.builtby.pipeline:15587039`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -285,7 +285,7 @@ No trust data is available
 ### `playwright`
 
 * Summary: A high-level API to automate web browsers
-* Version: 1.65.2
+* Version: 1.65.3
 * Pypi: https://pypi.org/project/playwright/
 * Homepage: None
 * Author: Microsoft Corporation
@@ -354,7 +354,7 @@ No trust data is available
 ### `reportlab`
 
 * Summary: The Reportlab Toolkit
-* Version: 5.1.2
+* Version: 5.1.3
 * Pypi: https://pypi.org/project/reportlab/
 * Homepage: https://www.reportlab.com/
 * Author: Andy Robinson, Robin Becker, the ReportLab team and the community reportlab-users@lists2.reportlab.com
@@ -539,7 +539,7 @@ No trust data is available
 * debianutils	5.23.2
 * diffutils	1:3.10-4
 * dpkg	1.22.22
-* ffmpeg	7:7.1.5-0+deb13u1
+* ffmpeg	7:7.1.6-0+deb13u1
 * findutils	4.10.0-3
 * fontconfig	2.15.0-2.3
 * fontconfig-config	2.15.0-2.3
@@ -567,11 +567,11 @@ No trust data is available
 * libavahi-common-data:amd64	0.8-16
 * libavahi-common3:amd64	0.8-16
 * libavc1394-0:amd64	0.5.4-5+b2
-* libavcodec61:amd64	7:7.1.5-0+deb13u1
-* libavdevice61:amd64	7:7.1.5-0+deb13u1
-* libavfilter10:amd64	7:7.1.5-0+deb13u1
-* libavformat61:amd64	7:7.1.5-0+deb13u1
-* libavutil59:amd64	7:7.1.5-0+deb13u1
+* libavcodec61:amd64	7:7.1.6-0+deb13u1
+* libavdevice61:amd64	7:7.1.6-0+deb13u1
+* libavfilter10:amd64	7:7.1.6-0+deb13u1
+* libavformat61:amd64	7:7.1.6-0+deb13u1
+* libavutil59:amd64	7:7.1.6-0+deb13u1
 * libblas3:amd64	3.12.1-6
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbluray2:amd64	1:1.3.4-1+b2
@@ -692,7 +692,7 @@ No trust data is available
 * libplacebo349:amd64	7.349.0-3
 * libpng16-16t64:amd64	1.6.48-1+deb13u6
 * libpocketsphinx3:amd64	0.8+5prealpha+1-15+b4
-* libpostproc58:amd64	7:7.1.5-0+deb13u1
+* libpostproc58:amd64	7:7.1.6-0+deb13u1
 * libproc2-0:amd64	2:4.0.4-9
 * libpulse0:amd64	17.0+dfsg1-2+b1
 * librabbitmq4:amd64	0.15.0-1+deb13u2
@@ -730,8 +730,8 @@ No trust data is available
 * libssl3t64:amd64	3.5.9-1~deb13u1
 * libstdc++6:amd64	14.2.0-19
 * libsvtav1enc2:amd64	2.3.0+dfsg-1
-* libswresample5:amd64	7:7.1.5-0+deb13u1
-* libswscale8:amd64	7:7.1.5-0+deb13u1
+* libswresample5:amd64	7:7.1.6-0+deb13u1
+* libswscale8:amd64	7:7.1.6-0+deb13u1
 * libsystemd0:amd64	257.13-1~deb13u1
 * libtasn1-6:amd64	4.20.0-2+deb13u1
 * libthai-data	0.1.29-2

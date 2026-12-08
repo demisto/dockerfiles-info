@@ -1,9 +1,9 @@
-# `demisto/py-tenable:1.0.0.12826098`
+# `demisto/py-tenable:1.0.0.15577199`
 
 ## Docker Metadata
-- Image Size: 42.61 MB
-- Image ID: `sha256:bae480d0a5bde6656d2d17b25096f13e7f6765830768a617f0d6ef1ab122028a`
-- Created: `2026-09-07T10:16:14.662400763Z`
+- Image Size: 43.14 MB
+- Image ID: `sha256:b08ac70eea65d20c055d21b4270f6597d707a055b2d26585494ddb2ea42c2ace`
+- Created: `2026-12-07T16:29:39.710049735Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.14`
   - `PYTHON_SHA256=5c8462af5790baf43a321a1559dbe0db06d1be4300fb85fb53c40060668e548a`
-  - `DOCKER_IMAGE=demisto/py-tenable:1.0.0.12826098`
+  - `DOCKER_IMAGE=demisto/py-tenable:1.0.0.15577199`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:3ebc32256c6e08ab1d1a2e34a4076ef6fa15d2e3`
-  - `org.opencontainers.image.version:1.0.0.12826098`
-  - `panw.builtby.pipeline:12828385`
+  - `org.opencontainers.image.revision:7006ffe16524b321830877dab4b68f0d7bb32ec8`
+  - `org.opencontainers.image.version:1.0.0.15577199`
+  - `panw.builtby.pipeline:15579686`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -32,17 +32,7 @@
 
 ## Docker Trust
 ```
-
-Signatures for demisto/py-tenable:1.0.0.12826098
-
-SIGNED TAG       DIGEST                                                             SIGNERS
-1.0.0.12826098   53c1dfb0c577f7d448d1e69474149304ca6d22ebd629f06401c71e54dbccf87c   (Repo Admin)
-
-Administrative keys for demisto/py-tenable:1.0.0.12826098
-
-  Repository Key:	d19d04340c4af4f9a0f1650b930405a20009b8dcbed6616b4f71db2fc01018b5
-  Root Key:	72e5e33f95f83ad880f15955dc7892d5ba40a29b440f2f61619b2a021866f23a
-
+No trust data is available
 ```
 
 ## `Python Packages`
@@ -104,7 +94,7 @@ Administrative keys for demisto/py-tenable:1.0.0.12826098
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.4.2
+* Version: 1.4.3
 * Pypi: https://pypi.org/project/dateparser/
 * Homepage: None
 * Author: Scrapinghub <opensource@zyte.com>
@@ -134,14 +124,13 @@ Administrative keys for demisto/py-tenable:1.0.0.12826098
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
-* License :: OSI Approved :: MIT License
 
 ### `funcy`
 
 * Summary: A fancy and practical functional tools
-* Version: 2.0
+* Version: 2.1
 * Pypi: https://pypi.org/project/funcy/
-* Homepage: http://github.com/Suor/funcy
+* Homepage: https://github.com/Suor/funcy
 * Author: Alexander Schepanovski suor.web@gmail.com
 * License :: OSI Approved :: BSD License
 
@@ -156,12 +145,12 @@ Administrative keys for demisto/py-tenable:1.0.0.12826098
 
 ### `graphql-core`
 
-* Summary: GraphQL implementation for Python, a port of GraphQL.js, the JavaScript reference implementation for GraphQL.
+* Summary: GraphQL-core is a Python port of GraphQL.js, the JavaScript reference implementation for GraphQL.
 * Version: 3.2.12
 * Pypi: https://pypi.org/project/graphql-core/
-* Homepage: https://github.com/graphql-python/graphql-core
-* Author: Christoph Zwerschke cito@online.de
-* License :: OSI Approved :: MIT License
+* Homepage: None
+* Author: Christoph Zwerschke Christoph Zwerschke <cito@online.de>
+* License: MIT license
 
 ### `h11`
 
@@ -219,8 +208,8 @@ Administrative keys for demisto/py-tenable:1.0.0.12826098
 * Summary: multidict implementation
 * Version: 6.7.1
 * Pypi: https://pypi.org/project/multidict/
-* Homepage: https://github.com/aio-libs/multidict
-* Author: Andrew Svetlov andrew.svetlov@gmail.com
+* Homepage: None
+* Author: Andrew Svetlov <andrew.svetlov@gmail.com>
 * License: Apache License 2.0
 
 ### `olefile`
@@ -243,7 +232,7 @@ Administrative keys for demisto/py-tenable:1.0.0.12826098
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.2.1
+* Version: 26.3
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -256,7 +245,7 @@ Administrative keys for demisto/py-tenable:1.0.0.12826098
 * Pypi: https://pypi.org/project/propcache/
 * Homepage: https://github.com/aio-libs/propcache
 * Author: Andrew Svetlov andrew.svetlov@gmail.com
-* License :: OSI Approved :: Apache Software License
+* License: Apache-2.0
 
 ### `pydantic`
 
@@ -299,26 +288,25 @@ Administrative keys for demisto/py-tenable:1.0.0.12826098
 * Pypi: https://pypi.org/project/pyTenable/
 * Homepage: None
 * Author: Tenable, Inc. Steve McGrath <smcgrath@tenable.com>
-* License :: OSI Approved :: MIT License
+* License: MIT License
 
 ### `python-box`
 
 * Summary: Advanced Python dictionaries with dot notation access
 * Version: 7.4.1
 * Pypi: https://pypi.org/project/python-box/
-* Homepage: https://github.com/cdgriffith/Box
-* Author: Chris Griffith chris@cdgriffith.com
-* License :: OSI Approved :: MIT License
+* Homepage: None
+* Author: Chris Griffith <chris@cdgriffith.com>
+* License: MIT
 
 ### `python-dateutil`
 
 * Summary: Extensions to the standard Python datetime module
 * Version: 2.9.0.post0
 * Pypi: https://pypi.org/project/python-dateutil/
-* Homepage: https://github.com/dateutil/dateutil
-* Author: Gustavo Niemeyer gustavo@niemeyer.net
-* License :: OSI Approved :: Apache Software License
-* License :: OSI Approved :: BSD License
+* Homepage: None
+* Author: Gustavo Niemeyer <gustavo@niemeyer.net>
+* License: Dual License
 
 ### `pytz`
 
@@ -341,7 +329,7 @@ Administrative keys for demisto/py-tenable:1.0.0.12826098
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.7.19
+* Version: 2026.9.3
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -389,7 +377,7 @@ Administrative keys for demisto/py-tenable:1.0.0.12826098
 * Pypi: https://pypi.org/project/semver/
 * Homepage: None
 * Author: Kostiantyn Rybnikov <k-bx@k-bx.com>, Tom Schraitle <toms@suse.de>
-* License :: OSI Approved :: BSD License
+* License: Copyright (c) 2013, Konstantine Rybnikov
 
 ### `setuptools`
 
@@ -504,7 +492,7 @@ Administrative keys for demisto/py-tenable:1.0.0.12826098
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
 * libuuid-2.42.3-r1 x86_64 {util-linux}
 * libverto-0.3.2-r2 x86_64 {libverto}
-* musl-1.2.6-r2 x86_64 {musl}
+* musl-1.2.6-r3 x86_64 {musl}
 * musl-utils-1.2.6-r2 x86_64 {musl}
 * ncurses-terminfo-base-6.6_p20260516-r0 x86_64 {ncurses}
 * readline-8.3.3-r1 x86_64 {readline}
@@ -512,5 +500,5 @@ Administrative keys for demisto/py-tenable:1.0.0.12826098
 * sqlite-libs-3.53.4-r0 x86_64 {sqlite}
 * ssl_client-1.37.0-r31 x86_64 {busybox}
 * tzdata-2026c-r0 x86_64 {tzdata}
-* xz-libs-5.8.3-r0 x86_64 {xz}
+* xz-libs-5.8.4-r0 x86_64 {xz}
 * zlib-1.3.2-r0 x86_64 {zlib}

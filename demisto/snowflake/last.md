@@ -1,9 +1,9 @@
-# `demisto/snowflake:1.0.0.15090810`
+# `demisto/snowflake:1.0.0.15577199`
 
 ## Docker Metadata
-- Image Size: 89.94 MB
-- Image ID: `sha256:ccf79375e9bca6a4482d8c0f52a0094ed48679871f36064b1ab4b791b88a9380`
-- Created: `2026-11-24T11:03:04.068540173Z`
+- Image Size: 90.12 MB
+- Image ID: `sha256:4ecbca2128e1e123b487d13ecc0a2cabc1abd5b8bc3c4917a33341fcaff73fb7`
+- Created: `2026-12-07T16:31:52.130734331Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/snowflake:1.0.0.15090810`
+  - `DOCKER_IMAGE=demisto/snowflake:1.0.0.15577199`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:66098b37353a238c059001e4994689ffa054aa40`
-  - `org.opencontainers.image.version:1.0.0.15090810`
-  - `panw.builtby.pipeline:15095133`
+  - `org.opencontainers.image.revision:7006ffe16524b321830877dab4b68f0d7bb32ec8`
+  - `org.opencontainers.image.version:1.0.0.15577199`
+  - `panw.builtby.pipeline:15579692`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -79,7 +79,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>

@@ -1,9 +1,9 @@
-# `demisto/panw-iot:1.0.0.13300059`
+# `demisto/panw-iot:1.0.0.15577199`
 
 ## Docker Metadata
-- Image Size: 136.85 MB
-- Image ID: `sha256:3800054b171ad18893cfc4db27f5b86d7ffdeeb466cc6aa1f3f23f01ad64dec9`
-- Created: `2026-09-24T17:41:11.543315935Z`
+- Image Size: 144.88 MB
+- Image ID: `sha256:36fccfe7f0e03efca201eb1b627ebf0adba8c4e05120f746de5a8280cd493126`
+- Created: `2026-12-07T16:29:43.020971853Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.14`
   - `PYTHON_SHA256=5c8462af5790baf43a321a1559dbe0db06d1be4300fb85fb53c40060668e548a`
-  - `DOCKER_IMAGE=demisto/panw-iot:1.0.0.13300059`
+  - `DOCKER_IMAGE=demisto/panw-iot:1.0.0.15577199`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:ef93fd969771a9099afddccaa7b5c27097c34798`
-  - `org.opencontainers.image.version:1.0.0.13300059`
-  - `panw.builtby.pipeline:13300283`
+  - `org.opencontainers.image.revision:7006ffe16524b321830877dab4b68f0d7bb32ec8`
+  - `org.opencontainers.image.version:1.0.0.15577199`
+  - `panw.builtby.pipeline:15579689`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -28,7 +28,7 @@
   - `VERSION_ID="13"`
   - `VERSION="13 (trixie)"`
   - `VERSION_CODENAME=trixie`
-  - `DEBIAN_VERSION_FULL=13.6`
+  - `DEBIAN_VERSION_FULL=13.7`
   - `ID=debian`
   - `HOME_URL="https://www.debian.org/"`
   - `SUPPORT_URL="https://www.debian.org/support"`
@@ -36,17 +36,7 @@
 
 ## Docker Trust
 ```
-
-Signatures for demisto/panw-iot:1.0.0.13300059
-
-SIGNED TAG       DIGEST                                                             SIGNERS
-1.0.0.13300059   e73d05e7d184d4c907cd018a02218c5e1f8212b3defaf78925b5e7db74a41513   (Repo Admin)
-
-Administrative keys for demisto/panw-iot:1.0.0.13300059
-
-  Repository Key:	f84c2e8b0c2528016d4cc2685c4d945b676e71061a280b8df597cc08ad61ed3a
-  Root Key:	4aa89e3f3d76ea1064e0ee6b26b0f3233e7bfd07147c1ff95895b53daae7184e
-
+No trust data is available
 ```
 
 ## `Python Packages`
@@ -74,9 +64,9 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 * Summary: Arista Protobuf / Python gRPC bindings generator & library
 * Version: 0.1.5
 * Pypi: https://pypi.org/project/aristaproto/
-* Homepage: https://github.com/aristanetworks/python-aristaproto
-* Author: Arista Networks ansible@arista.com
-* License :: OSI Approved :: MIT License
+* Homepage: None
+* Author: Arista Networks Arista Networks <ansible@arista.com>
+* License: MIT
 
 ### `asyncua`
 
@@ -150,7 +140,7 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.4.2
+* Version: 1.4.3
 * Pypi: https://pypi.org/project/dateparser/
 * Homepage: None
 * Author: Scrapinghub <opensource@zyte.com>
@@ -170,7 +160,7 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 * Version: 2.8.0
 * Pypi: https://pypi.org/project/dnspython/
 * Homepage: None
-* Author: Bob Halley <halley@dnspython.org>
+* Author: Bob Halley Bob Halley <halley@dnspython.org>
 * License :: ISC License
 
 ### `filelock`
@@ -180,12 +170,11 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
-* License :: OSI Approved :: MIT License
 
 ### `funcy`
 
 * Summary: A fancy and practical functional tools
-* Version: 2.0
+* Version: 2.1
 * Pypi: https://pypi.org/project/funcy/
 * Homepage: https://github.com/Suor/funcy
 * Author: Alexander Schepanovski suor.web@gmail.com
@@ -289,8 +278,8 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 * Summary: multidict implementation
 * Version: 6.9.1
 * Pypi: https://pypi.org/project/multidict/
-* Homepage: https://github.com/aio-libs/multidict
-* Author: Andrew Svetlov andrew.svetlov@gmail.com
+* Homepage: None
+* Author: Andrew Svetlov <andrew.svetlov@gmail.com>
 * License: Apache License 2.0
 
 ### `numpy`
@@ -343,7 +332,7 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 * Pypi: https://pypi.org/project/pandas/
 * Homepage: None
 * Author: The Pandas Development Team <pandas-dev@python.org>
-* License :: OSI Approved :: BSD License
+* License: BSD 3-Clause License
 
 ### `ping3`
 
@@ -356,7 +345,7 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.2.1
+* Version: 26.3
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -420,7 +409,7 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 * Pypi: https://pypi.org/project/pyOpenSSL/
 * Homepage: https://pyopenssl.org/
 * Author: The pyOpenSSL developers cryptography-dev@python.org
-* License :: OSI Approved :: Apache Software License
+* License: Apache License, Version 2.0
 
 ### `pysnmp`
 
@@ -452,10 +441,9 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 * Summary: Extensions to the standard Python datetime module
 * Version: 2.9.0.post0
 * Pypi: https://pypi.org/project/python-dateutil/
-* Homepage: https://github.com/dateutil/dateutil
-* Author: Gustavo Niemeyer gustavo@niemeyer.net
-* License :: OSI Approved :: Apache Software License
-* License :: OSI Approved :: BSD License
+* Homepage: None
+* Author: Gustavo Niemeyer <gustavo@niemeyer.net>
+* License: Dual License
 
 ### `python-snap7`
 
@@ -495,7 +483,7 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.7.19
+* Version: 2026.9.3
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -649,9 +637,9 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 
 * adduser	3.152
 * apt	3.0.3
-* base-files	13.8+deb13u6
+* base-files	13.8+deb13u7
 * base-passwd	3.6.7
-* bash	5.2.37-2+b9
+* bash	5.2.37-2+b10
 * bsdutils	1:2.41.5-0+deb13u1
 * ca-certificates	20250419
 * coreutils	9.7-3
@@ -664,21 +652,21 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 * findutils	4.10.0-3
 * gcc-14-base:amd64	14.2.0-19
 * grep	3.11-4
-* gzip	1.13-1
+* gzip	1.13-1+deb13u1
 * hostname	3.25
 * init-system-helpers	1.69~deb13u1
 * libacl1:amd64	2.3.2-2+b1
 * libapt-pkg7.0:amd64	3.0.3
 * libattr1:amd64	1:2.5.2-3
-* libaudit-common	1:4.0.2-2
-* libaudit1:amd64	1:4.0.2-2+b2
+* libaudit-common	1:4.0.2-2+deb13u1
+* libaudit1:amd64	1:4.0.2-2+deb13u1
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u4
-* libc6:amd64	2.41-12+deb13u4
+* libc-bin	2.41-12+deb13u5
+* libc6:amd64	2.41-12+deb13u5
 * libcap-ng0:amd64	0.8.5-4+b1
-* libcap2:amd64	1:2.75-10+deb13u1+b1
+* libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt1:amd64	1:4.4.38-1
 * libdb5.3t64:amd64	5.3.28+dfsg2-9
 * libdebconfclient0:amd64	0.280
@@ -699,7 +687,7 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 * libpam-modules:amd64	1.7.0-5
 * libpam-runtime	1.7.0-5
 * libpam0g:amd64	1.7.0-5
-* libpcre2-8-0:amd64	10.46-1~deb13u1
+* libpcre2-8-0:amd64	10.46-1~deb13u2
 * libproc2-0:amd64	2:4.0.4-9
 * libreadline8t64:amd64	8.2-6
 * libseccomp2:amd64	2.6.0-2
@@ -708,7 +696,7 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 * libsemanage2:amd64	3.8.1-1
 * libsepol2:amd64	3.8.1-1
 * libsmartcols1:amd64	2.41.5-0+deb13u1
-* libsqlite3-0:amd64	3.46.1-7+deb13u1
+* libsqlite3-0:amd64	3.46.1-7+deb13u2
 * libssl3t64:amd64	3.5.7-1~deb13u2
 * libstdc++6:amd64	14.2.0-19
 * libsystemd0:amd64	257.13-1~deb13u1
@@ -735,6 +723,6 @@ Administrative keys for demisto/panw-iot:1.0.0.13300059
 * sqv	1.3.0-3+b2
 * sysvinit-utils	3.14-4
 * tar	1.35+dfsg-3.1
-* tzdata	2026b-0+deb13u1
+* tzdata	2026c-0+deb13u1
 * util-linux	2.41.5-0+deb13u1
-* zlib1g:amd64	1:1.3.dfsg+really1.3.1-1+b1
+* zlib1g:amd64	1:1.3.dfsg+really1.3.1-1+deb13u1

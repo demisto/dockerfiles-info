@@ -1,9 +1,9 @@
-# `demisto/google-kms:1.0.0.14846051`
+# `demisto/google-kms:1.0.0.15577199`
 
 ## Docker Metadata
-- Image Size: 75.06 MB
-- Image ID: `sha256:b314bae101416252c51307626f65b11947ca63f1926922f303dc585f601c313c`
-- Created: `2026-11-17T13:26:39.931974203Z`
+- Image Size: 81.31 MB
+- Image ID: `sha256:b6e204e57a47a307b86e450616465a4e909180fd942c754fb6dff26830ff3304`
+- Created: `2026-12-07T16:32:26.834036275Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/google-kms:1.0.0.14846051`
+  - `DOCKER_IMAGE=demisto/google-kms:1.0.0.15577199`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:cad0282858bb048c318b54aabee8fc1a75035251`
-  - `org.opencontainers.image.version:1.0.0.14846051`
-  - `panw.builtby.pipeline:14849096`
+  - `org.opencontainers.image.revision:7006ffe16524b321830877dab4b68f0d7bb32ec8`
+  - `org.opencontainers.image.version:1.0.0.15577199`
+  - `panw.builtby.pipeline:15579684`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -79,7 +79,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -457,8 +457,8 @@ No trust data is available
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u4
-* libc6:amd64	2.41-12+deb13u4
+* libc-bin	2.41-12+deb13u5
+* libc6:amd64	2.41-12+deb13u5
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt1:amd64	1:4.4.38-1

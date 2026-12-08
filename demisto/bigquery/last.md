@@ -1,9 +1,9 @@
-# `demisto/bigquery:1.0.0.15090810`
+# `demisto/bigquery:1.0.0.15577199`
 
 ## Docker Metadata
-- Image Size: 85.45 MB
-- Image ID: `sha256:d6add220ce4d9318b09bd46feffaf28a7264349787c960db9f1aa270f4842c96`
-- Created: `2026-11-24T11:03:30.884086163Z`
+- Image Size: 85.47 MB
+- Image ID: `sha256:f2f3bbc7ba3abc30f260fd17ced73d318b47cbcaa810fc675e63e67ff28522c7`
+- Created: `2026-12-07T16:30:23.733750209Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/bigquery:1.0.0.15090810`
+  - `DOCKER_IMAGE=demisto/bigquery:1.0.0.15577199`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:66098b37353a238c059001e4994689ffa054aa40`
-  - `org.opencontainers.image.version:1.0.0.15090810`
-  - `panw.builtby.pipeline:15095069`
+  - `org.opencontainers.image.revision:7006ffe16524b321830877dab4b68f0d7bb32ec8`
+  - `org.opencontainers.image.version:1.0.0.15577199`
+  - `panw.builtby.pipeline:15579679`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -79,7 +79,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -121,7 +121,7 @@ No trust data is available
 ### `google-api-core`
 
 * Summary: Google API client core library
-* Version: 2.44.0
+* Version: 2.45.0
 * Pypi: https://pypi.org/project/google-api-core/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
@@ -130,7 +130,7 @@ No trust data is available
 ### `google-auth`
 
 * Summary: Google Authentication Library
-* Version: 2.63.1
+* Version: 2.63.3
 * Pypi: https://pypi.org/project/google-auth/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth
 * Author: Google Cloud Platform googleapis-packages@google.com
@@ -139,7 +139,7 @@ No trust data is available
 ### `google-cloud-bigquery`
 
 * Summary: Google BigQuery API client library
-* Version: 3.47.0
+* Version: 3.47.1
 * Pypi: https://pypi.org/project/google-cloud-bigquery/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
@@ -157,9 +157,9 @@ No trust data is available
 ### `google-crc32c`
 
 * Summary: A python wrapper of the C library 'Google CRC32C'
-* Version: 1.9.0
+* Version: 1.9.1
 * Pypi: https://pypi.org/project/google-crc32c/
-* Homepage: https://github.com/googleapis/python-crc32c
+* Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-crc32c
 * Author: Google LLC googleapis-packages@google.com
 * License :: BSD 3-Clause License
 
@@ -183,7 +183,7 @@ No trust data is available
 ### `grpcio`
 
 * Summary: HTTP/2-based RPC framework
-* Version: 1.85.3
+* Version: 1.86.0
 * Pypi: https://pypi.org/project/grpcio/
 * Homepage: None
 * Author: The gRPC Authors <grpc-io@googlegroups.com>
@@ -191,7 +191,7 @@ No trust data is available
 ### `grpcio-status`
 
 * Summary: Status proto mapping for gRPC
-* Version: 1.85.3
+* Version: 1.86.0
 * Pypi: https://pypi.org/project/grpcio-status/
 * Homepage: None
 * Author: The gRPC Authors <grpc-io@googlegroups.com>
@@ -235,7 +235,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.20
+* Version: 3.21
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -269,7 +269,7 @@ No trust data is available
 ### `opentelemetry-api`
 
 * Summary: OpenTelemetry Python API
-* Version: 1.45.2
+* Version: 1.46.1
 * Pypi: https://pypi.org/project/opentelemetry-api/
 * Homepage: None
 * Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
@@ -355,11 +355,10 @@ No trust data is available
 ### `python-dateutil`
 
 * Summary: Extensions to the standard Python datetime module
-* Version: 2.9.0.post0
+* Version: 4.0.0
 * Pypi: https://pypi.org/project/python-dateutil/
 * Homepage: None
 * Author: Gustavo Niemeyer <gustavo@niemeyer.net>
-* License: Dual License
 
 ### `pytz`
 

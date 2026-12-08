@@ -1,9 +1,9 @@
-# `demisto/devo:1.0.0.15090810`
+# `demisto/devo:1.0.0.15583254`
 
 ## Docker Metadata
-- Image Size: 116.79 MB
-- Image ID: `sha256:2cceebc66b85bb0b08102ecc2e3cc6ac88e1163a6734d2dafa97a6b2a5022ce6`
-- Created: `2026-11-24T11:02:55.12113738Z`
+- Image Size: 116.97 MB
+- Image ID: `sha256:0c5edf6e68a0d1f864d0161a6cc7aaed8e12a213e6b10796cf32ac1f2cc7910c`
+- Created: `2026-12-07T18:50:35.544314454Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/devo:1.0.0.15090810`
+  - `DOCKER_IMAGE=demisto/devo:1.0.0.15583254`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:66098b37353a238c059001e4994689ffa054aa40`
-  - `org.opencontainers.image.version:1.0.0.15090810`
-  - `panw.builtby.pipeline:15095061`
+  - `org.opencontainers.image.revision:8ccddefb7248c5bedb1d605b03ad24291734aed3`
+  - `org.opencontainers.image.version:1.0.0.15583254`
+  - `panw.builtby.pipeline:15583823`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -87,7 +87,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -206,7 +206,7 @@ No trust data is available
 ### `pandas`
 
 * Summary: Powerful data structures for data analysis, time series, and statistics
-* Version: 3.1.1
+* Version: 3.1.2
 * Pypi: https://pypi.org/project/pandas/
 * Homepage: None
 * Author: The Pandas Development Team <pandas-dev@python.org>
@@ -216,9 +216,9 @@ No trust data is available
 * Summary: PEM file parsing in Python.
 * Version: 23.1.0
 * Pypi: https://pypi.org/project/pem/
-* Homepage: 
+* Homepage: None
 * Author: Hynek Schlawack <hs@ox.cx>
-* License :: OSI Approved :: MIT License
+* License: 
 
 ### `pip`
 
@@ -240,11 +240,11 @@ No trust data is available
 ### `pyOpenSSL`
 
 * Summary: Python wrapper module around the OpenSSL library
-* Version: 26.4.0
+* Version: 26.5.1
 * Pypi: https://pypi.org/project/pyOpenSSL/
 * Homepage: https://pyopenssl.org/
 * Author: The pyOpenSSL developers cryptography-dev@python.org
-* License :: OSI Approved :: Apache Software License
+* License: Apache-2.0
 
 ### `PySocks`
 

@@ -1,9 +1,9 @@
-# `demisto/py3-tools:1.0.0.14648826`
+# `demisto/py3-tools:1.0.0.15586092`
 
 ## Docker Metadata
-- Image Size: 77.34 MB
-- Image ID: `sha256:f4b01712fb5262cc50f8a19c12b13cb6f014c56cf4a56d7357682afa0d511811`
-- Created: `2026-11-11T16:17:56.365070404Z`
+- Image Size: 77.38 MB
+- Image ID: `sha256:7734f38d5e424aa4b13147d6a9f84112d1dc92a4531dec094b6de8f8757e377c`
+- Created: `2026-12-07T21:27:09.526186056Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/py3-tools:1.0.0.14648826`
+  - `DOCKER_IMAGE=demisto/py3-tools:1.0.0.15586092`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:32a1c31a48735dc5a258a92c5b634b2593e2f38f`
-  - `org.opencontainers.image.version:1.0.0.14648826`
-  - `panw.builtby.pipeline:14650948`
+  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
+  - `org.opencontainers.image.version:1.0.0.15586092`
+  - `panw.builtby.pipeline:15587053`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -664,7 +664,7 @@ No trust data is available
 
 ### `pycryptodome`
 
-* Summary: Cryptographic library for Python
+* Summary: Self-contained cryptographic library for Python, classical and post-quantum
 * Version: 3.23.0
 * Pypi: https://pypi.org/project/pycryptodome/
 * Homepage: None
@@ -862,7 +862,7 @@ No trust data is available
 * Pypi: https://pypi.org/project/simplejson/
 * Homepage: https://github.com/simplejson/simplejson
 * Author: Bob Ippolito bob@redivi.com
-* License: MIT License
+* License :: MIT License
 
 ### `six`
 
@@ -1024,7 +1024,7 @@ No trust data is available
 ### `Werkzeug`
 
 * Summary: The comprehensive WSGI web application library.
-* Version: 3.1.5
+* Version: 3.1.9
 * Pypi: https://pypi.org/project/Werkzeug/
 * Homepage: None
 * Author: None
@@ -1075,7 +1075,7 @@ No trust data is available
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
 * libcrypto3-3.5.9-r0 x86_64 {openssl}
-* libffi-3.5.2-r1 x86_64 {libffi}
+* libffi-3.8.2-r0 x86_64 {libffi}
 * libintl-1.0-r0 x86_64 {gettext}
 * libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
 * libnsl-2.0.1-r2 x86_64 {libnsl}

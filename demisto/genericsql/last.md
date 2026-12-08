@@ -1,9 +1,9 @@
-# `demisto/genericsql:1.2.0.15317596`
+# `demisto/genericsql:1.2.0.15577199`
 
 ## Docker Metadata
-- Image Size: 313.02 MB
-- Image ID: `sha256:e5f0c5c43835e552ff9df4498b1975c4e5d853ff22b959bca6d8dddde6b87bb4`
-- Created: `2026-11-30T16:05:38.779225046Z`
+- Image Size: 313.50 MB
+- Image ID: `sha256:214442f3ebab3efcbd1b26df0d5df99747c66e4a04dc23984ca27c5d8023ee91`
+- Created: `2026-12-07T16:31:51.100701525Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/genericsql:1.2.0.15317596`
+  - `DOCKER_IMAGE=demisto/genericsql:1.2.0.15577199`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5f8aac3e001da1dd9a72ad57529a4d332f238a53`
-  - `org.opencontainers.image.version:1.2.0.15317596`
-  - `panw.builtby.pipeline:15318896`
+  - `org.opencontainers.image.revision:7006ffe16524b321830877dab4b68f0d7bb32ec8`
+  - `org.opencontainers.image.version:1.2.0.15577199`
+  - `panw.builtby.pipeline:15579680`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -79,7 +79,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -524,7 +524,7 @@ No trust data is available
 * libsepol2:amd64	3.8.1-1
 * libsmartcols1:amd64	2.41.5-0+deb13u1
 * libsqlite3-0:amd64	3.46.1-7+deb13u2
-* libssl3t64:amd64	3.5.9-1~deb13u1
+* libssl3t64:amd64	3.5.10-1~deb13u1
 * libstdc++6:amd64	14.2.0-19
 * libsybdb5:amd64	1.3.17+ds-2+deb13u1
 * libsystemd0:amd64	257.13-1~deb13u1
@@ -535,7 +535,7 @@ No trust data is available
 * libuuid1:amd64	2.41.5-0+deb13u1
 * libxxhash0:amd64	0.8.3-2
 * libzstd1:amd64	1.5.7+dfsg-1
-* linux-libc-dev	6.12.118-1
+* linux-libc-dev	6.12.121-1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
 * login.defs	1:4.17.4-2
 * mawk	1.3.4.20250131-1
@@ -545,8 +545,8 @@ No trust data is available
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5
 * odbcinst	2.3.12-2+deb13u1
-* openssl	3.5.9-1~deb13u1
-* openssl-provider-legacy	3.5.9-1~deb13u1
+* openssl	3.5.10-1~deb13u1
+* openssl-provider-legacy	3.5.10-1~deb13u1
 * passwd	1:4.17.4-2
 * perl-base	5.40.1-6+deb13u1
 * pinentry-curses	1.3.1-2

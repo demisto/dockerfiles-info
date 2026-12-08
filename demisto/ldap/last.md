@@ -1,9 +1,9 @@
-# `demisto/ldap:2.9.1.14606498`
+# `demisto/ldap:2.9.1.15586092`
 
 ## Docker Metadata
-- Image Size: 65.26 MB
-- Image ID: `sha256:91f6b2ff9068cceb9f3cfe81bf70562989784af1bb92ce6decf0b4e94d394b0f`
-- Created: `2026-11-10T15:47:40.890914597Z`
+- Image Size: 75.48 MB
+- Image ID: `sha256:1437c458b0ca4cd7b9071427567e715bf3017d956266c6385b8fdfe2a1fd6e31`
+- Created: `2026-12-07T21:27:18.907661854Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/ldap:2.9.1.14606498`
+  - `DOCKER_IMAGE=demisto/ldap:2.9.1.15586092`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:00eb4a9709cbe56a4b9ececda12eba3b09c36313`
-  - `org.opencontainers.image.version:2.9.1.14606498`
-  - `panw.builtby.pipeline:14607704`
+  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
+  - `org.opencontainers.image.version:2.9.1.15586092`
+  - `panw.builtby.pipeline:15587048`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -191,8 +191,8 @@ No trust data is available
 
 ### `pycryptodome`
 
-* Summary: Cryptographic library for Python
-* Version: 4.4.0
+* Summary: Self-contained cryptographic library for Python, classical and post-quantum
+* Version: 4.7.0
 * Pypi: https://pypi.org/project/pycryptodome/
 * Homepage: None
 * Author: Helder Eijs <helderijs@gmail.com>
@@ -356,8 +356,8 @@ No trust data is available
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u4
-* libc6:amd64	2.41-12+deb13u4
+* libc-bin	2.41-12+deb13u5
+* libc6:amd64	2.41-12+deb13u5
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt1:amd64	1:4.4.38-1
@@ -393,7 +393,7 @@ No trust data is available
 * libsepol2:amd64	3.8.1-1
 * libsmartcols1:amd64	2.41.5-0+deb13u1
 * libsqlite3-0:amd64	3.46.1-7+deb13u2
-* libssl3t64:amd64	3.5.7-1~deb13u3
+* libssl3t64:amd64	3.5.10-1~deb13u1
 * libstdc++6:amd64	14.2.0-19
 * libsystemd0:amd64	257.13-1~deb13u1
 * libtinfo6:amd64	6.5+20250216-2
@@ -409,8 +409,8 @@ No trust data is available
 * ncurses-base	6.5+20250216-2
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5
-* openssl	3.5.7-1~deb13u3
-* openssl-provider-legacy	3.5.7-1~deb13u3
+* openssl	3.5.10-1~deb13u1
+* openssl-provider-legacy	3.5.10-1~deb13u1
 * passwd	1:4.17.4-2
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9

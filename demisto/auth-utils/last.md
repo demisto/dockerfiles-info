@@ -1,9 +1,9 @@
-# `demisto/auth-utils:1.0.0.14665672`
+# `demisto/auth-utils:1.0.0.15586092`
 
 ## Docker Metadata
-- Image Size: 61.52 MB
-- Image ID: `sha256:7c99e2ca6f610a71109cfd2bd929c7c39b7f4d156d137d3ae12f04ae066b12cc`
-- Created: `2026-11-12T00:42:55.379473344Z`
+- Image Size: 64.19 MB
+- Image ID: `sha256:5b109e13aa5397f8ebe68b64dfc3cbd2e306a28e25dd97e56f2423179ccc60d2`
+- Created: `2026-12-07T21:25:33.500973255Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/auth-utils:1.0.0.14665672`
+  - `DOCKER_IMAGE=demisto/auth-utils:1.0.0.15586092`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:09b0bcf92ec4aff5964470cf0228e421dfed309e`
-  - `org.opencontainers.image.version:1.0.0.14665672`
-  - `panw.builtby.pipeline:14666291`
+  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
+  - `org.opencontainers.image.version:1.0.0.15586092`
+  - `panw.builtby.pipeline:15587037`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -337,9 +337,9 @@ No trust data is available
 * Summary: PEM file parsing in Python.
 * Version: 23.1.0
 * Pypi: https://pypi.org/project/pem/
-* Homepage: 
+* Homepage: None
 * Author: Hynek Schlawack <hs@ox.cx>
-* License :: OSI Approved :: MIT License
+* License: 
 
 ### `pip`
 
@@ -389,7 +389,7 @@ No trust data is available
 ### `pydantic`
 
 * Summary: Data validation using Python type hints
-* Version: 2.13.5
+* Version: 2.14.3
 * Pypi: https://pypi.org/project/pydantic/
 * Homepage: None
 * Author: Samuel Colvin <s@muelcolvin.com>, Eric Jolibois <em.jolibois@gmail.com>, Hasan Ramezani <hasan.r67@gmail.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, Terrence Dorsey <terry@pydantic.dev>, David Montague <david@pydantic.dev>, Serge Matveenko <lig@countzero.co>, Marcelo Trylesinski <marcelotryle@gmail.com>, Sydney Runkle <sydneymarierunkle@gmail.com>, David Hewitt <mail@davidhewitt.dev>, Alex Hall <alex.mojaki@gmail.com>, Victorien Plot <contact@vctrn.dev>
@@ -397,7 +397,7 @@ No trust data is available
 ### `pydantic_core`
 
 * Summary: Core functionality for Pydantic validation and serialization
-* Version: 2.46.5
+* Version: 2.50.4
 * Pypi: https://pypi.org/project/pydantic_core/
 * Homepage: https://github.com/pydantic/pydantic
 * Author: Samuel Colvin <s@muelcolvin.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, David Montague <david@pydantic.dev>, David Hewitt <mail@davidhewitt.dev>, Sydney Runkle <sydneymarierunkle@gmail.com>, Victorien Plot <contact@vctrn.dev>
@@ -435,7 +435,7 @@ No trust data is available
 * Pypi: https://pypi.org/project/pyOpenSSL/
 * Homepage: https://pyopenssl.org/
 * Author: The pyOpenSSL developers cryptography-dev@python.org
-* License :: OSI Approved :: Apache Software License
+* License: Apache License, Version 2.0
 
 ### `PySocks`
 
@@ -598,7 +598,7 @@ No trust data is available
 ### `typing_extensions`
 
 * Summary: Backported and Experimental Type Hints for Python 3.9+
-* Version: 4.15.0
+* Version: 4.16.0
 * Pypi: https://pypi.org/project/typing-extensions/
 * Homepage: None
 * Author: "Guido van Rossum, Jukka Lehtosalo, Łukasz Langa, Michael Lee" <levkivskyi@gmail.com>
@@ -606,7 +606,7 @@ No trust data is available
 ### `typing-inspection`
 
 * Summary: Runtime typing introspection tools
-* Version: 0.4.2
+* Version: 0.4.5
 * Pypi: https://pypi.org/project/typing-inspection/
 * Homepage: None
 * Author: Victorien Plot <contact@vctrn.dev>
@@ -683,13 +683,13 @@ No trust data is available
 * libapk-3.0.8-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
-* libcrypto3-3.5.9-r0 x86_64 {openssl}
-* libffi-3.5.2-r1 x86_64 {libffi}
+* libcrypto3-3.5.10-r0 x86_64 {openssl}
+* libffi-3.8.2-r0 x86_64 {libffi}
 * libintl-1.0-r0 x86_64 {gettext}
 * libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
 * libnsl-2.0.1-r2 x86_64 {libnsl}
 * libpanelw-6.6_p20260516-r0 x86_64 {ncurses}
-* libssl3-3.5.9-r0 x86_64 {openssl}
+* libssl3-3.5.10-r0 x86_64 {openssl}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
 * libuuid-2.42.3-r1 x86_64 {util-linux}
@@ -697,8 +697,8 @@ No trust data is available
 * musl-1.2.6-r3 x86_64 {musl}
 * musl-utils-1.2.6-r3 x86_64 {musl}
 * ncurses-terminfo-base-6.6_p20260516-r0 x86_64 {ncurses}
-* openssl-3.5.9-r0 x86_64 {openssl}
-* openssl-dev-3.5.9-r0 x86_64 {openssl}
+* openssl-3.5.10-r0 x86_64 {openssl}
+* openssl-dev-3.5.10-r0 x86_64 {openssl}
 * pkgconf-2.5.1-r0 x86_64 {pkgconf}
 * readline-8.3.3-r1 x86_64 {readline}
 * scanelf-1.3.9-r1 x86_64 {pax-utils}

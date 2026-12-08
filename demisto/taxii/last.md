@@ -1,9 +1,9 @@
-# `demisto/taxii:1.0.0.15055034`
+# `demisto/taxii:1.0.0.15586092`
 
 ## Docker Metadata
-- Image Size: 52.26 MB
-- Image ID: `sha256:e4fd5476a3c65d4ec3201da1d6541b3faef9fa98ad9f81886759029e2bb3e02e`
-- Created: `2026-11-23T12:45:46.80465565Z`
+- Image Size: 52.30 MB
+- Image ID: `sha256:ec9a9326957a4912f213520e458a25999ddd7cc7294638de156d12bd92edaabf`
+- Created: `2026-12-07T21:25:16.792092331Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/taxii:1.0.0.15055034`
+  - `DOCKER_IMAGE=demisto/taxii:1.0.0.15586092`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:e4b21f3fe46b634067444bba883f07f1eb4e8cb6`
-  - `org.opencontainers.image.version:1.0.0.15055034`
-  - `panw.builtby.pipeline:15055873`
+  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
+  - `org.opencontainers.image.version:1.0.0.15586092`
+  - `panw.builtby.pipeline:15587044`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -190,7 +190,7 @@ No trust data is available
 ### `lxml`
 
 * Summary: Powerful and Pythonic XML processing library combining libxml2/libxslt with the ElementTree API.
-* Version: 6.1.3
+* Version: 6.2.1
 * Pypi: https://pypi.org/project/lxml/
 * Homepage: https://lxml.de/
 * Author: lxml dev team lxml@lxml.de

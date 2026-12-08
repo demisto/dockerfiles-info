@@ -1,9 +1,9 @@
-# `demisto/taegis-sdk-python:1.0.0.13557412`
+# `demisto/taegis-sdk-python:1.0.0.15577199`
 
 ## Docker Metadata
-- Image Size: 41.88 MB
-- Image ID: `sha256:c74b4d708146db602f33d2b02e2cbe5ccd88f1d5982c3e83c2f197122423bc41`
-- Created: `2026-10-06T05:51:24.191840751Z`
+- Image Size: 44.47 MB
+- Image ID: `sha256:b8c3c04686f077dd90fb50e323a999fda8aaf7992b21b601b973479dbeaa7a2e`
+- Created: `2026-12-07T16:32:31.410925011Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.14`
   - `PYTHON_SHA256=5c8462af5790baf43a321a1559dbe0db06d1be4300fb85fb53c40060668e548a`
-  - `DOCKER_IMAGE=demisto/taegis-sdk-python:1.0.0.13557412`
+  - `DOCKER_IMAGE=demisto/taegis-sdk-python:1.0.0.15577199`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:3cf7c9a160584ee7fece11e449eab5578810eb00`
-  - `org.opencontainers.image.version:1.0.0.13557412`
-  - `panw.builtby.pipeline:13557814`
+  - `org.opencontainers.image.revision:7006ffe16524b321830877dab4b68f0d7bb32ec8`
+  - `org.opencontainers.image.version:1.0.0.15577199`
+  - `panw.builtby.pipeline:15579696`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -32,17 +32,7 @@
 
 ## Docker Trust
 ```
-
-Signatures for demisto/taegis-sdk-python:1.0.0.13557412
-
-SIGNED TAG       DIGEST                                                             SIGNERS
-1.0.0.13557412   f3c03d4554d69f28c5f3031bad1c335b4112a475d5cc6970f7e46f8de4ca05a0   (Repo Admin)
-
-Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
-
-  Repository Key:	5adfc3de73d3fba8d8bec6eaa61ea68538d8f17fafe647c69721a127bac1649c
-  Root Key:	6173d20ae6055adefcf7d467dae31a8f0ebef28cc95a8f7200e3d7426bc53f73
-
+No trust data is available
 ```
 
 ## `Python Packages`
@@ -131,7 +121,7 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.4.2
+* Version: 1.4.3
 * Pypi: https://pypi.org/project/dateparser/
 * Homepage: None
 * Author: Scrapinghub <opensource@zyte.com>
@@ -139,7 +129,7 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 ### `deepmerge`
 
 * Summary: A toolset for deeply merging Python dictionaries.
-* Version: 3.0
+* Version: 3.0.1
 * Pypi: https://pypi.org/project/deepmerge/
 * Homepage: None
 * Author: Yusuke Tsutsumi <yusuke@tsutsumi.io>
@@ -161,7 +151,6 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
-* License :: OSI Approved :: MIT License
 
 ### `frozenlist`
 
@@ -175,7 +164,7 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 ### `funcy`
 
 * Summary: A fancy and practical functional tools
-* Version: 2.0
+* Version: 2.1
 * Pypi: https://pypi.org/project/funcy/
 * Homepage: https://github.com/Suor/funcy
 * Author: Alexander Schepanovski suor.web@gmail.com
@@ -273,8 +262,8 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 * Summary: multidict implementation
 * Version: 6.9.1
 * Pypi: https://pypi.org/project/multidict/
-* Homepage: https://github.com/aio-libs/multidict
-* Author: Andrew Svetlov andrew.svetlov@gmail.com
+* Homepage: None
+* Author: Andrew Svetlov <andrew.svetlov@gmail.com>
 * License: Apache License 2.0
 
 ### `mypy_extensions`
@@ -314,7 +303,7 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.2.1
+* Version: 26.3
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -351,10 +340,9 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 * Summary: Extensions to the standard Python datetime module
 * Version: 2.9.0.post0
 * Pypi: https://pypi.org/project/python-dateutil/
-* Homepage: https://github.com/dateutil/dateutil
-* Author: Gustavo Niemeyer gustavo@niemeyer.net
-* License :: OSI Approved :: Apache Software License
-* License :: OSI Approved :: BSD License
+* Homepage: None
+* Author: Gustavo Niemeyer <gustavo@niemeyer.net>
+* License: Dual License
 
 ### `pytz`
 
@@ -377,7 +365,7 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.7.19
+* Version: 2026.9.3
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -521,12 +509,12 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 
 ## `OS Packages`
 
-* .python-rundeps-20260813.193941 noarch {.python-rundeps}
+* .python-rundeps-20260901.001029 noarch {.python-rundeps}
 * alpine-baselayout-3.7.2-r1 x86_64 {alpine-baselayout}
 * alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
 * alpine-release-3.24.1-r0 x86_64 {alpine-base}
-* apk-tools-3.0.7-r0 x86_64 {apk-tools}
+* apk-tools-3.0.8-r0 x86_64 {apk-tools}
 * busybox-1.37.0-r31 x86_64 {busybox}
 * busybox-binsh-1.37.0-r31 x86_64 {busybox}
 * ca-certificates-20260611-r0 x86_64 {ca-certificates}
@@ -535,7 +523,7 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
 * krb5-libs-1.22.2-r1 x86_64 {krb5}
-* libapk-3.0.7-r0 x86_64 {apk-tools}
+* libapk-3.0.8-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
 * libcrypto3-3.5.8-r0 x86_64 {openssl}
@@ -547,9 +535,9 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 * libssl3-3.5.8-r0 x86_64 {openssl}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
-* libuuid-2.42.1-r0 x86_64 {util-linux}
+* libuuid-2.42.3-r1 x86_64 {util-linux}
 * libverto-0.3.2-r2 x86_64 {libverto}
-* musl-1.2.6-r2 x86_64 {musl}
+* musl-1.2.6-r3 x86_64 {musl}
 * musl-utils-1.2.6-r2 x86_64 {musl}
 * ncurses-terminfo-base-6.6_p20260516-r0 x86_64 {ncurses}
 * readline-8.3.3-r1 x86_64 {readline}
@@ -557,5 +545,5 @@ Administrative keys for demisto/taegis-sdk-python:1.0.0.13557412
 * sqlite-libs-3.53.4-r0 x86_64 {sqlite}
 * ssl_client-1.37.0-r31 x86_64 {busybox}
 * tzdata-2026c-r0 x86_64 {tzdata}
-* xz-libs-5.8.3-r0 x86_64 {xz}
+* xz-libs-5.8.4-r0 x86_64 {xz}
 * zlib-1.3.2-r0 x86_64 {zlib}
