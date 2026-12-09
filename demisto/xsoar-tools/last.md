@@ -1,33 +1,33 @@
-# `demisto/xsoar-tools:1.0.0.14665672`
+# `demisto/xsoar-tools:1.0.0.15632996`
 
 ## Docker Metadata
-- Image Size: 147.86 MB
-- Image ID: `sha256:c2bab84650837b1f54c65fb6ca11722b606baf46265dbdfc4101d632ce1c5876`
-- Created: `2026-11-12T00:43:25.735151959Z`
+- Image Size: 152.00 MB
+- Image ID: `sha256:d74551dffa6d39b82ff06389f0479538faf93497c904fe161b6c60a554019a04`
+- Created: `2026-12-08T19:48:27.079608873Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.15`
-  - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/xsoar-tools:1.0.0.14665672`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/xsoar-tools:1.0.0.15632996`
   - `DEMISTO_SDK_IGNORE_CONTENT_WARNING=true`
   - `DEMISTO_SDK_SKIP_LOGGER_SETUP=true`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:09b0bcf92ec4aff5964470cf0228e421dfed309e`
-  - `org.opencontainers.image.version:1.0.0.14665672`
-  - `panw.builtby.pipeline:14666290`
+  - `org.opencontainers.image.revision:c6ee5d7ac149c17b5fef5f6175491cf1353d7e83`
+  - `org.opencontainers.image.version:1.0.0.15632996`
+  - `panw.builtby.pipeline:15635049`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.24.3`
+  - `VERSION_ID=3.24.4`
   - `PRETTY_NAME="Alpine Linux v3.24"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
@@ -43,7 +43,7 @@ No trust data is available
 ### `anyio`
 
 * Summary: High-level concurrency and networking framework on top of asyncio or Trio
-* Version: 4.15.1
+* Version: 4.16.0
 * Pypi: https://pypi.org/project/anyio/
 * Homepage: None
 * Author: Alex Grönholm <alex.gronholm@nextday.fi>
@@ -90,7 +90,7 @@ No trust data is available
 * Pypi: https://pypi.org/project/bcrypt/
 * Homepage: None
 * Author: The Python Cryptographic Authority developers <cryptography-dev@python.org>
-* License :: OSI Approved :: Apache Software License
+* License: Apache-2.0
 
 ### `beautifulsoup4`
 
@@ -113,7 +113,7 @@ No trust data is available
 ### `certifi`
 
 * Summary: Python package for providing Mozilla's CA Bundle.
-* Version: 2026.10.23
+* Version: 2026.11.20
 * Pypi: https://pypi.org/project/certifi/
 * Homepage: https://github.com/certifi/python-certifi
 * Author: Kenneth Reitz me@kennethreitz.com
@@ -193,7 +193,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -219,7 +219,7 @@ No trust data is available
 ### `deepmerge`
 
 * Summary: A toolset for deeply merging Python dictionaries.
-* Version: 3.0.1
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/deepmerge/
 * Homepage: None
 * Author: Yusuke Tsutsumi <yusuke@tsutsumi.io>
@@ -309,7 +309,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 3.32.7
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -371,7 +371,7 @@ No trust data is available
 ### `google-api-core`
 
 * Summary: Google API client core library
-* Version: 2.42.0
+* Version: 2.45.0
 * Pypi: https://pypi.org/project/google-api-core/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
@@ -418,7 +418,7 @@ No trust data is available
 * Summary: A python wrapper of the C library 'Google CRC32C'
 * Version: 1.8.0
 * Pypi: https://pypi.org/project/google-crc32c/
-* Homepage: https://github.com/googleapis/python-crc32c
+* Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-crc32c
 * Author: Google LLC googleapis-packages@google.com
 * License :: BSD 3-Clause License
 
@@ -486,7 +486,7 @@ No trust data is available
 ### `httpx`
 
 * Summary: The next generation HTTP client.
-* Version: 0.28.1
+* Version: 0.29.0
 * Pypi: https://pypi.org/project/httpx/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>
@@ -541,9 +541,9 @@ No trust data is available
 * Summary: A port of Ruby on Rails inflector to Python
 * Version: 0.5.1
 * Pypi: https://pypi.org/project/inflection/
-* Homepage: https://github.com/jpvanhal/inflection
-* Author: Janne Vanhala janne.vanhala@gmail.com
-* License :: OSI Approved :: MIT License
+* Homepage: None
+* Author: Janne Vanhala <janne.vanhala@gmail.com>
+* License: MIT
 
 ### `iniconfig`
 
@@ -693,14 +693,13 @@ No trust data is available
 * Author: Jukka Lehtosalo <jukka.lehtosalo@iki.fi>
 * License: MIT License
 
-### `mypy-extensions`
+### `mypy_extensions`
 
 * Summary: Type system extensions for programs checked with the mypy type checker.
-* Version: 1.0.0
+* Version: 1.2.0
 * Pypi: https://pypi.org/project/mypy-extensions/
 * Homepage: None
 * Author: The mypy developers <jukka.lehtosalo@iki.fi>
-* License: MIT License
 
 ### `neo4j`
 
@@ -759,7 +758,7 @@ No trust data is available
 ### `opentelemetry-api`
 
 * Summary: OpenTelemetry Python API
-* Version: 1.45.1
+* Version: 1.45.2
 * Pypi: https://pypi.org/project/opentelemetry-api/
 * Homepage: None
 * Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
@@ -1219,7 +1218,7 @@ No trust data is available
 ### `soupsieve`
 
 * Summary: A modern CSS selector implementation for Beautiful Soup.
-* Version: 2.10
+* Version: 4.1.4
 * Pypi: https://pypi.org/project/soupsieve/
 * Homepage: None
 * Author: Isaac Muse <Isaac.Muse@gmail.com>
@@ -1307,7 +1306,7 @@ No trust data is available
 ### `tzdata`
 
 * Summary: Provider of IANA time zone data
-* Version: 2026.5
+* Version: 2026.6
 * Pypi: https://pypi.org/project/tzdata/
 * Homepage: https://github.com/python/tzdata
 * Author: Python Software Foundation datetime-sig@python.org
@@ -1333,15 +1332,15 @@ No trust data is available
 ### `uv`
 
 * Summary: An extremely fast Python package and project manager, written in Rust.
-* Version: 0.13.7
+* Version: 0.13.13
 * Pypi: https://pypi.org/project/uv/
 * Homepage: https://pypi.org/project/uv/
-* Author: "Astral Software Inc." <hey@astral.sh>
+* Author: Astral Software Inc., OpenAI hey@astral.sh
 
 ### `virtualenv`
 
 * Summary: Virtual Python Environment builder
-* Version: 21.15.6
+* Version: 21.16.0
 * Pypi: https://pypi.org/project/virtualenv/
 * Homepage: None
 * Author: None
@@ -1400,15 +1399,15 @@ No trust data is available
 
 ## `OS Packages`
 
-* .python-rundeps-20261021.230421 noarch {.python-rundeps}
+* .python-rundeps-20261105.193119 noarch {.python-rundeps}
 * alpine-baselayout-3.7.2-r1 x86_64 {alpine-baselayout}
 * alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.24.3-r0 x86_64 {alpine-base}
-* apk-tools-3.0.8-r0 x86_64 {apk-tools}
+* alpine-release-3.24.4-r0 x86_64 {alpine-base}
+* apk-tools-3.0.11-r0 x86_64 {apk-tools}
 * brotli-libs-1.2.1-r0 x86_64 {brotli}
-* busybox-1.37.0-r31 x86_64 {busybox}
-* busybox-binsh-1.37.0-r31 x86_64 {busybox}
+* busybox-1.37.0-r32 x86_64 {busybox}
+* busybox-binsh-1.37.0-r32 x86_64 {busybox}
 * c-ares-1.34.9-r0 x86_64 {c-ares}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
 * ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
@@ -1419,14 +1418,14 @@ No trust data is available
 * grep-3.12-r0 x86_64 {grep}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
-* krb5-libs-1.22.2-r1 x86_64 {krb5}
-* libapk-3.0.8-r0 x86_64 {apk-tools}
+* krb5-libs-1.22.3-r0 x86_64 {krb5}
+* libapk-3.0.11-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
-* libcrypto3-3.5.9-r0 x86_64 {openssl}
+* libcrypto3-3.5.10-r0 x86_64 {openssl}
 * libcurl-8.23.0-r0 x86_64 {curl}
-* libexpat-2.10.0-r0 x86_64 {expat}
-* libffi-3.5.2-r1 x86_64 {libffi}
+* libexpat-2.11.0-r0 x86_64 {expat}
+* libffi-3.8.2-r0 x86_64 {libffi}
 * libgcc-15.2.0-r5 x86_64 {gcc}
 * libidn2-2.3.8-r0 x86_64 {libidn2}
 * libintl-1.0-r0 x86_64 {gettext}
@@ -1434,7 +1433,7 @@ No trust data is available
 * libnsl-2.0.1-r2 x86_64 {libnsl}
 * libpanelw-6.6_p20260516-r0 x86_64 {ncurses}
 * libpsl-0.21.5-r3 x86_64 {libpsl}
-* libssl3-3.5.9-r0 x86_64 {openssl}
+* libssl3-3.5.10-r0 x86_64 {openssl}
 * libstdc++-15.2.0-r5 x86_64 {gcc}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
@@ -1449,8 +1448,8 @@ No trust data is available
 * readline-8.3.3-r1 x86_64 {readline}
 * scanelf-1.3.9-r1 x86_64 {pax-utils}
 * sqlite-libs-3.53.4-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r31 x86_64 {busybox}
-* tzdata-2026e-r0 x86_64 {tzdata}
-* xz-libs-5.8.4-r0 x86_64 {xz}
-* zlib-1.3.2-r1 x86_64 {zlib}
-* zstd-libs-1.5.7-r2 x86_64 {zstd}
+* ssl_client-1.37.0-r32 x86_64 {busybox}
+* tzdata-2026f-r0 x86_64 {tzdata}
+* xz-libs-5.8.5-r0 x86_64 {xz}
+* zlib-1.4-r0 x86_64 {zlib}
+* zstd-libs-1.6.0-r1 x86_64 {zstd}

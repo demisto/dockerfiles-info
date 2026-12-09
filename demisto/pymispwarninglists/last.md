@@ -1,48 +1,38 @@
-# `demisto/pymispwarninglists:1.7.0.14080282`
+# `demisto/pymispwarninglists:1.7.0.15632996`
 
 ## Docker Metadata
-- Image Size: 55.94 MB
-- Image ID: `sha256:d20745048e8b0bba91331b5470040c4c10939dd2d6124653f6c35621efc47b4c`
-- Created: `2026-10-25T12:48:30.804549259Z`
+- Image Size: 58.23 MB
+- Image ID: `sha256:b010e442a566e82bf596fb895665d4be99281791058e8e5fa7da555fafb44b4d`
+- Created: `2026-12-08T19:47:51.121408087Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.14`
-  - `PYTHON_SHA256=5c8462af5790baf43a321a1559dbe0db06d1be4300fb85fb53c40060668e548a`
-  - `DOCKER_IMAGE=demisto/pymispwarninglists:1.7.0.14080282`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/pymispwarninglists:1.7.0.15632996`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:e6e3c385f4f4069cfb8ad37abfe3b09cbe2c419d`
-  - `org.opencontainers.image.version:1.7.0.14080282`
-  - `panw.builtby.pipeline:14081562`
+  - `org.opencontainers.image.revision:c6ee5d7ac149c17b5fef5f6175491cf1353d7e83`
+  - `org.opencontainers.image.version:1.7.0.15632996`
+  - `panw.builtby.pipeline:15635043`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.24.2`
+  - `VERSION_ID=3.24.4`
   - `PRETTY_NAME="Alpine Linux v3.24"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
 
 ## Docker Trust
 ```
-
-Signatures for demisto/pymispwarninglists:1.7.0.14080282
-
-SIGNED TAG       DIGEST                                                             SIGNERS
-1.7.0.14080282   05e8d6f3282568992f8f003dbebf0fd23b5d098fc2e898f826c626281159e32c   (Repo Admin)
-
-Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
-
-  Repository Key:	23a5bb093a1ecc7bc987a43d4358cb4de0b28afe2e435869aed4c653be12ef46
-  Root Key:	d192dcfff5e2b1f10d4828ec63e31b4ac2ed96231dec472ad4ba2f71cd8a9c5e
-
+No trust data is available
 ```
 
 ## `Python Packages`
@@ -51,7 +41,7 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 ### `anyio`
 
 * Summary: High-level concurrency and networking framework on top of asyncio or Trio
-* Version: 4.15.1
+* Version: 4.16.0
 * Pypi: https://pypi.org/project/anyio/
 * Homepage: None
 * Author: Alex Grönholm <alex.gronholm@nextday.fi>
@@ -77,7 +67,7 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.4.3
+* Version: 1.5.1
 * Pypi: https://pypi.org/project/dateparser/
 * Homepage: None
 * Author: Scrapinghub <opensource@zyte.com>
@@ -85,7 +75,7 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 ### `deepmerge`
 
 * Summary: A toolset for deeply merging Python dictionaries.
-* Version: 3.0.1
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/deepmerge/
 * Homepage: None
 * Author: Yusuke Tsutsumi <yusuke@tsutsumi.io>
@@ -107,7 +97,6 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
-* License :: OSI Approved :: MIT License
 
 ### `funcy`
 
@@ -139,7 +128,7 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 ### `httpx`
 
 * Summary: The next generation HTTP client.
-* Version: 0.28.1
+* Version: 0.29.0
 * Pypi: https://pypi.org/project/httpx/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>
@@ -173,7 +162,7 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 ### `packaging`
 
 * Summary: Core utilities for Python packages
-* Version: 26.3
+* Version: 26.4
 * Pypi: https://pypi.org/project/packaging/
 * Homepage: None
 * Author: Donald Stufft <donald@stufft.io>
@@ -181,7 +170,7 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.2.2
+* Version: 26.3
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -207,17 +196,15 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 ### `python-dateutil`
 
 * Summary: Extensions to the standard Python datetime module
-* Version: 2.9.0.post0
+* Version: 4.0.0
 * Pypi: https://pypi.org/project/python-dateutil/
-* Homepage: https://github.com/dateutil/dateutil
-* Author: Gustavo Niemeyer gustavo@niemeyer.net
-* License :: OSI Approved :: Apache Software License
-* License :: OSI Approved :: BSD License
+* Homepage: None
+* Author: Gustavo Niemeyer <gustavo@niemeyer.net>
 
 ### `pytz`
 
 * Summary: World timezone definitions, modern and historical
-* Version: 2026.5
+* Version: 2026.6
 * Pypi: https://pypi.org/project/pytz/
 * Homepage: http://pythonhosted.org/pytz
 * Author: Stuart Bishop stuart@stuartbishop.net
@@ -226,7 +213,7 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -235,7 +222,7 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.9.29
+* Version: 2026.12.6
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -270,19 +257,10 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 ### `setuptools`
 
 * Summary: Most extensible Python build backend with support for C/C++ extension modules
-* Version: 84.0.0
+* Version: 84.2.1
 * Pypi: https://pypi.org/project/setuptools/
 * Homepage: None
 * Author: Python Packaging Authority <distutils-sig@python.org>
-
-### `six`
-
-* Summary: Python 2 and 3 compatibility utilities
-* Version: 1.17.0
-* Pypi: https://pypi.org/project/six/
-* Homepage: https://github.com/benjaminp/six
-* Author: Benjamin Peterson benjamin@python.org
-* License :: OSI Approved :: MIT License
 
 ### `tldextract`
 
@@ -300,10 +278,19 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 * Homepage: None
 * Author: "Guido van Rossum, Jukka Lehtosalo, Łukasz Langa, Michael Lee" <levkivskyi@gmail.com>
 
+### `tzdata`
+
+* Summary: Provider of IANA time zone data
+* Version: 2026.6
+* Pypi: https://pypi.org/project/tzdata/
+* Homepage: https://github.com/python/tzdata
+* Author: Python Software Foundation datetime-sig@python.org
+* License: Apache-2.0
+
 ### `tzlocal`
 
 * Summary: tzinfo object for the local timezone
-* Version: 5.4.4
+* Version: 5.4.5
 * Pypi: https://pypi.org/project/tzlocal/
 * Homepage: None
 * Author: Lennart Regebro <regebro@gmail.com>
@@ -326,41 +313,41 @@ Administrative keys for demisto/pymispwarninglists:1.7.0.14080282
 
 ## `OS Packages`
 
-* .python-rundeps-20260917.215302 noarch {.python-rundeps}
+* .python-rundeps-20261105.193119 noarch {.python-rundeps}
 * alpine-baselayout-3.7.2-r1 x86_64 {alpine-baselayout}
 * alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.24.2-r0 x86_64 {alpine-base}
-* apk-tools-3.0.8-r0 x86_64 {apk-tools}
-* busybox-1.37.0-r31 x86_64 {busybox}
-* busybox-binsh-1.37.0-r31 x86_64 {busybox}
-* ca-certificates-20260909-r0 x86_64 {ca-certificates}
-* ca-certificates-bundle-20260909-r0 x86_64 {ca-certificates}
+* alpine-release-3.24.4-r0 x86_64 {alpine-base}
+* apk-tools-3.0.11-r0 x86_64 {apk-tools}
+* busybox-1.37.0-r32 x86_64 {busybox}
+* busybox-binsh-1.37.0-r32 x86_64 {busybox}
+* ca-certificates-20261020-r0 x86_64 {ca-certificates}
+* ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * gdbm-1.26-r0 x86_64 {gdbm}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
-* krb5-libs-1.22.2-r1 x86_64 {krb5}
-* libapk-3.0.8-r0 x86_64 {apk-tools}
+* krb5-libs-1.22.3-r0 x86_64 {krb5}
+* libapk-3.0.11-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
-* libcrypto3-3.5.9-r0 x86_64 {openssl}
-* libffi-3.5.2-r1 x86_64 {libffi}
+* libcrypto3-3.5.10-r0 x86_64 {openssl}
+* libffi-3.8.2-r0 x86_64 {libffi}
 * libintl-1.0-r0 x86_64 {gettext}
 * libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
 * libnsl-2.0.1-r2 x86_64 {libnsl}
 * libpanelw-6.6_p20260516-r0 x86_64 {ncurses}
-* libssl3-3.5.9-r0 x86_64 {openssl}
+* libssl3-3.5.10-r0 x86_64 {openssl}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
 * libuuid-2.42.3-r1 x86_64 {util-linux}
 * libverto-0.3.2-r2 x86_64 {libverto}
 * musl-1.2.6-r3 x86_64 {musl}
-* musl-utils-1.2.6-r2 x86_64 {musl}
+* musl-utils-1.2.6-r3 x86_64 {musl}
 * ncurses-terminfo-base-6.6_p20260516-r0 x86_64 {ncurses}
 * readline-8.3.3-r1 x86_64 {readline}
 * scanelf-1.3.9-r1 x86_64 {pax-utils}
 * sqlite-libs-3.53.4-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r31 x86_64 {busybox}
-* tzdata-2026e-r0 x86_64 {tzdata}
-* xz-libs-5.8.4-r0 x86_64 {xz}
-* zlib-1.3.2-r1 x86_64 {zlib}
+* ssl_client-1.37.0-r32 x86_64 {busybox}
+* tzdata-2026f-r0 x86_64 {tzdata}
+* xz-libs-5.8.5-r0 x86_64 {xz}
+* zlib-1.4-r0 x86_64 {zlib}

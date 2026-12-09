@@ -1,25 +1,25 @@
-# `demisto/chromium:157.0.8103.14745846`
+# `demisto/chromium:158.0.8127.15611968`
 
 ## Docker Metadata
-- Image Size: 871.34 MB
-- Image ID: `sha256:0d734b3bac4ae38440e39c6c64a6d46157e0f1537ebac4d8fa3a1ecc6ca21d79`
-- Created: `2026-11-15T10:36:21.308472073Z`
+- Image Size: 887.20 MB
+- Image ID: `sha256:8c8d5a0f6028e180d7f6c58ad471ae8309e56f0e2dfa652cf514910df57c1c88`
+- Created: `2026-12-08T13:49:08.514925763Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.15`
-  - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/chromium:157.0.8103.14745846`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/chromium:158.0.8127.15611968`
   - `CHROME_EXE=/opt/google/chrome/google-chrome`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:3e09f0d76a5d956a29ab5de1bc8e08dcdca68fdb`
-  - `org.opencontainers.image.version:157.0.8103.14745846`
-  - `panw.builtby.pipeline:14749386`
+  - `org.opencontainers.image.revision:cb4636d7f577431f333b156e5ff7f1a095d2f79f`
+  - `org.opencontainers.image.version:158.0.8127.15611968`
+  - `panw.builtby.pipeline:15616367`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -29,7 +29,7 @@
   - `VERSION_ID="13"`
   - `VERSION="13 (trixie)"`
   - `VERSION_CODENAME=trixie`
-  - `DEBIAN_VERSION_FULL=13.7`
+  - `DEBIAN_VERSION_FULL=13.8`
   - `ID=debian`
   - `HOME_URL="https://www.debian.org/"`
   - `SUPPORT_URL="https://www.debian.org/support"`
@@ -63,7 +63,7 @@ No trust data is available
 ### `certifi`
 
 * Summary: Python package for providing Mozilla's CA Bundle.
-* Version: 2026.10.23
+* Version: 2026.11.20
 * Pypi: https://pypi.org/project/certifi/
 * Homepage: https://github.com/certifi/python-certifi
 * Author: Kenneth Reitz me@kennethreitz.com
@@ -72,7 +72,7 @@ No trust data is available
 ### `charset-normalizer`
 
 * Summary: The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.
-* Version: 3.5.2
+* Version: 3.5.3
 * Pypi: https://pypi.org/project/charset-normalizer/
 * Homepage: None
 * Author: "Ahmed R. TAHRI" <tahri.ahmed@proton.me>
@@ -81,7 +81,7 @@ No trust data is available
 ### `click`
 
 * Summary: Composable command line interface toolkit
-* Version: 8.5.0
+* Version: 8.5.1
 * Pypi: https://pypi.org/project/click/
 * Homepage: None
 * Author: None
@@ -89,7 +89,7 @@ No trust data is available
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.4.3
+* Version: 1.5.1
 * Pypi: https://pypi.org/project/dateparser/
 * Homepage: None
 * Author: Scrapinghub <opensource@zyte.com>
@@ -106,7 +106,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.0.10
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -150,7 +150,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.20
+* Version: 3.21
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -166,7 +166,7 @@ No trust data is available
 ### `numpy`
 
 * Summary: Fundamental package for array computing in Python
-* Version: 2.5.3
+* Version: 2.5.5
 * Pypi: https://pypi.org/project/numpy/
 * Homepage: None
 * Author: Travis E. Oliphant et al.
@@ -193,7 +193,7 @@ No trust data is available
 ### `packaging`
 
 * Summary: Core utilities for Python packages
-* Version: 26.3
+* Version: 26.4
 * Pypi: https://pypi.org/project/packaging/
 * Homepage: None
 * Author: Donald Stufft <donald@stufft.io>
@@ -201,7 +201,7 @@ No trust data is available
 ### `pdf2image`
 
 * Summary: A wrapper around the pdftoppm and pdftocairo command line tools to convert PDF to a PIL Image list.
-* Version: 1.17.0
+* Version: 1.17.1
 * Pypi: https://pypi.org/project/pdf2image/
 * Homepage: https://github.com/Belval/pdf2image
 * Author: Edouard Belval edouard@belval.org
@@ -244,12 +244,11 @@ No trust data is available
 
 ### `pycryptodome`
 
-* Summary: Cryptographic library for Python
-* Version: 3.24.0
+* Summary: Self-contained cryptographic library for Python, classical and post-quantum
+* Version: 4.7.0
 * Pypi: https://pypi.org/project/pycryptodome/
 * Homepage: None
 * Author: Helder Eijs <helderijs@gmail.com>
-* License: BSD, Public Domain
 
 ### `PyPDF2`
 
@@ -272,11 +271,10 @@ No trust data is available
 ### `python-dateutil`
 
 * Summary: Extensions to the standard Python datetime module
-* Version: 2.9.0.post0
+* Version: 4.0.0
 * Pypi: https://pypi.org/project/python-dateutil/
 * Homepage: None
 * Author: Gustavo Niemeyer <gustavo@niemeyer.net>
-* License: Dual License
 
 ### `python-dotenv`
 
@@ -290,7 +288,7 @@ No trust data is available
 ### `pytz`
 
 * Summary: World timezone definitions, modern and historical
-* Version: 2026.5
+* Version: 2026.6
 * Pypi: https://pypi.org/project/pytz/
 * Homepage: http://pythonhosted.org/pytz
 * Author: Stuart Bishop stuart@stuartbishop.net
@@ -308,7 +306,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -317,7 +315,7 @@ No trust data is available
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.9.29
+* Version: 2026.11.19
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -352,7 +350,7 @@ No trust data is available
 ### `selenium`
 
 * Summary: Official Python bindings for Selenium WebDriver
-* Version: 4.50.0
+* Version: 4.54.0
 * Pypi: https://pypi.org/project/selenium/
 * Homepage: https://www.selenium.dev
 * Author: None
@@ -405,7 +403,7 @@ No trust data is available
 ### `trio`
 
 * Summary: A friendly Python library for async concurrency and I/O
-* Version: 0.34.0
+* Version: 0.35.0
 * Pypi: https://pypi.org/project/trio/
 * Homepage: None
 * Author: "Nathaniel J. Smith" <njs@pobox.com>
@@ -427,10 +425,19 @@ No trust data is available
 * Homepage: None
 * Author: "Guido van Rossum, Jukka Lehtosalo, Łukasz Langa, Michael Lee" <levkivskyi@gmail.com>
 
+### `tzdata`
+
+* Summary: Provider of IANA time zone data
+* Version: 2026.6
+* Pypi: https://pypi.org/project/tzdata/
+* Homepage: https://github.com/python/tzdata
+* Author: Python Software Foundation datetime-sig@python.org
+* License: Apache-2.0
+
 ### `tzlocal`
 
 * Summary: tzinfo object for the local timezone
-* Version: 5.4.4
+* Version: 5.4.5
 * Pypi: https://pypi.org/project/tzlocal/
 * Homepage: None
 * Author: Lennart Regebro <regebro@gmail.com>
@@ -482,9 +489,9 @@ No trust data is available
 * adwaita-icon-theme	48.1-1
 * alsa-topology-conf	1.2.5.1-3
 * alsa-ucm-conf	1.2.14-1
-* apt	3.0.3
+* apt	3.0.4
 * at-spi2-common	2.56.2-1+deb13u2
-* base-files	13.8+deb13u7
+* base-files	13.8+deb13u8
 * base-passwd	3.6.7
 * bash	5.2.37-2+b10
 * binutils	2.44-3
@@ -544,7 +551,7 @@ No trust data is available
 * gnupg	2.4.7-21+deb13u1
 * gnupg-l10n	2.4.7-21+deb13u1
 * gnupg2	2.4.7-21+deb13u1
-* google-chrome-stable	157.0.8103.78-1
+* google-chrome-stable	158.0.8127.107-1
 * gpg	2.4.7-21+deb13u1+b5
 * gpg-agent	2.4.7-21+deb13u1+b5
 * gpg-wks-client	2.4.7-21+deb13u1+b5
@@ -559,14 +566,14 @@ No trust data is available
 * imagemagick-7-common	8:7.1.1.43+dfsg1-1+deb13u14
 * imagemagick-7.q16	8:7.1.1.43+dfsg1-1+deb13u14
 * init-system-helpers	1.69~deb13u1
-* krb5-multidev:amd64	1.21.3-5+deb13u1
+* krb5-multidev:amd64	1.21.3-5+deb13u2
 * libacl1:amd64	2.3.2-2+b1
 * libalgorithm-diff-perl	1.201-1
 * libalgorithm-diff-xs-perl	0.04-9
 * libalgorithm-merge-perl	0.08-5
 * libaom3:amd64	3.12.1-1+deb13u1
 * libapparmor1:amd64	4.1.0-1
-* libapt-pkg7.0:amd64	3.0.3
+* libapt-pkg7.0:amd64	3.0.4
 * libarchive13t64:amd64	3.7.4-4+deb13u1
 * libasan8:amd64	14.2.0-19
 * libasound2-data	1.2.14-1+deb13u1
@@ -593,10 +600,10 @@ No trust data is available
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
 * libbz2-dev:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u4
-* libc-dev-bin	2.41-12+deb13u4
-* libc6-dev:amd64	2.41-12+deb13u4
-* libc6:amd64	2.41-12+deb13u4
+* libc-bin	2.41-12+deb13u5
+* libc-dev-bin	2.41-12+deb13u5
+* libc6-dev:amd64	2.41-12+deb13u5
+* libc6:amd64	2.41-12+deb13u5
 * libcairo-gobject2:amd64	1.18.4-1+b1
 * libcairo-script-interpreter2:amd64	1.18.4-1+b1
 * libcairo2-dev:amd64	1.18.4-1+b1
@@ -622,7 +629,7 @@ No trust data is available
 * libdb5.3t64:amd64	5.3.28+dfsg2-9
 * libdbus-1-3:amd64	1.16.2-2
 * libdconf1:amd64	0.40.0-5
-* libde265-0:amd64	1.0.15-1+deb13u2
+* libde265-0:amd64	1.1.3-0+deb13u1
 * libdebconfclient0:amd64	0.280
 * libdeflate-dev:amd64	1.23-2
 * libdeflate0:amd64	1.23-2
@@ -659,8 +666,8 @@ No trust data is available
 * libfontconfig-dev:amd64	2.15.0-2.3
 * libfontconfig1:amd64	2.15.0-2.3
 * libfontenc1:amd64	1:1.1.8-1+b2
-* libfreetype-dev:amd64	2.13.3+dfsg-1+deb13u1
-* libfreetype6:amd64	2.13.3+dfsg-1+deb13u1
+* libfreetype-dev:amd64	2.13.3+dfsg-1+deb13u2
+* libfreetype6:amd64	2.13.3+dfsg-1+deb13u2
 * libfribidi0:amd64	1.0.16-1
 * libgbm1:amd64	25.0.7-2+deb13u1
 * libgcc-14-dev:amd64	14.2.0-19
@@ -698,17 +705,17 @@ No trust data is available
 * libgomp1:amd64	14.2.0-19
 * libgpg-error-dev:amd64	1.51-4
 * libgpg-error0:amd64	1.51-4
-* libgpgme11t64:amd64	1.24.2-3
-* libgpgmepp-dev:amd64	1.24.2-3
-* libgpgmepp-doc	1.24.2-3
-* libgpgmepp6t64:amd64	1.24.2-3
+* libgpgme11t64:amd64	1.24.2-3+deb13u1
+* libgpgmepp-dev:amd64	1.24.2-3+deb13u1
+* libgpgmepp-doc	1.24.2-3+deb13u1
+* libgpgmepp6t64:amd64	1.24.2-3+deb13u1
 * libgprofng0:amd64	2.44-3
 * libgraphite2-3:amd64	1.3.14-2+deb13u1
 * libgs-common	10.05.1~dfsg-1+deb13u3
 * libgs10-common	10.05.1~dfsg-1+deb13u3
 * libgs10:amd64	10.05.1~dfsg-1+deb13u3
-* libgssapi-krb5-2:amd64	1.21.3-5+deb13u1
-* libgssrpc4t64:amd64	1.21.3-5+deb13u1
+* libgssapi-krb5-2:amd64	1.21.3-5+deb13u2
+* libgssrpc4t64:amd64	1.21.3-5+deb13u2
 * libgtk-3-0t64:amd64	3.24.49-3
 * libgtk-3-common	3.24.49-3
 * libgudev-1.0-0:amd64	238-6
@@ -757,14 +764,14 @@ No trust data is available
 * libjsoncpp26:amd64	1.9.6-3
 * libjxr-tools	1.2~git20170615.f752187-5.3
 * libjxr0t64:amd64	1.2~git20170615.f752187-5.3
-* libk5crypto3:amd64	1.21.3-5+deb13u1
-* libkadm5clnt-mit12:amd64	1.21.3-5+deb13u1
-* libkadm5srv-mit12:amd64	1.21.3-5+deb13u1
-* libkdb5-10t64:amd64	1.21.3-5+deb13u1
+* libk5crypto3:amd64	1.21.3-5+deb13u2
+* libkadm5clnt-mit12:amd64	1.21.3-5+deb13u2
+* libkadm5srv-mit12:amd64	1.21.3-5+deb13u2
+* libkdb5-10t64:amd64	1.21.3-5+deb13u2
 * libkeyutils1:amd64	1.6.3-6
-* libkrb5-3:amd64	1.21.3-5+deb13u1
-* libkrb5-dev:amd64	1.21.3-5+deb13u1
-* libkrb5support0:amd64	1.21.3-5+deb13u1
+* libkrb5-3:amd64	1.21.3-5+deb13u2
+* libkrb5-dev:amd64	1.21.3-5+deb13u2
+* libkrb5support0:amd64	1.21.3-5+deb13u2
 * libksba8:amd64	1.6.7-2+b1
 * liblastlog2-2:amd64	2.41.5-0+deb13u1
 * liblcms2-2:amd64	2.16-2+deb13u2
@@ -802,8 +809,8 @@ No trust data is available
 * libnet-ssleay-perl:amd64	1.94-3
 * libnetpbm11t64:amd64	2:11.10.02-1
 * libnettle8t64:amd64	3.10.1-1
-* libnghttp2-14:amd64	1.64.0-1.1+deb13u1
-* libnghttp2-dev:amd64	1.64.0-1.1+deb13u1
+* libnghttp2-14:amd64	1.64.0-1.1+deb13u2
+* libnghttp2-dev:amd64	1.64.0-1.1+deb13u2
 * libnghttp3-9:amd64	1.8.0-1
 * libnghttp3-dev:amd64	1.8.0-1
 * libngtcp2-16:amd64	1.11.0-1+deb13u1
@@ -816,7 +823,7 @@ No trust data is available
 * libnss3-dev:amd64	2:3.110-1+deb13u5
 * libnss3:amd64	2:3.110-1+deb13u5
 * libnuma1:amd64	2.0.19-1
-* libopenexr-3-1-30:amd64	3.2.12-1~deb13u1
+* libopenexr-3-1-30:amd64	3.2.12-1~deb13u2
 * libopengl-dev:amd64	1.7.0-1+b2
 * libopengl0:amd64	1.7.0-1+b2
 * libopenjp2-7-dev:amd64	2.5.3-2.1~deb13u2
@@ -897,8 +904,8 @@ No trust data is available
 * libsqlite3-0:amd64	3.46.1-7+deb13u2
 * libssh2-1-dev:amd64	1.11.1-1+deb13u2
 * libssh2-1t64:amd64	1.11.1-1+deb13u2
-* libssl-dev:amd64	3.5.7-1~deb13u3
-* libssl3t64:amd64	3.5.7-1~deb13u3
+* libssl-dev:amd64	3.5.10-1~deb13u1
+* libssl3t64:amd64	3.5.10-1~deb13u1
 * libstdc++-14-dev:amd64	14.2.0-19
 * libstdc++6:amd64	14.2.0-19
 * libsysprof-capture-4-dev:amd64	48.0-2
@@ -940,7 +947,7 @@ No trust data is available
 * libwebpdemux2:amd64	1.5.0-0.1
 * libwebpmux3:amd64	1.5.0-0.1
 * libwmflite-0.2-7:amd64	0.2.13-1.1+b3
-* libwww-perl	6.78-1
+* libwww-perl	6.78-1+deb13u1
 * libwww-robotrules-perl	6.02-1
 * libx11-6:amd64	2:1.8.12-1
 * libx11-data	2:1.8.12-1
@@ -1007,11 +1014,11 @@ No trust data is available
 * libxxf86vm1:amd64	1:1.1.4-1+b4
 * libxxhash0:amd64	0.8.3-2
 * libz3-4:amd64	4.13.3-1
-* libzstd-dev:amd64	1.5.7+dfsg-1
-* libzstd1:amd64	1.5.7+dfsg-1
-* linux-libc-dev	6.12.117-1
+* libzstd-dev:amd64	1.5.7+dfsg-1+deb13u1
+* libzstd1:amd64	1.5.7+dfsg-1+deb13u1
+* linux-libc-dev	6.12.121-1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2
+* login.defs	1:4.17.4-2+deb13u1
 * luit	2.0.20240910-1
 * make	4.4.1-2
 * manpages	6.9.1-1
@@ -1027,10 +1034,10 @@ No trust data is available
 * netbase	6.5
 * netpbm	2:11.10.02-1
 * nettle-dev:amd64	3.10.1-1
-* openssl	3.5.7-1~deb13u3
-* openssl-provider-legacy	3.5.7-1~deb13u3
-* passwd	1:4.17.4-2
-* patch	2.8-2
+* openssl	3.5.10-1~deb13u1
+* openssl-provider-legacy	3.5.10-1~deb13u1
+* passwd	1:4.17.4-2+deb13u1
+* patch	2.8-2+deb13u1
 * perl	5.40.1-6+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * perl-modules-5.40	5.40.1-6+deb13u1
@@ -1066,7 +1073,7 @@ No trust data is available
 * tigervnc-common	1.15.0+dfsg-2.1~deb13u1
 * tigervnc-standalone-server	1.15.0+dfsg-2.1~deb13u1
 * tigervnc-tools	1.15.0+dfsg-2.1~deb13u1
-* tzdata	2026e-0+deb13u1
+* tzdata	2026f-0+deb13u1
 * util-linux	2.41.5-0+deb13u1
 * uuid-dev:amd64	2.41.5-0+deb13u1
 * wget	1.25.0-2

@@ -1,9 +1,9 @@
-# `demisto/genericsql:1.2.0.15577199`
+# `demisto/genericsql:1.2.0.15611968`
 
 ## Docker Metadata
-- Image Size: 313.50 MB
-- Image ID: `sha256:214442f3ebab3efcbd1b26df0d5df99747c66e4a04dc23984ca27c5d8023ee91`
-- Created: `2026-12-07T16:31:51.100701525Z`
+- Image Size: 313.84 MB
+- Image ID: `sha256:2569199aa60eb66b55ee013d54030e3630affe4d0a5eb62a370f841c05bed0a9`
+- Created: `2026-12-08T13:46:49.694855314Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/genericsql:1.2.0.15577199`
+  - `DOCKER_IMAGE=demisto/genericsql:1.2.0.15611968`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:7006ffe16524b321830877dab4b68f0d7bb32ec8`
-  - `org.opencontainers.image.version:1.2.0.15577199`
-  - `panw.builtby.pipeline:15579680`
+  - `org.opencontainers.image.revision:cb4636d7f577431f333b156e5ff7f1a095d2f79f`
+  - `org.opencontainers.image.version:1.2.0.15611968`
+  - `panw.builtby.pipeline:15616360`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -356,7 +356,7 @@ No trust data is available
 ### `SQLAlchemy`
 
 * Summary: Database Abstraction Library
-* Version: 2.1.9
+* Version: 2.1.10
 * Pypi: https://pypi.org/project/SQLAlchemy/
 * Homepage: None
 * Author: Mike Bayer <mike_mp@zzzcomputing.com>

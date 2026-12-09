@@ -1,48 +1,38 @@
-# `demisto/anthropic:1.0.0.12689358`
+# `demisto/anthropic:1.0.0.15632996`
 
 ## Docker Metadata
-- Image Size: 62.72 MB
-- Image ID: `sha256:a38c0a0996145894785c8ec02880bb8f7804370e28fb6cc116adebb1fd6bd557`
-- Created: `2026-09-03T08:45:14.982816502Z`
+- Image Size: 72.31 MB
+- Image ID: `sha256:e1411d147dd9e8bd58d43dcb7fa182399b41a4ebfcf62f77fcbb7274f35af86b`
+- Created: `2026-12-08T19:49:10.276935561Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.14`
-  - `PYTHON_SHA256=5c8462af5790baf43a321a1559dbe0db06d1be4300fb85fb53c40060668e548a`
-  - `DOCKER_IMAGE=demisto/anthropic:1.0.0.12689358`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/anthropic:1.0.0.15632996`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:96cf78e2a053066400d8da928255a8f385c6a535`
-  - `org.opencontainers.image.version:1.0.0.12689358`
-  - `panw.builtby.pipeline:12692927`
+  - `org.opencontainers.image.revision:c6ee5d7ac149c17b5fef5f6175491cf1353d7e83`
+  - `org.opencontainers.image.version:1.0.0.15632996`
+  - `panw.builtby.pipeline:15635040`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.24.1`
+  - `VERSION_ID=3.24.4`
   - `PRETTY_NAME="Alpine Linux v3.24"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
 
 ## Docker Trust
 ```
-
-Signatures for demisto/anthropic:1.0.0.12689358
-
-SIGNED TAG       DIGEST                                                             SIGNERS
-1.0.0.12689358   a34c6dbf24a8fe86193964cad295b45cb201ad4c0af3f207440ec8d1eeaa30be   (Repo Admin)
-
-Administrative keys for demisto/anthropic:1.0.0.12689358
-
-  Repository Key:	2617f6c9a61902bde807f93e09cf25a0effec88291d98cfe4be996d33408e124
-  Root Key:	f242075666b632d8df93f6d63a5051d1301bbd5ff69a49afb33dd281046f367e
-
+No trust data is available
 ```
 
 ## `Python Packages`
@@ -60,24 +50,24 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `anthropic`
 
 * Summary: The official Python library for the anthropic API
-* Version: 0.122.0
+* Version: 2.18.0
 * Pypi: https://pypi.org/project/anthropic/
 * Homepage: None
 * Author: Anthropic <support@anthropic.com>
-* License :: OSI Approved :: MIT License
+* License :: OSI Approved :: Apache Software License
 
 ### `anyio`
 
 * Summary: High-level concurrency and networking framework on top of asyncio or Trio
-* Version: 4.14.2
+* Version: 4.16.0
 * Pypi: https://pypi.org/project/anyio/
 * Homepage: None
 * Author: Alex Grönholm <alex.gronholm@nextday.fi>
 
 ### `boto3`
 
-* Summary: The AWS SDK for Python
-* Version: 1.43.72
+* Summary: The AWS SDK for Python (Boto3)
+* Version: 1.44.20
 * Pypi: https://pypi.org/project/boto3/
 * Homepage: https://github.com/boto/boto3
 * Author: Amazon Web Services
@@ -86,7 +76,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `botocore`
 
 * Summary: Low-level, data-driven core of boto 3.
-* Version: 1.43.72
+* Version: 1.44.20
 * Pypi: https://pypi.org/project/botocore/
 * Homepage: https://github.com/boto/botocore
 * Author: Amazon Web Services
@@ -95,7 +85,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `certifi`
 
 * Summary: Python package for providing Mozilla's CA Bundle.
-* Version: 2026.7.22
+* Version: 2026.11.20
 * Pypi: https://pypi.org/project/certifi/
 * Homepage: https://github.com/certifi/python-certifi
 * Author: Kenneth Reitz me@kennethreitz.com
@@ -112,7 +102,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `charset-normalizer`
 
 * Summary: The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.
-* Version: 3.5.1
+* Version: 3.5.3
 * Pypi: https://pypi.org/project/charset-normalizer/
 * Homepage: None
 * Author: "Ahmed R. TAHRI" <tahri.ahmed@proton.me>
@@ -121,7 +111,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.0
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -129,7 +119,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.4.2
+* Version: 1.5.1
 * Pypi: https://pypi.org/project/dateparser/
 * Homepage: None
 * Author: Scrapinghub <opensource@zyte.com>
@@ -137,7 +127,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `deepmerge`
 
 * Summary: A toolset for deeply merging Python dictionaries.
-* Version: 3.0
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/deepmerge/
 * Homepage: None
 * Author: Yusuke Tsutsumi <yusuke@tsutsumi.io>
@@ -152,15 +142,6 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 * Author: Christian Heimes christian@python.org
 * License :: OSI Approved :: Python Software Foundation License
 
-### `distro`
-
-* Summary: Distro - an OS platform information API
-* Version: 1.9.0
-* Pypi: https://pypi.org/project/distro/
-* Homepage: https://github.com/python-distro/distro
-* Author: Nir Cohen nir36g@gmail.com
-* License :: OSI Approved :: Apache Software License
-
 ### `docstring_parser`
 
 * Summary: Parse Python docstrings in reST, Google and Numpydoc format
@@ -173,25 +154,24 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 3.32.4
+* Version: 4.3.3
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
-* License :: OSI Approved :: MIT License
 
 ### `funcy`
 
 * Summary: A fancy and practical functional tools
-* Version: 2.0
+* Version: 2.1
 * Pypi: https://pypi.org/project/funcy/
-* Homepage: http://github.com/Suor/funcy
+* Homepage: https://github.com/Suor/funcy
 * Author: Alexander Schepanovski suor.web@gmail.com
 * License :: OSI Approved :: BSD License
 
 ### `google-auth`
 
 * Summary: Google Authentication Library
-* Version: 2.56.3
+* Version: 2.63.3
 * Pypi: https://pypi.org/project/google-auth/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth
 * Author: Google Cloud Platform googleapis-packages@google.com
@@ -215,11 +195,29 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 * Author: Tom Christie <tom@tomchristie.com>
 * License :: OSI Approved :: BSD License
 
+### `httpcore2`
+
+* Summary: A minimal low-level HTTP client.
+* Version: 2.18.1
+* Pypi: https://pypi.org/project/httpcore2/
+* Homepage: None
+* Author: Tom Christie <tom@tomchristie.com>
+* License :: OSI Approved :: BSD License
+
 ### `httpx`
 
 * Summary: The next generation HTTP client.
-* Version: 0.28.1
+* Version: 0.29.0
 * Pypi: https://pypi.org/project/httpx/
+* Homepage: None
+* Author: Tom Christie <tom@tomchristie.com>
+* License :: OSI Approved :: BSD License
+
+### `httpx2`
+
+* Summary: The next generation HTTP client.
+* Version: 2.18.1
+* Pypi: https://pypi.org/project/httpx2/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>
 * License :: OSI Approved :: BSD License
@@ -227,7 +225,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.18
+* Version: 3.21
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -235,7 +233,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `jiter`
 
 * Summary: Fast iterable JSON parser.
-* Version: 0.16.0
+* Version: 0.19.0
 * Pypi: https://pypi.org/project/jiter/
 * Homepage: https://github.com/pydantic/jiter/
 * Author: Samuel Colvin <s@muelcolvin.com>
@@ -252,7 +250,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `more-itertools`
 
 * Summary: More routines for operating on iterables, beyond itertools
-* Version: 11.1.0
+* Version: 11.2.1
 * Pypi: https://pypi.org/project/more-itertools/
 * Homepage: None
 * Author: Erik Rose <erikrose@grinchcentral.com>
@@ -266,10 +264,18 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 * Author: Philippe Lagadec nospam@decalage.info
 * License :: OSI Approved :: BSD License
 
+### `opentelemetry-api`
+
+* Summary: OpenTelemetry Python API
+* Version: 1.46.1
+* Pypi: https://pypi.org/project/opentelemetry-api/
+* Homepage: None
+* Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
+
 ### `packaging`
 
 * Summary: Core utilities for Python packages
-* Version: 26.3
+* Version: 26.4
 * Pypi: https://pypi.org/project/packaging/
 * Homepage: None
 * Author: Donald Stufft <donald@stufft.io>
@@ -277,7 +283,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.2.1
+* Version: 26.3
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -286,7 +292,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `pyasn1`
 
 * Summary: Pure-Python implementation of ASN.1 types and DER/BER/CER codecs (X.208)
-* Version: 0.6.4
+* Version: 0.6.5
 * Pypi: https://pypi.org/project/pyasn1/
 * Homepage: None
 * Author: Ilya Etingof <etingof@gmail.com>
@@ -304,7 +310,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `pycparser`
 
 * Summary: C parser in Python
-* Version: 3.0
+* Version: 3.12
 * Pypi: https://pypi.org/project/pycparser/
 * Homepage: None
 * Author: Eli Bendersky <eliben@gmail.com>
@@ -312,7 +318,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `pydantic`
 
 * Summary: Data validation using Python type hints
-* Version: 2.13.4
+* Version: 2.14.4
 * Pypi: https://pypi.org/project/pydantic/
 * Homepage: None
 * Author: Samuel Colvin <s@muelcolvin.com>, Eric Jolibois <em.jolibois@gmail.com>, Hasan Ramezani <hasan.r67@gmail.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, Terrence Dorsey <terry@pydantic.dev>, David Montague <david@pydantic.dev>, Serge Matveenko <lig@countzero.co>, Marcelo Trylesinski <marcelotryle@gmail.com>, Sydney Runkle <sydneymarierunkle@gmail.com>, David Hewitt <mail@davidhewitt.dev>, Alex Hall <alex.mojaki@gmail.com>, Victorien Plot <contact@vctrn.dev>
@@ -320,7 +326,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `pydantic_core`
 
 * Summary: Core functionality for Pydantic validation and serialization
-* Version: 2.46.4
+* Version: 2.50.5
 * Pypi: https://pypi.org/project/pydantic_core/
 * Homepage: https://github.com/pydantic/pydantic
 * Author: Samuel Colvin <s@muelcolvin.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, David Montague <david@pydantic.dev>, David Hewitt <mail@davidhewitt.dev>, Sydney Runkle <sydneymarierunkle@gmail.com>, Victorien Plot <contact@vctrn.dev>
@@ -339,15 +345,14 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 * Summary: Extensions to the standard Python datetime module
 * Version: 2.9.0.post0
 * Pypi: https://pypi.org/project/python-dateutil/
-* Homepage: https://github.com/dateutil/dateutil
-* Author: Gustavo Niemeyer gustavo@niemeyer.net
-* License :: OSI Approved :: Apache Software License
-* License :: OSI Approved :: BSD License
+* Homepage: None
+* Author: Gustavo Niemeyer <gustavo@niemeyer.net>
+* License: Dual License
 
 ### `pytz`
 
 * Summary: World timezone definitions, modern and historical
-* Version: 2026.3.post1
+* Version: 2026.6
 * Pypi: https://pypi.org/project/pytz/
 * Homepage: http://pythonhosted.org/pytz
 * Author: Stuart Bishop stuart@stuartbishop.net
@@ -356,7 +361,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -365,7 +370,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.7.19
+* Version: 2026.12.6
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -400,7 +405,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `s3transfer`
 
 * Summary: An Amazon S3 Transfer Manager
-* Version: 0.19.2
+* Version: 0.19.3
 * Pypi: https://pypi.org/project/s3transfer/
 * Homepage: https://github.com/boto/s3transfer
 * Author: Amazon Web Services kyknapp1@gmail.com
@@ -409,7 +414,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `setuptools`
 
 * Summary: Most extensible Python build backend with support for C/C++ extension modules
-* Version: 84.0.0
+* Version: 84.2.1
 * Pypi: https://pypi.org/project/setuptools/
 * Homepage: None
 * Author: Python Packaging Authority <distutils-sig@python.org>
@@ -436,10 +441,18 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `tldextract`
 
 * Summary: Accurately separates a URL's subdomain, domain, and public suffix, using the Public Suffix List (PSL). By default, this includes the public ICANN TLDs and their exceptions. You can optionally support the Public Suffix List's private domains as well.
-* Version: 5.3.2
+* Version: 5.4.0
 * Pypi: https://pypi.org/project/tldextract/
 * Homepage: None
 * Author: John Kurkowski <john.kurkowski@gmail.com>
+
+### `truststore`
+
+* Summary: Verify certificates using native system trust stores
+* Version: 0.10.5
+* Pypi: https://pypi.org/project/truststore/
+* Homepage: None
+* Author: Seth Michael Larson <sethmichaellarson@gmail.com>, David Glick <david@glicksoftware.com>
 
 ### `typing_extensions`
 
@@ -452,15 +465,24 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `typing-inspection`
 
 * Summary: Runtime typing introspection tools
-* Version: 0.4.4
+* Version: 0.4.5
 * Pypi: https://pypi.org/project/typing-inspection/
 * Homepage: None
 * Author: Victorien Plot <contact@vctrn.dev>
 
+### `tzdata`
+
+* Summary: Provider of IANA time zone data
+* Version: 2026.6
+* Pypi: https://pypi.org/project/tzdata/
+* Homepage: https://github.com/python/tzdata
+* Author: Python Software Foundation datetime-sig@python.org
+* License: Apache-2.0
+
 ### `tzlocal`
 
 * Summary: tzinfo object for the local timezone
-* Version: 5.4.4
+* Version: 5.4.5
 * Pypi: https://pypi.org/project/tzlocal/
 * Homepage: None
 * Author: Lennart Regebro <regebro@gmail.com>
@@ -468,7 +490,7 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.7.0
+* Version: 2.8.0
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>
@@ -483,41 +505,41 @@ Administrative keys for demisto/anthropic:1.0.0.12689358
 
 ## `OS Packages`
 
-* .python-rundeps-20260813.193941 noarch {.python-rundeps}
+* .python-rundeps-20261105.193119 noarch {.python-rundeps}
 * alpine-baselayout-3.7.2-r1 x86_64 {alpine-baselayout}
 * alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.24.1-r0 x86_64 {alpine-base}
-* apk-tools-3.0.7-r0 x86_64 {apk-tools}
-* busybox-1.37.0-r31 x86_64 {busybox}
-* busybox-binsh-1.37.0-r31 x86_64 {busybox}
-* ca-certificates-20260611-r0 x86_64 {ca-certificates}
-* ca-certificates-bundle-20260611-r0 x86_64 {ca-certificates}
+* alpine-release-3.24.4-r0 x86_64 {alpine-base}
+* apk-tools-3.0.11-r0 x86_64 {apk-tools}
+* busybox-1.37.0-r32 x86_64 {busybox}
+* busybox-binsh-1.37.0-r32 x86_64 {busybox}
+* ca-certificates-20261020-r0 x86_64 {ca-certificates}
+* ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * gdbm-1.26-r0 x86_64 {gdbm}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
-* krb5-libs-1.22.2-r1 x86_64 {krb5}
-* libapk-3.0.7-r0 x86_64 {apk-tools}
+* krb5-libs-1.22.3-r0 x86_64 {krb5}
+* libapk-3.0.11-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
-* libcrypto3-3.5.8-r0 x86_64 {openssl}
-* libffi-3.5.2-r1 x86_64 {libffi}
+* libcrypto3-3.5.10-r0 x86_64 {openssl}
+* libffi-3.8.2-r0 x86_64 {libffi}
 * libintl-1.0-r0 x86_64 {gettext}
 * libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
 * libnsl-2.0.1-r2 x86_64 {libnsl}
 * libpanelw-6.6_p20260516-r0 x86_64 {ncurses}
-* libssl3-3.5.8-r0 x86_64 {openssl}
+* libssl3-3.5.10-r0 x86_64 {openssl}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
-* libuuid-2.42.1-r0 x86_64 {util-linux}
+* libuuid-2.42.3-r1 x86_64 {util-linux}
 * libverto-0.3.2-r2 x86_64 {libverto}
-* musl-1.2.6-r2 x86_64 {musl}
-* musl-utils-1.2.6-r2 x86_64 {musl}
+* musl-1.2.6-r3 x86_64 {musl}
+* musl-utils-1.2.6-r3 x86_64 {musl}
 * ncurses-terminfo-base-6.6_p20260516-r0 x86_64 {ncurses}
 * readline-8.3.3-r1 x86_64 {readline}
 * scanelf-1.3.9-r1 x86_64 {pax-utils}
 * sqlite-libs-3.53.4-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r31 x86_64 {busybox}
-* tzdata-2026c-r0 x86_64 {tzdata}
-* xz-libs-5.8.3-r0 x86_64 {xz}
-* zlib-1.3.2-r0 x86_64 {zlib}
+* ssl_client-1.37.0-r32 x86_64 {busybox}
+* tzdata-2026f-r0 x86_64 {tzdata}
+* xz-libs-5.8.5-r0 x86_64 {xz}
+* zlib-1.4-r0 x86_64 {zlib}

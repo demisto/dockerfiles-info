@@ -1,9 +1,9 @@
-# `demisto/demisto-sdk:1.39.14.14648826`
+# `demisto/demisto-sdk:1.39.14.15611968`
 
 ## Docker Metadata
-- Image Size: 680.90 MB
-- Image ID: `sha256:bd94de796f15d006009cf1635d2f485edc43213a91154dd90a4d5b4d4fad8bcc`
-- Created: `2026-11-11T16:18:33.107092953Z`
+- Image Size: 691.56 MB
+- Image ID: `sha256:67cd1b2d223958339346025ce1febd989785488779d51e29d364ce0974ce26cf`
+- Created: `2026-12-08T13:47:01.453006328Z`
 - Arch: `linux`/`amd64`
 - Command: `["demisto-sdk","--help"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/demisto-sdk:1.39.14.14648826`
+  - `DOCKER_IMAGE=demisto/demisto-sdk:1.39.14.15611968`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:32a1c31a48735dc5a258a92c5b634b2593e2f38f`
-  - `org.opencontainers.image.version:1.39.14.14648826`
-  - `panw.builtby.pipeline:14650949`
+  - `org.opencontainers.image.revision:cb4636d7f577431f333b156e5ff7f1a095d2f79f`
+  - `org.opencontainers.image.version:1.39.14.15611968`
+  - `panw.builtby.pipeline:15616364`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -28,7 +28,7 @@
   - `VERSION_ID="13"`
   - `VERSION="13 (trixie)"`
   - `VERSION_CODENAME=trixie`
-  - `DEBIAN_VERSION_FULL=13.7`
+  - `DEBIAN_VERSION_FULL=13.8`
   - `ID=debian`
   - `HOME_URL="https://www.debian.org/"`
   - `SUPPORT_URL="https://www.debian.org/support"`
@@ -92,7 +92,7 @@ No trust data is available
 * Pypi: https://pypi.org/project/bcrypt/
 * Homepage: None
 * Author: The Python Cryptographic Authority developers <cryptography-dev@python.org>
-* License :: OSI Approved :: Apache Software License
+* License: Apache-2.0
 
 ### `beautifulsoup4`
 
@@ -170,9 +170,9 @@ No trust data is available
 * Summary: Pickler class to extend the standard pickle.Pickler functionality
 * Version: 3.1.2
 * Pypi: https://pypi.org/project/cloudpickle/
-* Homepage: https://github.com/cloudpipe/cloudpickle
-* Author: The cloudpickle developer team cloudpipe@googlegroups.com
-* License :: OSI Approved :: BSD License
+* Homepage: None
+* Author: The cloudpickle developer team <cloudpipe@googlegroups.com>
+* License: BSD-3-Clause
 
 ### `coloredlogs`
 
@@ -419,7 +419,7 @@ No trust data is available
 * Summary: A python wrapper of the C library 'Google CRC32C'
 * Version: 1.8.0
 * Pypi: https://pypi.org/project/google-crc32c/
-* Homepage: https://github.com/googleapis/python-crc32c
+* Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-crc32c
 * Author: Google LLC googleapis-packages@google.com
 * License :: BSD 3-Clause License
 
@@ -541,9 +541,9 @@ No trust data is available
 * Summary: A port of Ruby on Rails inflector to Python
 * Version: 0.5.1
 * Pypi: https://pypi.org/project/inflection/
-* Homepage: https://github.com/jpvanhal/inflection
-* Author: Janne Vanhala janne.vanhala@gmail.com
-* License :: OSI Approved :: MIT License
+* Homepage: None
+* Author: Janne Vanhala <janne.vanhala@gmail.com>
+* License: MIT
 
 ### `iniconfig`
 
@@ -1208,7 +1208,7 @@ No trust data is available
 ### `soupsieve`
 
 * Summary: A modern CSS selector implementation for Beautiful Soup.
-* Version: 2.9.2
+* Version: 4.0
 * Pypi: https://pypi.org/project/soupsieve/
 * Homepage: None
 * Author: Isaac Muse <Isaac.Muse@gmail.com>
@@ -1313,7 +1313,7 @@ No trust data is available
 * Version: 0.13.7
 * Pypi: https://pypi.org/project/uv/
 * Homepage: https://pypi.org/project/uv/
-* Author: "Astral Software Inc." <hey@astral.sh>
+* Author: Astral Software Inc., OpenAI hey@astral.sh
 
 ### `virtualenv`
 
@@ -1380,7 +1380,7 @@ No trust data is available
 * adduser	3.152
 * apt	3.0.4
 * apt-transport-https	3.0.4
-* base-files	13.8+deb13u7
+* base-files	13.8+deb13u8
 * base-passwd	3.6.7
 * bash	5.2.37-2+b10
 * bash-completion	1:2.16.0-7
@@ -1443,8 +1443,8 @@ No trust data is available
 * hostname	3.25
 * init-system-helpers	1.69~deb13u1
 * javascript-common	12+nmu1
-* krb5-locales	1.21.3-5+deb13u1
-* krb5-multidev:amd64	1.21.3-5+deb13u1
+* krb5-locales	1.21.3-5+deb13u2
+* krb5-multidev:amd64	1.21.3-5+deb13u2
 * less	668-1
 * libacl1:amd64	2.3.2-2+b1
 * libaec-dev:amd64	1.1.3-1+b1
@@ -1466,10 +1466,10 @@ No trust data is available
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
 * libbz2-dev:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u4
-* libc-dev-bin	2.41-12+deb13u4
-* libc6-dev:amd64	2.41-12+deb13u4
-* libc6:amd64	2.41-12+deb13u4
+* libc-bin	2.41-12+deb13u5
+* libc-dev-bin	2.41-12+deb13u5
+* libc6-dev:amd64	2.41-12+deb13u5
+* libc6:amd64	2.41-12+deb13u5
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcbor0.10:amd64	0.10.2-2
@@ -1499,8 +1499,8 @@ No trust data is available
 * libfontconfig-dev:amd64	2.15.0-2.3
 * libfontconfig1-dev:amd64	2.15.0-2.3
 * libfontconfig1:amd64	2.15.0-2.3
-* libfreetype-dev:amd64	2.13.3+dfsg-1+deb13u1
-* libfreetype6:amd64	2.13.3+dfsg-1+deb13u1
+* libfreetype-dev:amd64	2.13.3+dfsg-1+deb13u2
+* libfreetype6:amd64	2.13.3+dfsg-1+deb13u2
 * libgcc-14-dev:amd64	14.2.0-19
 * libgcc-s1:amd64	14.2.0-19
 * libgcrypt20:amd64	1.11.0-7+deb13u1
@@ -1520,8 +1520,8 @@ No trust data is available
 * libgpg-error0:amd64	1.51-4
 * libgpm2:amd64	1.20.7-11+b2
 * libgprofng0:amd64	2.44-3
-* libgssapi-krb5-2:amd64	1.21.3-5+deb13u1
-* libgssrpc4t64:amd64	1.21.3-5+deb13u1
+* libgssapi-krb5-2:amd64	1.21.3-5+deb13u2
+* libgssrpc4t64:amd64	1.21.3-5+deb13u2
 * libhdf5-310:amd64	1.14.5+repack-3
 * libhdf5-cpp-310:amd64	1.14.5+repack-3
 * libhdf5-dev	1.14.5+repack-3
@@ -1542,14 +1542,14 @@ No trust data is available
 * libjs-jquery	3.6.1+dfsg+~3.5.14-1
 * libjs-sphinxdoc	8.1.3-5
 * libjs-underscore	1.13.4~dfsg+~1.11.4-3
-* libk5crypto3:amd64	1.21.3-5+deb13u1
-* libkadm5clnt-mit12:amd64	1.21.3-5+deb13u1
-* libkadm5srv-mit12:amd64	1.21.3-5+deb13u1
-* libkdb5-10t64:amd64	1.21.3-5+deb13u1
+* libk5crypto3:amd64	1.21.3-5+deb13u2
+* libkadm5clnt-mit12:amd64	1.21.3-5+deb13u2
+* libkadm5srv-mit12:amd64	1.21.3-5+deb13u2
+* libkdb5-10t64:amd64	1.21.3-5+deb13u2
 * libkeyutils1:amd64	1.6.3-6
-* libkrb5-3:amd64	1.21.3-5+deb13u1
-* libkrb5-dev:amd64	1.21.3-5+deb13u1
-* libkrb5support0:amd64	1.21.3-5+deb13u1
+* libkrb5-3:amd64	1.21.3-5+deb13u2
+* libkrb5-dev:amd64	1.21.3-5+deb13u2
+* libkrb5support0:amd64	1.21.3-5+deb13u2
 * libksba8:amd64	1.6.7-2+b1
 * liblastlog2-2:amd64	2.41.5-0+deb13u1
 * libldap-common	2.6.10+dfsg-1
@@ -1569,8 +1569,8 @@ No trust data is available
 * libncurses6:amd64	6.5+20250216-2
 * libncursesw6:amd64	6.5+20250216-2
 * libnettle8t64:amd64	3.10.1-1
-* libnghttp2-14:amd64	1.64.0-1.1+deb13u1
-* libnghttp2-dev:amd64	1.64.0-1.1+deb13u1
+* libnghttp2-14:amd64	1.64.0-1.1+deb13u2
+* libnghttp2-dev:amd64	1.64.0-1.1+deb13u2
 * libnghttp3-9:amd64	1.8.0-1
 * libnghttp3-dev:amd64	1.8.0-1
 * libngtcp2-16:amd64	1.11.0-1+deb13u1
@@ -1618,8 +1618,8 @@ No trust data is available
 * libsqlite3-dev:amd64	3.46.1-7+deb13u2
 * libssh2-1-dev:amd64	1.11.1-1+deb13u2
 * libssh2-1t64:amd64	1.11.1-1+deb13u2
-* libssl-dev:amd64	3.5.7-1~deb13u3
-* libssl3t64:amd64	3.5.7-1~deb13u3
+* libssl-dev:amd64	3.5.10-1~deb13u1
+* libssl3t64:amd64	3.5.10-1~deb13u1
 * libstdc++-14-dev:amd64	14.2.0-19
 * libstdc++6:amd64	14.2.0-19
 * libsystemd0:amd64	257.13-1~deb13u1
@@ -1660,9 +1660,9 @@ No trust data is available
 * libyaml-0-2:amd64	0.2.5-2
 * libz3-4:amd64	4.13.3-1
 * libz3-dev:amd64	4.13.3-1
-* libzstd-dev:amd64	1.5.7+dfsg-1
-* libzstd1:amd64	1.5.7+dfsg-1
-* linux-libc-dev	6.12.116-1
+* libzstd-dev:amd64	1.5.7+dfsg-1+deb13u1
+* libzstd1:amd64	1.5.7+dfsg-1+deb13u1
+* linux-libc-dev	6.12.121-1
 * llvm	1:19.0-63
 * llvm-19	1:19.1.7-3+b1
 * llvm-19-dev	1:19.1.7-3+b1
@@ -1671,7 +1671,7 @@ No trust data is available
 * llvm-19-tools	1:19.1.7-3+b1
 * llvm-runtime:amd64	1:19.0-63
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2
+* login.defs	1:4.17.4-2+deb13u1
 * lsb-release	12.1-1
 * make	4.4.1-2
 * manpages	6.9.1-1
@@ -1683,12 +1683,12 @@ No trust data is available
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5
 * nettle-dev:amd64	3.10.1-1
-* nodejs	24.22.2-1nodesource1
+* nodejs	24.23.0-1nodesource1
 * openssh-client	1:10.0p1-7+deb13u4
-* openssl	3.5.7-1~deb13u3
-* openssl-provider-legacy	3.5.7-1~deb13u3
-* passwd	1:4.17.4-2
-* patch	2.8-2
+* openssl	3.5.10-1~deb13u1
+* openssl-provider-legacy	3.5.10-1~deb13u1
+* passwd	1:4.17.4-2+deb13u1
+* patch	2.8-2+deb13u1
 * perl	5.40.1-6+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * perl-modules-5.40	5.40.1-6+deb13u1
@@ -1701,7 +1701,7 @@ No trust data is available
 * python3	3.13.5-1
 * python3-dev	3.13.5-1
 * python3-minimal	3.13.5-1
-* python3-pygments	2.18.0+dfsg-2
+* python3-pygments	2.18.0+dfsg-2+deb13u1
 * python3-yaml	6.0.2-1+b2
 * python3.13	3.13.5-2+deb13u5
 * python3.13-dev	3.13.5-2+deb13u5
@@ -1733,5 +1733,5 @@ No trust data is available
 * xz-utils	5.8.1-1+deb13u2
 * zlib1g-dev:amd64	1:1.3.dfsg+really1.3.1-1+deb13u1
 * zlib1g:amd64	1:1.3.dfsg+really1.3.1-1+deb13u1
-* zsh	5.9-8+b24
+* zsh	5.9-8+b25
 * zsh-common	5.9-8

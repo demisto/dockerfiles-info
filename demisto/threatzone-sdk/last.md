@@ -1,9 +1,9 @@
-# `demisto/threatzone-sdk:1.3.0.15317596`
+# `demisto/threatzone-sdk:1.4.0.15611968`
 
 ## Docker Metadata
-- Image Size: 42.02 MB
-- Image ID: `sha256:3c9cc3137869723f6ab404541a952cf3bacf8ecda75c2ee813e1ac9dbf5b04ce`
-- Created: `2026-11-30T16:05:13.063748326Z`
+- Image Size: 42.73 MB
+- Image ID: `sha256:651adb037df2dcfc4e23219ac048c1e2cd308dcf73175b75251fadc509ab8038`
+- Created: `2026-12-08T13:48:01.459729984Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/threatzone-sdk:1.3.0.15317596`
+  - `DOCKER_IMAGE=demisto/threatzone-sdk:1.4.0.15611968`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5f8aac3e001da1dd9a72ad57529a4d332f238a53`
-  - `org.opencontainers.image.version:1.3.0.15317596`
-  - `panw.builtby.pipeline:15318900`
+  - `org.opencontainers.image.revision:cb4636d7f577431f333b156e5ff7f1a095d2f79f`
+  - `org.opencontainers.image.version:1.4.0.15611968`
+  - `panw.builtby.pipeline:15616371`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -67,7 +67,7 @@ No trust data is available
 ### `charset-normalizer`
 
 * Summary: The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.
-* Version: 3.5.2
+* Version: 3.5.3
 * Pypi: https://pypi.org/project/charset-normalizer/
 * Homepage: None
 * Author: "Ahmed R. TAHRI" <tahri.ahmed@proton.me>
@@ -84,7 +84,7 @@ No trust data is available
 ### `deepmerge`
 
 * Summary: A toolset for deeply merging Python dictionaries.
-* Version: 4.0.0
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/deepmerge/
 * Homepage: None
 * Author: Yusuke Tsutsumi <yusuke@tsutsumi.io>
@@ -102,7 +102,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.2.10
+* Version: 4.3.3
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -146,7 +146,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.20
+* Version: 3.21
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -171,7 +171,7 @@ No trust data is available
 ### `packaging`
 
 * Summary: Core utilities for Python packages
-* Version: 26.3
+* Version: 26.4
 * Pypi: https://pypi.org/project/packaging/
 * Homepage: None
 * Author: Donald Stufft <donald@stufft.io>
@@ -230,7 +230,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -239,7 +239,7 @@ No trust data is available
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.11.19
+* Version: 2026.12.6
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -282,7 +282,7 @@ No trust data is available
 ### `threatzone`
 
 * Summary: Python SDK for the Threat.Zone malware analysis platform
-* Version: 1.3.0
+* Version: 1.4.0
 * Pypi: https://pypi.org/project/threatzone/
 * Homepage: None
 * Author: Malwation <info@malwation.com>
@@ -352,25 +352,25 @@ No trust data is available
 * alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
 * alpine-release-3.24.4-r0 x86_64 {alpine-base}
-* apk-tools-3.0.9-r0 x86_64 {apk-tools}
-* busybox-1.37.0-r31 x86_64 {busybox}
-* busybox-binsh-1.37.0-r31 x86_64 {busybox}
+* apk-tools-3.0.11-r0 x86_64 {apk-tools}
+* busybox-1.37.0-r32 x86_64 {busybox}
+* busybox-binsh-1.37.0-r32 x86_64 {busybox}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
 * ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * gdbm-1.26-r0 x86_64 {gdbm}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
 * krb5-libs-1.22.3-r0 x86_64 {krb5}
-* libapk-3.0.9-r0 x86_64 {apk-tools}
+* libapk-3.0.11-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
-* libcrypto3-3.5.9-r1 x86_64 {openssl}
-* libffi-3.5.2-r1 x86_64 {libffi}
+* libcrypto3-3.5.10-r0 x86_64 {openssl}
+* libffi-3.8.2-r0 x86_64 {libffi}
 * libintl-1.0-r0 x86_64 {gettext}
 * libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
 * libnsl-2.0.1-r2 x86_64 {libnsl}
 * libpanelw-6.6_p20260516-r0 x86_64 {ncurses}
-* libssl3-3.5.9-r1 x86_64 {openssl}
+* libssl3-3.5.10-r0 x86_64 {openssl}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
 * libuuid-2.42.3-r1 x86_64 {util-linux}
@@ -381,7 +381,7 @@ No trust data is available
 * readline-8.3.3-r1 x86_64 {readline}
 * scanelf-1.3.9-r1 x86_64 {pax-utils}
 * sqlite-libs-3.53.4-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r31 x86_64 {busybox}
+* ssl_client-1.37.0-r32 x86_64 {busybox}
 * tzdata-2026f-r0 x86_64 {tzdata}
-* xz-libs-5.8.4-r0 x86_64 {xz}
+* xz-libs-5.8.5-r0 x86_64 {xz}
 * zlib-1.4-r0 x86_64 {zlib}

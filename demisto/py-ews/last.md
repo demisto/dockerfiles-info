@@ -1,24 +1,24 @@
-# `demisto/py-ews:5.6.0.15583254`
+# `demisto/py-ews:5.6.0.15637497`
 
 ## Docker Metadata
-- Image Size: 149.50 MB
-- Image ID: `sha256:5c3b51c88f99b68f64bbc36ecbc658c7df37682357bcfb0f288287621137a32d`
-- Created: `2026-12-07T18:50:23.763428485Z`
+- Image Size: 140.29 MB
+- Image ID: `sha256:fa1ef1338e43430a081c0ed2cf05c9553ba4516cb2066b4ade27cd643f355e3a`
+- Created: `2026-12-08T21:53:14.428180512Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.15`
-  - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/py-ews:5.6.0.15583254`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/py-ews:5.6.0.15637497`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:8ccddefb7248c5bedb1d605b03ad24291734aed3`
-  - `org.opencontainers.image.version:5.6.0.15583254`
-  - `panw.builtby.pipeline:15583821`
+  - `org.opencontainers.image.revision:e8faaf3dca37e323ed1942620dd75452b27b26af`
+  - `org.opencontainers.image.version:5.6.0.15637497`
+  - `panw.builtby.pipeline:15639226`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -174,7 +174,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.3.3
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -271,7 +271,7 @@ No trust data is available
 ### `lxml`
 
 * Summary: Powerful and Pythonic XML processing library combining libxml2/libxslt with the ElementTree API.
-* Version: 6.1.3
+* Version: 6.2.1
 * Pypi: https://pypi.org/project/lxml/
 * Homepage: https://lxml.de/
 * Author: lxml dev team lxml@lxml.de
@@ -407,7 +407,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -579,8 +579,8 @@ No trust data is available
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcom-err2:amd64	1.47.2-3+b12

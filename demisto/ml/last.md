@@ -1,9 +1,9 @@
-# `demisto/ml:1.0.0.15586092`
+# `demisto/ml:1.0.0.15632996`
 
 ## Docker Metadata
-- Image Size: 1060.08 MB
-- Image ID: `sha256:81788933212b8feeb665d081c95e98e56b179ef0337ce0154823a65a4ecacc6e`
-- Created: `2026-12-07T21:30:21.823440196Z`
+- Image Size: 1062.18 MB
+- Image ID: `sha256:0a22ecd73290b576f71b1873e88e6443469b1b7879375e78c59a5ace794bb0b5`
+- Created: `2026-12-08T19:51:10.27166594Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.15`
   - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/ml:1.0.0.15586092`
+  - `DOCKER_IMAGE=demisto/ml:1.0.0.15632996`
   - `HF_HOME=/ml/.cache`
   - `NLTK_DATA=/ml/nltk_data`
   - `MPLCONFIGDIR=/ml/matplotlib`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
-  - `org.opencontainers.image.version:1.0.0.15586092`
-  - `panw.builtby.pipeline:15587049`
+  - `org.opencontainers.image.revision:c6ee5d7ac149c17b5fef5f6175491cf1353d7e83`
+  - `org.opencontainers.image.version:1.0.0.15632996`
+  - `panw.builtby.pipeline:15635039`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -605,11 +605,10 @@ No trust data is available
 ### `pycryptodome`
 
 * Summary: Self-contained cryptographic library for Python, classical and post-quantum
-* Version: 3.23.0
+* Version: 4.7.0
 * Pypi: https://pypi.org/project/pycryptodome/
 * Homepage: None
 * Author: Helder Eijs <helderijs@gmail.com>
-* License: BSD, Public Domain
 
 ### `pydantic`
 
@@ -1035,8 +1034,8 @@ No trust data is available
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt1:amd64	1:4.4.38-1
