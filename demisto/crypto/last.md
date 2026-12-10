@@ -1,9 +1,9 @@
-# `demisto/crypto:1.0.0.15350938`
+# `demisto/crypto:1.0.0.15676656`
 
 ## Docker Metadata
-- Image Size: 55.51 MB
-- Image ID: `sha256:9ada37dee734edf713c256434b2020df9b589f3a58b49e45a5fd678e6116bf97`
-- Created: `2026-12-01T21:47:13.523216469Z`
+- Image Size: 53.59 MB
+- Image ID: `sha256:7bb76842b1be9410aff5c0b12bc631518ad93a0670c139546cb5ca79947c527c`
+- Created: `2026-12-09T16:10:34.792714672Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/crypto:1.0.0.15350938`
+  - `DOCKER_IMAGE=demisto/crypto:1.0.0.15676656`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:6d3eaf2297c0a3afe07195ac20d397559273ef4f`
-  - `org.opencontainers.image.version:1.0.0.15350938`
-  - `panw.builtby.pipeline:15370321`
+  - `org.opencontainers.image.revision:abea753a0e725c4d8cab8f23ab523998f2b8f286`
+  - `org.opencontainers.image.version:1.0.0.15676656`
+  - `panw.builtby.pipeline:15678869`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -109,7 +109,7 @@ No trust data is available
 ### `deepmerge`
 
 * Summary: A toolset for deeply merging Python dictionaries.
-* Version: 4.0.0
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/deepmerge/
 * Homepage: None
 * Author: Yusuke Tsutsumi <yusuke@tsutsumi.io>
@@ -127,7 +127,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.2.10
+* Version: 4.3.3
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -162,7 +162,7 @@ No trust data is available
 ### `httpx`
 
 * Summary: The next generation HTTP client.
-* Version: 0.28.1
+* Version: 0.29.0
 * Pypi: https://pypi.org/project/httpx/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>
@@ -205,7 +205,7 @@ No trust data is available
 ### `packaging`
 
 * Summary: Core utilities for Python packages
-* Version: 26.3
+* Version: 26.4
 * Pypi: https://pypi.org/project/packaging/
 * Homepage: None
 * Author: Donald Stufft <donald@stufft.io>
@@ -308,7 +308,7 @@ No trust data is available
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.11.19
+* Version: 2026.12.6
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -413,20 +413,20 @@ No trust data is available
 * alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
 * alpine-release-3.24.4-r0 x86_64 {alpine-base}
-* apk-tools-3.0.9-r0 x86_64 {apk-tools}
-* busybox-1.37.0-r31 x86_64 {busybox}
-* busybox-binsh-1.37.0-r31 x86_64 {busybox}
+* apk-tools-3.0.11-r0 x86_64 {apk-tools}
+* busybox-1.37.0-r32 x86_64 {busybox}
+* busybox-binsh-1.37.0-r32 x86_64 {busybox}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
 * ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * gdbm-1.26-r0 x86_64 {gdbm}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
 * krb5-libs-1.22.3-r0 x86_64 {krb5}
-* libapk-3.0.9-r0 x86_64 {apk-tools}
+* libapk-3.0.11-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
 * libcrypto3-3.5.10-r0 x86_64 {openssl}
-* libffi-3.8.2-r0 x86_64 {libffi}
+* libffi-3.8.3-r0 x86_64 {libffi}
 * libintl-1.0-r0 x86_64 {gettext}
 * libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
 * libnsl-2.0.1-r2 x86_64 {libnsl}
@@ -442,7 +442,7 @@ No trust data is available
 * readline-8.3.3-r1 x86_64 {readline}
 * scanelf-1.3.9-r1 x86_64 {pax-utils}
 * sqlite-libs-3.53.4-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r31 x86_64 {busybox}
+* ssl_client-1.37.0-r32 x86_64 {busybox}
 * tzdata-2026f-r0 x86_64 {tzdata}
-* xz-libs-5.8.4-r0 x86_64 {xz}
+* xz-libs-5.8.5-r0 x86_64 {xz}
 * zlib-1.4-r0 x86_64 {zlib}

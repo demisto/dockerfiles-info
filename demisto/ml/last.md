@@ -1,27 +1,27 @@
-# `demisto/ml:1.0.0.15632996`
+# `demisto/ml:1.0.0.15676656`
 
 ## Docker Metadata
-- Image Size: 1062.18 MB
-- Image ID: `sha256:0a22ecd73290b576f71b1873e88e6443469b1b7879375e78c59a5ace794bb0b5`
-- Created: `2026-12-08T19:51:10.27166594Z`
+- Image Size: 1055.30 MB
+- Image ID: `sha256:5a4a8170114fa30499d4dfd00c0c26012dec0d18476543a92afa09e977efc13f`
+- Created: `2026-12-09T16:14:22.29280569Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.15`
-  - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/ml:1.0.0.15632996`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/ml:1.0.0.15676656`
   - `HF_HOME=/ml/.cache`
   - `NLTK_DATA=/ml/nltk_data`
   - `MPLCONFIGDIR=/ml/matplotlib`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:c6ee5d7ac149c17b5fef5f6175491cf1353d7e83`
-  - `org.opencontainers.image.version:1.0.0.15632996`
-  - `panw.builtby.pipeline:15635039`
+  - `org.opencontainers.image.revision:abea753a0e725c4d8cab8f23ab523998f2b8f286`
+  - `org.opencontainers.image.version:1.0.0.15676656`
+  - `panw.builtby.pipeline:15678867`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -171,7 +171,7 @@ No trust data is available
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.4.3
+* Version: 1.5.1
 * Pypi: https://pypi.org/project/dateparser/
 * Homepage: None
 * Author: Scrapinghub <opensource@zyte.com>
@@ -224,7 +224,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 3.32.5
+* Version: 4.3.3
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -250,7 +250,7 @@ No trust data is available
 ### `fsspec`
 
 * Summary: File-system specification
-* Version: 2026.7.0
+* Version: 2026.9.0
 * Pypi: https://pypi.org/project/fsspec/
 * Homepage: None
 * Author: None
@@ -489,21 +489,10 @@ No trust data is available
 ### `numpy`
 
 * Summary: Fundamental package for array computing in Python
-* Version: 1.26.4
+* Version: 2.5.5
 * Pypi: https://pypi.org/project/numpy/
 * Homepage: None
 * Author: Travis E. Oliphant et al.
-* License: Copyright (c) 2005-2023, NumPy Developers.
-* License: BSD-3-Clause
-* License: MIT
-* License: MIT
-* License: Zlib
-* License: Apache 2.0
-* License: BSD-3
-* License: BSD-3-Clause
-* License: BSD-3-Clause-Attribution
-* License: GPL-3.0-with-GCC-exception
-* License: LGPL-2.1-or-later
 
 ### `olefile`
 
@@ -754,7 +743,7 @@ No trust data is available
 ### `scipy`
 
 * Summary: Fundamental algorithms for scientific computing in Python
-* Version: 1.15.2
+* Version: 1.18.1
 * Pypi: https://pypi.org/project/scipy/
 * Homepage: None
 * Author: None
@@ -763,7 +752,7 @@ No trust data is available
 ### `setuptools`
 
 * Summary: Most extensible Python build backend with support for C/C++ extension modules
-* Version: 84.0.0
+* Version: 84.2.1
 * Pypi: https://pypi.org/project/setuptools/
 * Homepage: None
 * Author: Python Packaging Authority <distutils-sig@python.org>
@@ -956,7 +945,7 @@ No trust data is available
 ### `tzlocal`
 
 * Summary: tzinfo object for the local timezone
-* Version: 5.4.4
+* Version: 5.4.5
 * Pypi: https://pypi.org/project/tzlocal/
 * Homepage: None
 * Author: Lennart Regebro <regebro@gmail.com>

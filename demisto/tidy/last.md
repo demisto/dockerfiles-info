@@ -1,9 +1,9 @@
-# `demisto/tidy:1.0.0.15632996`
+# `demisto/tidy:1.0.0.15655244`
 
 ## Docker Metadata
-- Image Size: 144.26 MB
-- Image ID: `sha256:add7e8ede971e1d2343b80d202eb7ce0632657d98b3948d53c465f22360887c2`
-- Created: `2026-12-08T19:48:52.012843324Z`
+- Image Size: 146.92 MB
+- Image ID: `sha256:8f7cc04d3adc94b92b5086cefc867fcb8cf295aaf59147a6af613da822067c29`
+- Created: `2026-12-09T11:33:31.595166681Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/tidy:1.0.0.15632996`
+  - `DOCKER_IMAGE=demisto/tidy:1.0.0.15655244`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:c6ee5d7ac149c17b5fef5f6175491cf1353d7e83`
-  - `org.opencontainers.image.version:1.0.0.15632996`
-  - `panw.builtby.pipeline:15635046`
+  - `org.opencontainers.image.revision:d582f50f1e3948db51693ed995f0fc6bf6e6a521`
+  - `org.opencontainers.image.version:1.0.0.15655244`
+  - `panw.builtby.pipeline:15661934`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -119,7 +119,7 @@ No trust data is available
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.5.0
+* Version: 1.5.1
 * Pypi: https://pypi.org/project/dateparser/
 * Homepage: None
 * Author: Scrapinghub <opensource@zyte.com>
@@ -421,7 +421,7 @@ No trust data is available
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.11.9
+* Version: 2026.11.19
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -491,7 +491,7 @@ No trust data is available
 ### `soupsieve`
 
 * Summary: A modern CSS selector implementation for Beautiful Soup.
-* Version: 4.1.1
+* Version: 4.1.3
 * Pypi: https://pypi.org/project/soupsieve/
 * Homepage: None
 * Author: Isaac Muse <Isaac.Muse@gmail.com>
@@ -576,7 +576,7 @@ No trust data is available
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
 * libcrypto3-3.5.10-r0 x86_64 {openssl}
 * libedit-20260512.3.1-r0 x86_64 {libedit}
-* libffi-3.8.2-r0 x86_64 {libffi}
+* libffi-3.8.3-r0 x86_64 {libffi}
 * libidn2-2.3.8-r0 x86_64 {libidn2}
 * libintl-1.0-r0 x86_64 {gettext}
 * libncursesw-6.6_p20260516-r0 x86_64 {ncurses}

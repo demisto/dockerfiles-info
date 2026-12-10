@@ -1,27 +1,27 @@
-# `demisto/media-analysis:1.0.0.15586092`
+# `demisto/media-analysis:1.0.0.15676656`
 
 ## Docker Metadata
-- Image Size: 1134.61 MB
-- Image ID: `sha256:ca17b61107ed8575f9679a6460f10ec36fe828bd847a56178dcb517e0772f01e`
-- Created: `2026-12-07T21:30:31.905419091Z`
+- Image Size: 1126.42 MB
+- Image ID: `sha256:15ae45335984e49cfc45357b51ebe90f9d75ea3d03f695403fcabd72cdd98713`
+- Created: `2026-12-09T16:13:46.435442398Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.15`
-  - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.15586092`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.15676656`
   - `PYTHONUNBUFFERED=1`
   - `PIP_NO_CACHE_DIR=1`
   - `EASYOCR_MODULE_PATH=/root/.EasyOCR`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
-  - `org.opencontainers.image.version:1.0.0.15586092`
-  - `panw.builtby.pipeline:15587039`
+  - `org.opencontainers.image.revision:abea753a0e725c4d8cab8f23ab523998f2b8f286`
+  - `org.opencontainers.image.version:1.0.0.15676656`
+  - `panw.builtby.pipeline:15678872`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -517,7 +517,7 @@ No trust data is available
 ### `yt-dlp`
 
 * Summary: A feature-rich command-line audio/video downloader
-* Version: 2026.11.23
+* Version: 2026.12.6
 * Pypi: https://pypi.org/project/yt-dlp/
 * Homepage: None
 * Author: pukkandan <pukkandan.ytdlp@gmail.com>
@@ -598,7 +598,7 @@ No trust data is available
 * libdatrie1:amd64	0.2.13-3+b1
 * libdav1d7:amd64	1.5.1-1
 * libdb5.3t64:amd64	5.3.28+dfsg2-9
-* libdbus-1-3:amd64	1.16.2-2
+* libdbus-1-3:amd64	1.16.6-0+deb13u1
 * libdc1394-25:amd64	2.2.6-5
 * libdebconfclient0:amd64	0.280
 * libdecor-0-0:amd64	0.2.2-2
@@ -727,7 +727,7 @@ No trust data is available
 * libsratom-0-0:amd64	0.6.18-1
 * libsrt1.5-gnutls:amd64	1.5.4-1+deb13u1
 * libssh-4:amd64	0.11.5-0+deb13u1
-* libssl3t64:amd64	3.5.9-1~deb13u1
+* libssl3t64:amd64	3.5.10-1~deb13u1
 * libstdc++6:amd64	14.2.0-19
 * libsvtav1enc2:amd64	2.3.0+dfsg-1
 * libswresample5:amd64	7:7.1.6-0+deb13u1
@@ -801,11 +801,11 @@ No trust data is available
 * libzimg2:amd64	3.0.5+ds1-1+b2
 * libzix-0-0:amd64	0.6.2-1
 * libzmq5:amd64	4.3.5-1+b3
-* libzstd1:amd64	1.5.7+dfsg-1
+* libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * libzvbi-common	0.2.44-1
 * libzvbi0t64:amd64	0.2.44-1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2
+* login.defs	1:4.17.4-2+deb13u1
 * mawk	1.3.4.20250131-1
 * mesa-libgallium:amd64	25.0.7-2+deb13u1
 * mount	2.41.5-0+deb13u1
@@ -813,9 +813,9 @@ No trust data is available
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5
 * ocl-icd-libopencl1:amd64	2.3.3-1
-* openssl	3.5.9-1~deb13u1
-* openssl-provider-legacy	3.5.9-1~deb13u1
-* passwd	1:4.17.4-2
+* openssl	3.5.10-1~deb13u1
+* openssl-provider-legacy	3.5.10-1~deb13u1
+* passwd	1:4.17.4-2+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * readline-common	8.2-6

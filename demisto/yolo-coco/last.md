@@ -1,9 +1,9 @@
-# `demisto/yolo-coco:1.0.0.15642595`
+# `demisto/yolo-coco:1.0.0.15655244`
 
 ## Docker Metadata
-- Image Size: 497.81 MB
-- Image ID: `sha256:0b14e1dcb7719be940607e72cac391116bb571850f12a6e8afa3692c723014bd`
-- Created: `2026-12-09T00:38:22.812262183Z`
+- Image Size: 488.48 MB
+- Image ID: `sha256:8e91ff2b13fe415c87e6afbb287d3a0f16d454726d9dddc960d44111e1c14c11`
+- Created: `2026-12-09T11:29:01.278436162Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/yolo-coco:1.0.0.15642595`
+  - `DOCKER_IMAGE=demisto/yolo-coco:1.0.0.15655244`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:a94192709fa486c00d687b7470af67c51c7a1d5a`
-  - `org.opencontainers.image.version:1.0.0.15642595`
-  - `panw.builtby.pipeline:15643125`
+  - `org.opencontainers.image.revision:d582f50f1e3948db51693ed995f0fc6bf6e6a521`
+  - `org.opencontainers.image.version:1.0.0.15655244`
+  - `panw.builtby.pipeline:15661932`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -88,7 +88,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.0.10
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -226,7 +226,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net

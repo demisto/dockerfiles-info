@@ -1,24 +1,24 @@
-# `demisto/demisto-sdk:1.39.14.15611968`
+# `demisto/demisto-sdk:1.39.16.15685421`
 
 ## Docker Metadata
-- Image Size: 691.56 MB
-- Image ID: `sha256:67cd1b2d223958339346025ce1febd989785488779d51e29d364ce0974ce26cf`
-- Created: `2026-12-08T13:47:01.453006328Z`
+- Image Size: 692.22 MB
+- Image ID: `sha256:3952152c6311a2e3adac6558474dbe9b7f2030caf42d85457014af340d149a82`
+- Created: `2026-12-09T18:46:03.468816734Z`
 - Arch: `linux`/`amd64`
 - Command: `["demisto-sdk","--help"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.15`
-  - `PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a`
-  - `DOCKER_IMAGE=demisto/demisto-sdk:1.39.14.15611968`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/demisto-sdk:1.39.16.15685421`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:cb4636d7f577431f333b156e5ff7f1a095d2f79f`
-  - `org.opencontainers.image.version:1.39.14.15611968`
-  - `panw.builtby.pipeline:15616364`
+  - `org.opencontainers.image.revision:1ef734b602c0e9be0ca348d52dc9bbef4a722bf3`
+  - `org.opencontainers.image.version:1.39.16.15685421`
+  - `panw.builtby.pipeline:15686006`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -204,7 +204,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -247,7 +247,7 @@ No trust data is available
 ### `demisto-sdk`
 
 * Summary: "A Python library for the Demisto SDK"
-* Version: 1.39.14
+* Version: 1.39.16
 * Pypi: https://pypi.org/project/demisto-sdk/
 * Homepage: None
 * Author: Demisto
@@ -758,7 +758,7 @@ No trust data is available
 ### `opentelemetry-api`
 
 * Summary: OpenTelemetry Python API
-* Version: 1.44.0
+* Version: 1.45.2
 * Pypi: https://pypi.org/project/opentelemetry-api/
 * Homepage: None
 * Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
@@ -1291,6 +1291,15 @@ No trust data is available
 * Homepage: None
 * Author: "Guido van Rossum, Jukka Lehtosalo, Łukasz Langa, Michael Lee" <levkivskyi@gmail.com>
 
+### `tzdata`
+
+* Summary: Provider of IANA time zone data
+* Version: 2026.6
+* Pypi: https://pypi.org/project/tzdata/
+* Homepage: https://github.com/python/tzdata
+* Author: Python Software Foundation datetime-sig@python.org
+* License: Apache-2.0
+
 ### `tzlocal`
 
 * Summary: tzinfo object for the local timezone
@@ -1466,10 +1475,10 @@ No trust data is available
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
 * libbz2-dev:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc-dev-bin	2.41-12+deb13u5
-* libc6-dev:amd64	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc-dev-bin	2.41-12+deb13u6
+* libc6-dev:amd64	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcbor0.10:amd64	0.10.2-2
@@ -1683,7 +1692,7 @@ No trust data is available
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5
 * nettle-dev:amd64	3.10.1-1
-* nodejs	24.23.0-1nodesource1
+* nodejs	24.24.0-1nodesource1
 * openssh-client	1:10.0p1-7+deb13u4
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
