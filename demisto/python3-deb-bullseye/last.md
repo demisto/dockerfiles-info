@@ -1,9 +1,9 @@
-# `demisto/python3-deb-bullseye:3.12.11.12343672`
+# `demisto/python3-deb-bullseye:3.12.11.15755182`
 
 ## Docker Metadata
-- Image Size: 74.64 MB
-- Image ID: `sha256:21bd66110ad578d21dd99659196c1609c74a04eaf5a3374545db5f5adbd0a9fb`
-- Created: `2026-08-26T12:59:21.23939432Z`
+- Image Size: 75.89 MB
+- Image ID: `sha256:50c0d9a5813b8577869c573a5942a161e7b3ccb28b111bb8e3e5035729569550`
+- Created: `2026-12-11T14:54:05.175933253Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.11`
   - `PYTHON_SHA256=c30bb24b7f1e9a19b11b55a546434f74e739bb4c271a3e3a80ff4380d49f7adb`
-  - `DOCKER_IMAGE=demisto/python3-deb-bullseye:3.12.11.12343672`
+  - `DOCKER_IMAGE=demisto/python3-deb-bullseye:3.12.11.15755182`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:dad37b8c6f00ee8c3da2bd4b22c964168d66160f`
-  - `org.opencontainers.image.version:3.12.11.12343672`
-  - `panw.builtby.pipeline:12344613`
+  - `org.opencontainers.image.revision:965decd464f2fed18d12cadcbb7151f6fec6f544`
+  - `org.opencontainers.image.version:3.12.11.15755182`
+  - `panw.builtby.pipeline:15756050`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -35,17 +35,7 @@
 
 ## Docker Trust
 ```
-
-Signatures for demisto/python3-deb-bullseye:3.12.11.12343672
-
-SIGNED TAG         DIGEST                                                             SIGNERS
-3.12.11.12343672   dcf11999ebb1677bb2d79b0d4cd04543b41f01182eede88064399b3118b8c59d   (Repo Admin)
-
-Administrative keys for demisto/python3-deb-bullseye:3.12.11.12343672
-
-  Repository Key:	ce5800f6f1ec4ee79ebae3f71a05301859a14836ddcaf20e2faf06f5db281c03
-  Root Key:	1d02609ff9a0efe9ca9340ac62ce6c9bbc44528fd7563fd3ca6165d6806c47b2
-
+No trust data is available
 ```
 
 ## `Python Packages`
@@ -62,7 +52,7 @@ Administrative keys for demisto/python3-deb-bullseye:3.12.11.12343672
 ### `certifi`
 
 * Summary: Python package for providing Mozilla's CA Bundle.
-* Version: 2026.7.22
+* Version: 2026.11.20
 * Pypi: https://pypi.org/project/certifi/
 * Homepage: https://github.com/certifi/python-certifi
 * Author: Kenneth Reitz me@kennethreitz.com
@@ -97,18 +87,17 @@ Administrative keys for demisto/python3-deb-bullseye:3.12.11.12343672
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 3.32.4
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
-* License :: OSI Approved :: MIT License
 
 ### `funcy`
 
 * Summary: A fancy and practical functional tools
 * Version: 2.0
 * Pypi: https://pypi.org/project/funcy/
-* Homepage: http://github.com/Suor/funcy
+* Homepage: https://github.com/Suor/funcy
 * Author: Alexander Schepanovski suor.web@gmail.com
 * License :: OSI Approved :: BSD License
 
@@ -167,7 +156,7 @@ Administrative keys for demisto/python3-deb-bullseye:3.12.11.12343672
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.2.1
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -187,10 +176,9 @@ Administrative keys for demisto/python3-deb-bullseye:3.12.11.12343672
 * Summary: Extensions to the standard Python datetime module
 * Version: 2.9.0.post0
 * Pypi: https://pypi.org/project/python-dateutil/
-* Homepage: https://github.com/dateutil/dateutil
-* Author: Gustavo Niemeyer gustavo@niemeyer.net
-* License :: OSI Approved :: Apache Software License
-* License :: OSI Approved :: BSD License
+* Homepage: None
+* Author: Gustavo Niemeyer <gustavo@niemeyer.net>
+* License: Dual License
 
 ### `pytz`
 
@@ -248,7 +236,7 @@ Administrative keys for demisto/python3-deb-bullseye:3.12.11.12343672
 ### `setuptools`
 
 * Summary: Most extensible Python build backend with support for C/C++ extension modules
-* Version: 84.0.0
+* Version: 84.2.1
 * Pypi: https://pypi.org/project/setuptools/
 * Homepage: None
 * Author: Python Packaging Authority <distutils-sig@python.org>
@@ -289,7 +277,7 @@ Administrative keys for demisto/python3-deb-bullseye:3.12.11.12343672
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.7.0
+* Version: 2.8.0
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>

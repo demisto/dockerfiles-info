@@ -1,32 +1,32 @@
-# `demisto/sublime:1.0.0.15586092`
+# `demisto/sublime:0.0.32.15755182`
 
 ## Docker Metadata
-- Image Size: 45.53 MB
-- Image ID: `sha256:96d4f189f1b1087f530e17a13b62507cbdb24e787cf60c7e3be70756f7eb0f2a`
-- Created: `2026-12-07T21:26:38.330500097Z`
+- Image Size: 40.65 MB
+- Image ID: `sha256:87046e7a8261552e9809dfffe01a6899354fa1444085fe4e02a453d529209e09`
+- Created: `2026-12-11T14:54:12.56455051Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.14`
-  - `PYTHON_SHA256=5c8462af5790baf43a321a1559dbe0db06d1be4300fb85fb53c40060668e548a`
-  - `DOCKER_IMAGE=demisto/sublime:1.0.0.15586092`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/sublime:0.0.32.15755182`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
-  - `org.opencontainers.image.version:1.0.0.15586092`
-  - `panw.builtby.pipeline:15587045`
+  - `org.opencontainers.image.revision:965decd464f2fed18d12cadcbb7151f6fec6f544`
+  - `org.opencontainers.image.version:0.0.32.15755182`
+  - `panw.builtby.pipeline:15756057`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.24.4`
-  - `PRETTY_NAME="Alpine Linux v3.24"`
+  - `VERSION_ID=3.25.0`
+  - `PRETTY_NAME="Alpine Linux v3.25"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
 
@@ -41,7 +41,7 @@ No trust data is available
 ### `ansimarkup`
 
 * Summary: Produce colored terminal text with an xml-like markup
-* Version: 2.1.0
+* Version: 2.2.0
 * Pypi: https://pypi.org/project/ansimarkup/
 * Homepage: None
 * Author: Georgi Valkov Georgi Valkov <georgi.t.valkov@gmail.com>
@@ -50,7 +50,7 @@ No trust data is available
 ### `anyio`
 
 * Summary: High-level concurrency and networking framework on top of asyncio or Trio
-* Version: 4.14.2
+* Version: 4.16.0
 * Pypi: https://pypi.org/project/anyio/
 * Homepage: None
 * Author: Alex Grönholm <alex.gronholm@nextday.fi>
@@ -58,7 +58,7 @@ No trust data is available
 ### `cachetools`
 
 * Summary: Extensible memoizing collections and decorators
-* Version: 6.2.4
+* Version: 8.0.5
 * Pypi: https://pypi.org/project/cachetools/
 * Homepage: None
 * Author: Thomas Kemmer <tkemmer@computer.org>
@@ -66,7 +66,7 @@ No trust data is available
 ### `certifi`
 
 * Summary: Python package for providing Mozilla's CA Bundle.
-* Version: 2026.7.22
+* Version: 2026.11.20
 * Pypi: https://pypi.org/project/certifi/
 * Homepage: https://github.com/certifi/python-certifi
 * Author: Kenneth Reitz me@kennethreitz.com
@@ -75,7 +75,7 @@ No trust data is available
 ### `charset-normalizer`
 
 * Summary: The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.
-* Version: 3.5.2
+* Version: 3.5.3
 * Pypi: https://pypi.org/project/charset-normalizer/
 * Homepage: None
 * Author: "Ahmed R. TAHRI" <tahri.ahmed@proton.me>
@@ -84,7 +84,7 @@ No trust data is available
 ### `click`
 
 * Summary: Composable command line interface toolkit
-* Version: 8.3.1
+* Version: 8.5.1
 * Pypi: https://pypi.org/project/click/
 * Homepage: None
 * Author: None
@@ -101,7 +101,7 @@ No trust data is available
 ### `click-repl`
 
 * Summary: REPL plugin for Click
-* Version: 0.3.0
+* Version: 0.4.1
 * Pypi: https://pypi.org/project/click-repl/
 * Homepage: https://github.com/click-contrib/click-repl
 * Author: Markus Unterwaditzer markus@unterwaditzer.net
@@ -136,7 +136,7 @@ No trust data is available
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.4.3
+* Version: 1.5.1
 * Pypi: https://pypi.org/project/dateparser/
 * Homepage: None
 * Author: Scrapinghub <opensource@zyte.com>
@@ -144,7 +144,7 @@ No trust data is available
 ### `deepmerge`
 
 * Summary: A toolset for deeply merging Python dictionaries.
-* Version: 3.0.1
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/deepmerge/
 * Homepage: None
 * Author: Yusuke Tsutsumi <yusuke@tsutsumi.io>
@@ -162,7 +162,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.0.12
+* Version: 4.5.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -215,7 +215,7 @@ No trust data is available
 ### `httpx`
 
 * Summary: The next generation HTTP client.
-* Version: 0.28.1
+* Version: 0.29.0
 * Pypi: https://pypi.org/project/httpx/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>
@@ -224,7 +224,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.20
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -250,7 +250,7 @@ No trust data is available
 ### `MarkupSafe`
 
 * Summary: Safely add untrusted strings to HTML/XML markup.
-* Version: 3.0.3
+* Version: 3.0.4
 * Pypi: https://pypi.org/project/MarkupSafe/
 * Homepage: None
 * Author: None
@@ -284,7 +284,7 @@ No trust data is available
 ### `packaging`
 
 * Summary: Core utilities for Python packages
-* Version: 26.3
+* Version: 26.4
 * Pypi: https://pypi.org/project/packaging/
 * Homepage: None
 * Author: Donald Stufft <donald@stufft.io>
@@ -292,7 +292,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -301,7 +301,7 @@ No trust data is available
 ### `prompt_toolkit`
 
 * Summary: Library for building powerful interactive command lines in Python
-* Version: 3.0.52
+* Version: 3.0.53
 * Pypi: https://pypi.org/project/prompt_toolkit/
 * Homepage: None
 * Author: Jonathan Slenders
@@ -319,16 +319,15 @@ No trust data is available
 ### `python-dateutil`
 
 * Summary: Extensions to the standard Python datetime module
-* Version: 2.9.0.post0
+* Version: 4.0.0
 * Pypi: https://pypi.org/project/python-dateutil/
 * Homepage: None
 * Author: Gustavo Niemeyer <gustavo@niemeyer.net>
-* License: Dual License
 
 ### `pytz`
 
 * Summary: World timezone definitions, modern and historical
-* Version: 2026.3.post1
+* Version: 2026.6
 * Pypi: https://pypi.org/project/pytz/
 * Homepage: http://pythonhosted.org/pytz
 * Author: Stuart Bishop stuart@stuartbishop.net
@@ -337,7 +336,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -346,7 +345,7 @@ No trust data is available
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.9.3
+* Version: 2026.12.10
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -381,7 +380,7 @@ No trust data is available
 ### `setuptools`
 
 * Summary: Most extensible Python build backend with support for C/C++ extension modules
-* Version: 84.0.0
+* Version: 84.2.1
 * Pypi: https://pypi.org/project/setuptools/
 * Homepage: None
 * Author: Python Packaging Authority <distutils-sig@python.org>
@@ -407,7 +406,7 @@ No trust data is available
 ### `structlog`
 
 * Summary: Structured Logging for Python
-* Version: 25.5.0
+* Version: 26.1.0
 * Pypi: https://pypi.org/project/structlog/
 * Homepage: None
 * Author: Hynek Schlawack <hs@ox.cx>
@@ -426,7 +425,7 @@ No trust data is available
 ### `termcolor`
 
 * Summary: ANSI color formatting for output in terminal
-* Version: 3.3.0
+* Version: 3.4.0
 * Pypi: https://pypi.org/project/termcolor/
 * Homepage: None
 * Author: Konstantin Lepa <konstantin.lepa@gmail.com>
@@ -442,15 +441,24 @@ No trust data is available
 ### `typing_extensions`
 
 * Summary: Backported and Experimental Type Hints for Python 3.9+
-* Version: 4.15.0
+* Version: 4.16.0
 * Pypi: https://pypi.org/project/typing-extensions/
 * Homepage: None
 * Author: "Guido van Rossum, Jukka Lehtosalo, Łukasz Langa, Michael Lee" <levkivskyi@gmail.com>
 
+### `tzdata`
+
+* Summary: Provider of IANA time zone data
+* Version: 2026.6
+* Pypi: https://pypi.org/project/tzdata/
+* Homepage: https://github.com/python/tzdata
+* Author: Python Software Foundation datetime-sig@python.org
+* License: Apache-2.0
+
 ### `tzlocal`
 
 * Summary: tzinfo object for the local timezone
-* Version: 5.4.4
+* Version: 5.4.5
 * Pypi: https://pypi.org/project/tzlocal/
 * Homepage: None
 * Author: Lennart Regebro <regebro@gmail.com>
@@ -466,7 +474,7 @@ No trust data is available
 ### `wcwidth`
 
 * Summary: Measures the displayed width of unicode strings in a terminal
-* Version: 0.2.14
+* Version: 0.9.6
 * Pypi: https://pypi.org/project/wcwidth/
 * Homepage: None
 * Author: Jeff Quast <contact@jeffquast.com>
@@ -475,7 +483,7 @@ No trust data is available
 ### `websockets`
 
 * Summary: An implementation of the WebSocket Protocol (RFC 6455 & 7692)
-* Version: 16.0
+* Version: 17.4
 * Pypi: https://pypi.org/project/websockets/
 * Homepage: None
 * Author: Aymeric Augustin <aymeric.augustin@m4x.org>
@@ -490,41 +498,41 @@ No trust data is available
 
 ## `OS Packages`
 
-* .python-rundeps-20260901.001029 noarch {.python-rundeps}
-* alpine-baselayout-3.7.2-r1 x86_64 {alpine-baselayout}
-* alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
+* .python-rundeps-20261208.012857 noarch {.python-rundeps}
+* alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout}
+* alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.24.4-r0 x86_64 {alpine-base}
-* apk-tools-3.0.11-r0 x86_64 {apk-tools}
-* busybox-1.37.0-r32 x86_64 {busybox}
-* busybox-binsh-1.37.0-r32 x86_64 {busybox}
+* alpine-release-3.25.0-r0 x86_64 {alpine-base}
+* apk-tools-3.0.12-r0 x86_64 {apk-tools}
+* busybox-1.38.0-r9 x86_64 {busybox}
+* busybox-binsh-1.38.0-r9 x86_64 {busybox}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
 * ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * gdbm-1.26-r0 x86_64 {gdbm}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
 * krb5-libs-1.22.3-r0 x86_64 {krb5}
-* libapk-3.0.11-r0 x86_64 {apk-tools}
+* libapk-3.0.12-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
 * libcrypto3-3.5.10-r0 x86_64 {openssl}
-* libffi-3.8.2-r0 x86_64 {libffi}
+* libffi-3.8.3-r0 x86_64 {libffi}
 * libintl-1.0-r0 x86_64 {gettext}
-* libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
+* libncursesw-6.6_p20261114-r0 x86_64 {ncurses}
 * libnsl-2.0.1-r2 x86_64 {libnsl}
-* libpanelw-6.6_p20260516-r0 x86_64 {ncurses}
+* libpanelw-6.6_p20261114-r0 x86_64 {ncurses}
 * libssl3-3.5.10-r0 x86_64 {openssl}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
-* libuuid-2.42.3-r1 x86_64 {util-linux}
+* libuuid-2.42.4-r3 x86_64 {util-linux}
 * libverto-0.3.2-r2 x86_64 {libverto}
-* musl-1.2.6-r3 x86_64 {musl}
-* musl-utils-1.2.6-r3 x86_64 {musl}
-* ncurses-terminfo-base-6.6_p20260516-r0 x86_64 {ncurses}
+* musl-1.2.6-r7 x86_64 {musl}
+* musl-utils-1.2.6-r7 x86_64 {musl}
+* ncurses-terminfo-base-6.6_p20261114-r0 x86_64 {ncurses}
 * readline-8.3.3-r1 x86_64 {readline}
-* scanelf-1.3.9-r1 x86_64 {pax-utils}
-* sqlite-libs-3.53.4-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r32 x86_64 {busybox}
+* scanelf-1.3.11-r0 x86_64 {pax-utils}
+* sqlite-libs-3.54.1-r0 x86_64 {sqlite}
+* ssl_client-1.38.0-r9 x86_64 {busybox}
 * tzdata-2026f-r0 x86_64 {tzdata}
 * xz-libs-5.8.5-r0 x86_64 {xz}
 * zlib-1.4-r0 x86_64 {zlib}

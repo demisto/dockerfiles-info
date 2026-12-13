@@ -1,32 +1,32 @@
-# `demisto/taegis-sdk-python:1.0.0.15577199`
+# `demisto/taegis-sdk-python:2.1.0.15755182`
 
 ## Docker Metadata
-- Image Size: 44.47 MB
-- Image ID: `sha256:b8c3c04686f077dd90fb50e323a999fda8aaf7992b21b601b973479dbeaa7a2e`
-- Created: `2026-12-07T16:32:31.410925011Z`
+- Image Size: 42.59 MB
+- Image ID: `sha256:32b72d8b678fe468041d06a9e8210b6b8cbaedb8eac2973ae879692fc7303d08`
+- Created: `2026-12-11T14:54:58.215022601Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.14`
-  - `PYTHON_SHA256=5c8462af5790baf43a321a1559dbe0db06d1be4300fb85fb53c40060668e548a`
-  - `DOCKER_IMAGE=demisto/taegis-sdk-python:1.0.0.15577199`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/taegis-sdk-python:2.1.0.15755182`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:7006ffe16524b321830877dab4b68f0d7bb32ec8`
-  - `org.opencontainers.image.version:1.0.0.15577199`
-  - `panw.builtby.pipeline:15579696`
+  - `org.opencontainers.image.revision:965decd464f2fed18d12cadcbb7151f6fec6f544`
+  - `org.opencontainers.image.version:2.1.0.15755182`
+  - `panw.builtby.pipeline:15756053`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.24.1`
-  - `PRETTY_NAME="Alpine Linux v3.24"`
+  - `VERSION_ID=3.25.0`
+  - `PRETTY_NAME="Alpine Linux v3.25"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
 
@@ -50,11 +50,10 @@ No trust data is available
 ### `aiohttp`
 
 * Summary: Async http client/server framework (asyncio)
-* Version: 3.14.3
+* Version: 3.14.5
 * Pypi: https://pypi.org/project/aiohttp/
 * Homepage: None
 * Author: None
-* License: Apache-2.0 AND MIT
 
 ### `aiosignal`
 
@@ -68,7 +67,7 @@ No trust data is available
 ### `anyio`
 
 * Summary: High-level concurrency and networking framework on top of asyncio or Trio
-* Version: 4.14.2
+* Version: 4.16.0
 * Pypi: https://pypi.org/project/anyio/
 * Homepage: None
 * Author: Alex Grönholm <alex.gronholm@nextday.fi>
@@ -94,7 +93,7 @@ No trust data is available
 ### `certifi`
 
 * Summary: Python package for providing Mozilla's CA Bundle.
-* Version: 2026.7.22
+* Version: 2026.11.20
 * Pypi: https://pypi.org/project/certifi/
 * Homepage: https://github.com/certifi/python-certifi
 * Author: Kenneth Reitz me@kennethreitz.com
@@ -103,7 +102,7 @@ No trust data is available
 ### `charset-normalizer`
 
 * Summary: The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.
-* Version: 3.4.9
+* Version: 3.5.3
 * Pypi: https://pypi.org/project/charset-normalizer/
 * Homepage: None
 * Author: "Ahmed R. TAHRI" <tahri.ahmed@proton.me>
@@ -121,7 +120,7 @@ No trust data is available
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.4.3
+* Version: 1.5.1
 * Pypi: https://pypi.org/project/dateparser/
 * Homepage: None
 * Author: Scrapinghub <opensource@zyte.com>
@@ -129,7 +128,7 @@ No trust data is available
 ### `deepmerge`
 
 * Summary: A toolset for deeply merging Python dictionaries.
-* Version: 3.0.1
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/deepmerge/
 * Homepage: None
 * Author: Yusuke Tsutsumi <yusuke@tsutsumi.io>
@@ -147,7 +146,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 3.32.0
+* Version: 4.5.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -173,7 +172,7 @@ No trust data is available
 ### `gql`
 
 * Summary: GraphQL client for Python
-* Version: 4.0.0
+* Version: 4.4.0
 * Pypi: https://pypi.org/project/gql/
 * Homepage: https://github.com/graphql-python/gql
 * Author: Syrus Akbary me@syrusakbary.com
@@ -182,11 +181,10 @@ No trust data is available
 ### `graphql-core`
 
 * Summary: GraphQL-core is a Python port of GraphQL.js, the JavaScript reference implementation for GraphQL.
-* Version: 3.2.11
+* Version: 3.3.2
 * Pypi: https://pypi.org/project/graphql-core/
 * Homepage: None
 * Author: Christoph Zwerschke Christoph Zwerschke <cito@online.de>
-* License: MIT license
 
 ### `h11`
 
@@ -209,7 +207,7 @@ No trust data is available
 ### `httpx`
 
 * Summary: The next generation HTTP client.
-* Version: 0.28.1
+* Version: 0.29.0
 * Pypi: https://pypi.org/project/httpx/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>
@@ -218,7 +216,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.18
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -235,7 +233,7 @@ No trust data is available
 ### `MarkupSafe`
 
 * Summary: Safely add untrusted strings to HTML/XML markup.
-* Version: 3.0.3
+* Version: 3.0.4
 * Pypi: https://pypi.org/project/MarkupSafe/
 * Homepage: None
 * Author: None
@@ -252,7 +250,7 @@ No trust data is available
 ### `more-itertools`
 
 * Summary: More routines for operating on iterables, beyond itertools
-* Version: 11.1.0
+* Version: 11.2.1
 * Pypi: https://pypi.org/project/more-itertools/
 * Homepage: None
 * Author: Erik Rose <erikrose@grinchcentral.com>
@@ -260,16 +258,15 @@ No trust data is available
 ### `multidict`
 
 * Summary: multidict implementation
-* Version: 6.9.1
+* Version: 7.2.1
 * Pypi: https://pypi.org/project/multidict/
 * Homepage: None
 * Author: Andrew Svetlov <andrew.svetlov@gmail.com>
-* License: Apache License 2.0
 
 ### `mypy_extensions`
 
 * Summary: Type system extensions for programs checked with the mypy type checker.
-* Version: 1.1.0
+* Version: 1.2.0
 * Pypi: https://pypi.org/project/mypy-extensions/
 * Homepage: None
 * Author: The mypy developers <jukka.lehtosalo@iki.fi>
@@ -277,7 +274,7 @@ No trust data is available
 ### `oauthlib`
 
 * Summary: A generic, spec-compliant, thorough implementation of the OAuth request-signing logic
-* Version: 3.3.1
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/oauthlib/
 * Homepage: https://github.com/oauthlib/oauthlib
 * Author: The OAuthlib Community
@@ -295,7 +292,7 @@ No trust data is available
 ### `packaging`
 
 * Summary: Core utilities for Python packages
-* Version: 26.2
+* Version: 26.4
 * Pypi: https://pypi.org/project/packaging/
 * Homepage: None
 * Author: Donald Stufft <donald@stufft.io>
@@ -303,7 +300,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -312,7 +309,7 @@ No trust data is available
 ### `propcache`
 
 * Summary: Accelerated property cache
-* Version: 0.5.2
+* Version: 0.5.4
 * Pypi: https://pypi.org/project/propcache/
 * Homepage: https://github.com/aio-libs/propcache
 * Author: Andrew Svetlov andrew.svetlov@gmail.com
@@ -321,7 +318,7 @@ No trust data is available
 ### `PyJWT`
 
 * Summary: JSON Web Token implementation in Python
-* Version: 2.15.0
+* Version: 2.15.1
 * Pypi: https://pypi.org/project/PyJWT/
 * Homepage: None
 * Author: Jose Padilla <hello@jpadilla.com>
@@ -338,16 +335,15 @@ No trust data is available
 ### `python-dateutil`
 
 * Summary: Extensions to the standard Python datetime module
-* Version: 2.9.0.post0
+* Version: 4.0.0
 * Pypi: https://pypi.org/project/python-dateutil/
 * Homepage: None
 * Author: Gustavo Niemeyer <gustavo@niemeyer.net>
-* License: Dual License
 
 ### `pytz`
 
 * Summary: World timezone definitions, modern and historical
-* Version: 2026.3.post1
+* Version: 2026.6
 * Pypi: https://pypi.org/project/pytz/
 * Homepage: http://pythonhosted.org/pytz
 * Author: Stuart Bishop stuart@stuartbishop.net
@@ -356,7 +352,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -365,7 +361,7 @@ No trust data is available
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.9.3
+* Version: 2026.12.6
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -418,33 +414,32 @@ No trust data is available
 ### `setuptools`
 
 * Summary: Most extensible Python build backend with support for C/C++ extension modules
-* Version: 84.0.0
+* Version: 84.2.1
 * Pypi: https://pypi.org/project/setuptools/
 * Homepage: None
 * Author: Python Packaging Authority <distutils-sig@python.org>
 
-### `six`
-
-* Summary: Python 2 and 3 compatibility utilities
-* Version: 1.17.0
-* Pypi: https://pypi.org/project/six/
-* Homepage: https://github.com/benjaminp/six
-* Author: Benjamin Peterson benjamin@python.org
-* License :: OSI Approved :: MIT License
-
 ### `taegis-sdk-python`
 
 * Summary: Taegis Python SDK
-* Version: 1.6.22
+* Version: 2.1.0
 * Pypi: https://pypi.org/project/taegis-sdk-python/
 * Homepage: None
 * Author: Micah Pegman <sdks@secureworks.com>
 * License :: OSI Approved :: Apache Software License
 
+### `tenacity`
+
+* Summary: Retry code until it succeeds
+* Version: 9.2.1
+* Pypi: https://pypi.org/project/tenacity/
+* Homepage: None
+* Author: Julien Danjou <julien@danjou.info>
+
 ### `tldextract`
 
 * Summary: Accurately separates a URL's subdomain, domain, and public suffix, using the Public Suffix List (PSL). By default, this includes the public ICANN TLDs and their exceptions. You can optionally support the Public Suffix List's private domains as well.
-* Version: 5.3.2
+* Version: 5.4.0
 * Pypi: https://pypi.org/project/tldextract/
 * Homepage: None
 * Author: John Kurkowski <john.kurkowski@gmail.com>
@@ -466,10 +461,19 @@ No trust data is available
 * Author: Ivan Levkivskyi levkivskyi@gmail.com
 * License :: OSI Approved :: MIT License
 
+### `tzdata`
+
+* Summary: Provider of IANA time zone data
+* Version: 2026.6
+* Pypi: https://pypi.org/project/tzdata/
+* Homepage: https://github.com/python/tzdata
+* Author: Python Software Foundation datetime-sig@python.org
+* License: Apache-2.0
+
 ### `tzlocal`
 
 * Summary: tzinfo object for the local timezone
-* Version: 5.4.4
+* Version: 5.4.5
 * Pypi: https://pypi.org/project/tzlocal/
 * Homepage: None
 * Author: Lennart Regebro <regebro@gmail.com>
@@ -485,7 +489,7 @@ No trust data is available
 ### `websockets`
 
 * Summary: An implementation of the WebSocket Protocol (RFC 6455 & 7692)
-* Version: 16.1.1
+* Version: 17.4
 * Pypi: https://pypi.org/project/websockets/
 * Homepage: None
 * Author: Aymeric Augustin <aymeric.augustin@m4x.org>
@@ -501,7 +505,7 @@ No trust data is available
 ### `yarl`
 
 * Summary: Yet another URL library
-* Version: 1.24.5
+* Version: 1.25.1
 * Pypi: https://pypi.org/project/yarl/
 * Homepage: https://github.com/aio-libs/yarl
 * Author: Andrew Svetlov andrew.svetlov@gmail.com
@@ -509,41 +513,41 @@ No trust data is available
 
 ## `OS Packages`
 
-* .python-rundeps-20260901.001029 noarch {.python-rundeps}
-* alpine-baselayout-3.7.2-r1 x86_64 {alpine-baselayout}
-* alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
+* .python-rundeps-20261208.012857 noarch {.python-rundeps}
+* alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout}
+* alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.24.1-r0 x86_64 {alpine-base}
-* apk-tools-3.0.8-r0 x86_64 {apk-tools}
-* busybox-1.37.0-r31 x86_64 {busybox}
-* busybox-binsh-1.37.0-r31 x86_64 {busybox}
-* ca-certificates-20260611-r0 x86_64 {ca-certificates}
-* ca-certificates-bundle-20260611-r0 x86_64 {ca-certificates}
+* alpine-release-3.25.0-r0 x86_64 {alpine-base}
+* apk-tools-3.0.11-r0 x86_64 {apk-tools}
+* busybox-1.38.0-r9 x86_64 {busybox}
+* busybox-binsh-1.38.0-r9 x86_64 {busybox}
+* ca-certificates-20261020-r0 x86_64 {ca-certificates}
+* ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * gdbm-1.26-r0 x86_64 {gdbm}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
-* krb5-libs-1.22.2-r1 x86_64 {krb5}
-* libapk-3.0.8-r0 x86_64 {apk-tools}
+* krb5-libs-1.22.3-r0 x86_64 {krb5}
+* libapk-3.0.11-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
-* libcrypto3-3.5.8-r0 x86_64 {openssl}
-* libffi-3.5.2-r1 x86_64 {libffi}
+* libcrypto3-3.5.10-r0 x86_64 {openssl}
+* libffi-3.8.3-r0 x86_64 {libffi}
 * libintl-1.0-r0 x86_64 {gettext}
-* libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
+* libncursesw-6.6_p20261114-r0 x86_64 {ncurses}
 * libnsl-2.0.1-r2 x86_64 {libnsl}
-* libpanelw-6.6_p20260516-r0 x86_64 {ncurses}
-* libssl3-3.5.8-r0 x86_64 {openssl}
+* libpanelw-6.6_p20261114-r0 x86_64 {ncurses}
+* libssl3-3.5.10-r0 x86_64 {openssl}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
-* libuuid-2.42.3-r1 x86_64 {util-linux}
+* libuuid-2.42.4-r3 x86_64 {util-linux}
 * libverto-0.3.2-r2 x86_64 {libverto}
-* musl-1.2.6-r3 x86_64 {musl}
-* musl-utils-1.2.6-r2 x86_64 {musl}
-* ncurses-terminfo-base-6.6_p20260516-r0 x86_64 {ncurses}
+* musl-1.2.6-r7 x86_64 {musl}
+* musl-utils-1.2.6-r7 x86_64 {musl}
+* ncurses-terminfo-base-6.6_p20261114-r0 x86_64 {ncurses}
 * readline-8.3.3-r1 x86_64 {readline}
-* scanelf-1.3.9-r1 x86_64 {pax-utils}
-* sqlite-libs-3.53.4-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r31 x86_64 {busybox}
-* tzdata-2026c-r0 x86_64 {tzdata}
-* xz-libs-5.8.4-r0 x86_64 {xz}
-* zlib-1.3.2-r0 x86_64 {zlib}
+* scanelf-1.3.11-r0 x86_64 {pax-utils}
+* sqlite-libs-3.54.1-r0 x86_64 {sqlite}
+* ssl_client-1.38.0-r9 x86_64 {busybox}
+* tzdata-2026f-r0 x86_64 {tzdata}
+* xz-libs-5.8.5-r0 x86_64 {xz}
+* zlib-1.4-r0 x86_64 {zlib}

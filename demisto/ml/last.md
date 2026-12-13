@@ -1,9 +1,9 @@
-# `demisto/ml:1.0.0.15676656`
+# `demisto/ml:1.0.0.15705143`
 
 ## Docker Metadata
-- Image Size: 1055.30 MB
-- Image ID: `sha256:5a4a8170114fa30499d4dfd00c0c26012dec0d18476543a92afa09e977efc13f`
-- Created: `2026-12-09T16:14:22.29280569Z`
+- Image Size: 1080.65 MB
+- Image ID: `sha256:6ecca618c47177f95b22f3b26eb171d7930adbdeb01b9e6487847eb453d651c5`
+- Created: `2026-12-10T11:17:16.772925025Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/ml:1.0.0.15676656`
+  - `DOCKER_IMAGE=demisto/ml:1.0.0.15705143`
   - `HF_HOME=/ml/.cache`
   - `NLTK_DATA=/ml/nltk_data`
   - `MPLCONFIGDIR=/ml/matplotlib`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:abea753a0e725c4d8cab8f23ab523998f2b8f286`
-  - `org.opencontainers.image.version:1.0.0.15676656`
-  - `panw.builtby.pipeline:15678867`
+  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
+  - `org.opencontainers.image.version:1.0.0.15705143`
+  - `panw.builtby.pipeline:15709839`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -236,7 +236,7 @@ No trust data is available
 * Pypi: https://pypi.org/project/flatbuffers/
 * Homepage: https://google.github.io/flatbuffers/
 * Author: Derek Bailey derekbailey@google.com
-* License :: OSI Approved :: Apache Software License
+* License: Apache 2.0
 
 ### `fonttools`
 
@@ -549,7 +549,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>

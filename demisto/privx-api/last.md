@@ -1,53 +1,55 @@
-# `demisto/privx-api:34.0.1.6524179`
+# `demisto/privx-api:46.0.0.15755182`
 
 ## Docker Metadata
-- Image Size: 31.59 MB
-- Image ID: `sha256:6e014acb2d22712ea654d73ac7db65e3f3a9928213af2f228780b13a8f2e86c2`
-- Created: `2026-01-02T14:30:13.686646296Z`
+- Image Size: 36.96 MB
+- Image ID: `sha256:573a4e89a5a829c925a98dec5f6f94db67942fd70279bdc00653c59b9689fee4`
+- Created: `2026-12-11T14:54:15.657583619Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.12`
-  - `PYTHON_SHA256=fb85a13414b028c49ba18bbd523c2d055a30b56b18b92ce454ea2c51edc656c4`
-  - `DOCKER_IMAGE=demisto/privx-api:34.0.1.6524179`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/privx-api:46.0.0.15755182`
 - Labels:
+  - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:91aea8eed784bb3def18ba49d0981e59571fbc6b`
-  - `org.opencontainers.image.version:34.0.1.6524179`
+  - `org.opencontainers.image.revision:965decd464f2fed18d12cadcbb7151f6fec6f544`
+  - `org.opencontainers.image.version:46.0.0.15755182`
+  - `panw.builtby.pipeline:15756055`
+  - `panw.builtby.project:xdr/cortex-content/dockerfiles`
+  - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.23.2`
-  - `PRETTY_NAME="Alpine Linux v3.23"`
+  - `VERSION_ID=3.25.0`
+  - `PRETTY_NAME="Alpine Linux v3.25"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
 
 ## Docker Trust
 ```
-
-Signatures for demisto/privx-api:34.0.1.6524179
-
-SIGNED TAG       DIGEST                                                             SIGNERS
-34.0.1.6524179   c60d55f8a3ccf69e3e3f19fe039126ac0516acc27d92d749e3a6be557bb0104c   (Repo Admin)
-
-Administrative keys for demisto/privx-api:34.0.1.6524179
-
-  Repository Key:	db14d1f798f421abb00abd9eab141e6d1f763760aeddee91d0319ed58725cccd
-  Root Key:	1e3267ba56b5e6d19c690a107f2fa7420c9b39ec6667cf9707a6dd1ff2e5f915
-
+No trust data is available
 ```
 
 ## `Python Packages`
 
 
+### `anyio`
+
+* Summary: High-level concurrency and networking framework on top of asyncio or Trio
+* Version: 4.16.0
+* Pypi: https://pypi.org/project/anyio/
+* Homepage: None
+* Author: Alex Grönholm <alex.gronholm@nextday.fi>
+
 ### `certifi`
 
 * Summary: Python package for providing Mozilla's CA Bundle.
-* Version: 2025.11.12
+* Version: 2026.11.20
 * Pypi: https://pypi.org/project/certifi/
 * Homepage: https://github.com/certifi/python-certifi
 * Author: Kenneth Reitz me@kennethreitz.com
@@ -56,7 +58,7 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 ### `charset-normalizer`
 
 * Summary: The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.
-* Version: 3.4.4
+* Version: 3.5.3
 * Pypi: https://pypi.org/project/charset-normalizer/
 * Homepage: None
 * Author: "Ahmed R. TAHRI" <tahri.ahmed@proton.me>
@@ -65,16 +67,15 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.2.2
+* Version: 1.5.1
 * Pypi: https://pypi.org/project/dateparser/
-* Homepage: https://github.com/scrapinghub/dateparser
-* Author: Scrapinghub opensource@zyte.com
-* License :: OSI Approved :: BSD License
+* Homepage: None
+* Author: Scrapinghub <opensource@zyte.com>
 
 ### `deepmerge`
 
 * Summary: A toolset for deeply merging Python dictionaries.
-* Version: 2.0
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/deepmerge/
 * Homepage: None
 * Author: Yusuke Tsutsumi <yusuke@tsutsumi.io>
@@ -101,18 +102,17 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 3.20.1
+* Version: 4.3.3
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
-* License :: OSI Approved :: The Unlicense (Unlicense)
 
 ### `funcy`
 
 * Summary: A fancy and practical functional tools
-* Version: 2.0
+* Version: 2.1
 * Pypi: https://pypi.org/project/funcy/
-* Homepage: http://github.com/Suor/funcy
+* Homepage: https://github.com/Suor/funcy
 * Author: Alexander Schepanovski suor.web@gmail.com
 * License :: OSI Approved :: BSD License
 
@@ -128,16 +128,43 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 ### `GitPython`
 
 * Summary: GitPython is a Python library used to interact with Git repositories
-* Version: 3.1.46
+* Version: 3.2.1
 * Pypi: https://pypi.org/project/GitPython/
-* Homepage: https://github.com/gitpython-developers/GitPython
-* Author: Sebastian Thiel, Michael Trier byronimo@gmail.com, mtrier@gmail.com
+* Homepage: None
+* Author: Sebastian Thiel <byronimo@gmail.com>, Michael Trier <mtrier@gmail.com>
 * License: BSD-3-Clause
+
+### `h11`
+
+* Summary: A pure-Python, bring-your-own-I/O implementation of HTTP/1.1
+* Version: 0.16.0
+* Pypi: https://pypi.org/project/h11/
+* Homepage: https://github.com/python-hyper/h11
+* Author: Nathaniel J. Smith njs@pobox.com
+* License :: OSI Approved :: MIT License
+
+### `httpcore`
+
+* Summary: A minimal low-level HTTP client.
+* Version: 1.0.9
+* Pypi: https://pypi.org/project/httpcore/
+* Homepage: None
+* Author: Tom Christie <tom@tomchristie.com>
+* License :: OSI Approved :: BSD License
+
+### `httpx`
+
+* Summary: The next generation HTTP client.
+* Version: 0.29.0
+* Pypi: https://pypi.org/project/httpx/
+* Homepage: None
+* Author: Tom Christie <tom@tomchristie.com>
+* License :: OSI Approved :: BSD License
 
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.11
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -145,7 +172,7 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 ### `more-itertools`
 
 * Summary: More routines for operating on iterables, beyond itertools
-* Version: 10.8.0
+* Version: 11.2.1
 * Pypi: https://pypi.org/project/more-itertools/
 * Homepage: None
 * Author: Erik Rose <erikrose@grinchcentral.com>
@@ -159,10 +186,18 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 * Author: Philippe Lagadec nospam@decalage.info
 * License :: OSI Approved :: BSD License
 
+### `packaging`
+
+* Summary: Core utilities for Python packages
+* Version: 26.4
+* Pypi: https://pypi.org/project/packaging/
+* Homepage: None
+* Author: Donald Stufft <donald@stufft.io>
+
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 25.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -171,7 +206,7 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 ### `privx_api`
 
 * Summary: 
-* Version: 34.0.1
+* Version: 46.0.0
 * Pypi: None
 * Homepage: https://github.com/SSHcom/privx-sdk-for-python
 * Author: 
@@ -189,17 +224,15 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 ### `python-dateutil`
 
 * Summary: Extensions to the standard Python datetime module
-* Version: 2.9.0.post0
+* Version: 4.0.0
 * Pypi: https://pypi.org/project/python-dateutil/
-* Homepage: https://github.com/dateutil/dateutil
-* Author: Gustavo Niemeyer gustavo@niemeyer.net
-* License :: OSI Approved :: Apache Software License
-* License :: OSI Approved :: BSD License
+* Homepage: None
+* Author: Gustavo Niemeyer <gustavo@niemeyer.net>
 
 ### `pytz`
 
 * Summary: World timezone definitions, modern and historical
-* Version: 2025.2
+* Version: 2026.6
 * Pypi: https://pypi.org/project/pytz/
 * Homepage: http://pythonhosted.org/pytz
 * Author: Stuart Bishop stuart@stuartbishop.net
@@ -208,7 +241,7 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -217,7 +250,7 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2025.11.3
+* Version: 2026.12.10
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -225,10 +258,10 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 ### `requests`
 
 * Summary: Python HTTP for Humans.
-* Version: 2.32.5
+* Version: 2.34.2
 * Pypi: https://pypi.org/project/requests/
-* Homepage: https://requests.readthedocs.io
-* Author: Kenneth Reitz me@kennethreitz.org
+* Homepage: None
+* Author: Kenneth Reitz <me@kennethreitz.org>
 * License :: OSI Approved :: Apache Software License
 
 ### `requests-file`
@@ -240,45 +273,36 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 * Author: David Shea <reallylongword@gmail.com>
 * License :: OSI Approved :: Apache Software License
 
+### `respx`
+
+* Summary: A utility for mocking out the Python HTTPX and HTTP Core libraries.
+* Version: 0.23.1
+* Pypi: https://pypi.org/project/respx/
+* Homepage: https://lundberg.github.io/respx/
+* Author: Jonas Lundberg jonas@5monkeys.se
+* License :: OSI Approved :: BSD License
+
 ### `ruamel.yaml`
 
 * Summary: ruamel.yaml is a YAML parser/emitter that supports roundtrip preservation of comments, seq/map flow style, and map key order
-* Version: 0.18.16
+* Version: 0.19.1
 * Pypi: https://pypi.org/project/ruamel.yaml/
-* Homepage: None
-* Author: Anthon van der Neut a.van.der.neut@ruamel.eu
-* License :: OSI Approved :: MIT License
-
-### `ruamel.yaml.clib`
-
-* Summary: C version of reader, parser and emitter for ruamel.yaml derived from libyaml
-* Version: 0.2.15
-* Pypi: https://pypi.org/project/ruamel.yaml.clib/
 * Homepage: None
 * Author: Anthon van der Neut a.van.der.neut@ruamel.eu
 * License :: OSI Approved :: MIT License
 
 ### `setuptools`
 
-* Summary: Easily download, build, install, upgrade, and uninstall Python packages
-* Version: 80.9.0
+* Summary: Most extensible Python build backend with support for C/C++ extension modules
+* Version: 84.2.1
 * Pypi: https://pypi.org/project/setuptools/
 * Homepage: None
 * Author: Python Packaging Authority <distutils-sig@python.org>
 
-### `six`
-
-* Summary: Python 2 and 3 compatibility utilities
-* Version: 1.17.0
-* Pypi: https://pypi.org/project/six/
-* Homepage: https://github.com/benjaminp/six
-* Author: Benjamin Peterson benjamin@python.org
-* License :: OSI Approved :: MIT License
-
 ### `smmap`
 
 * Summary: A pure Python implementation of a sliding window memory map manager
-* Version: 5.0.2
+* Version: 5.0.3
 * Pypi: https://pypi.org/project/smmap/
 * Homepage: https://github.com/gitpython-developers/smmap
 * Author: Sebastian Thiel byronimo@gmail.com
@@ -287,66 +311,89 @@ Administrative keys for demisto/privx-api:34.0.1.6524179
 ### `tldextract`
 
 * Summary: Accurately separates a URL's subdomain, domain, and public suffix, using the Public Suffix List (PSL). By default, this includes the public ICANN TLDs and their exceptions. You can optionally support the Public Suffix List's private domains as well.
-* Version: 5.3.0
+* Version: 5.4.0
 * Pypi: https://pypi.org/project/tldextract/
 * Homepage: None
 * Author: John Kurkowski <john.kurkowski@gmail.com>
-* License: BSD-3-Clause
+
+### `typing_extensions`
+
+* Summary: Backported and Experimental Type Hints for Python 3.9+
+* Version: 4.16.0
+* Pypi: https://pypi.org/project/typing-extensions/
+* Homepage: None
+* Author: "Guido van Rossum, Jukka Lehtosalo, Łukasz Langa, Michael Lee" <levkivskyi@gmail.com>
+
+### `tzdata`
+
+* Summary: Provider of IANA time zone data
+* Version: 2026.6
+* Pypi: https://pypi.org/project/tzdata/
+* Homepage: https://github.com/python/tzdata
+* Author: Python Software Foundation datetime-sig@python.org
+* License: Apache-2.0
 
 ### `tzlocal`
 
 * Summary: tzinfo object for the local timezone
-* Version: 5.3.1
+* Version: 5.4.5
 * Pypi: https://pypi.org/project/tzlocal/
 * Homepage: None
 * Author: Lennart Regebro <regebro@gmail.com>
-* License :: OSI Approved :: MIT License
 
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.6.2
+* Version: 2.8.0
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>
 
+### `wheel`
+
+* Summary: Command line tool for manipulating wheel files
+* Version: 0.48.0
+* Pypi: https://pypi.org/project/wheel/
+* Homepage: None
+* Author: Daniel Holth <dholth@fastmail.fm>
+
 ## `OS Packages`
 
-* .python-rundeps-20251218.004441 noarch {.python-rundeps}
-* alpine-baselayout-3.7.1-r8 x86_64 {alpine-baselayout}
-* alpine-baselayout-data-3.7.1-r8 x86_64 {alpine-baselayout}
+* .python-rundeps-20261208.012857 noarch {.python-rundeps}
+* alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout}
+* alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.23.2-r0 x86_64 {alpine-base}
-* apk-tools-3.0.3-r1 x86_64 {apk-tools}
-* busybox-1.37.0-r30 x86_64 {busybox}
-* busybox-binsh-1.37.0-r30 x86_64 {busybox}
-* ca-certificates-20251003-r0 x86_64 {ca-certificates}
-* ca-certificates-bundle-20251003-r0 x86_64 {ca-certificates}
+* alpine-release-3.25.0-r0 x86_64 {alpine-base}
+* apk-tools-3.0.11-r0 x86_64 {apk-tools}
+* busybox-1.38.0-r9 x86_64 {busybox}
+* busybox-binsh-1.38.0-r9 x86_64 {busybox}
+* ca-certificates-20261020-r0 x86_64 {ca-certificates}
+* ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * gdbm-1.26-r0 x86_64 {gdbm}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
-* krb5-libs-1.22.1-r0 x86_64 {krb5}
-* libapk-3.0.3-r1 x86_64 {apk-tools}
+* krb5-libs-1.22.3-r0 x86_64 {krb5}
+* libapk-3.0.11-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
-* libcom_err-1.47.3-r0 x86_64 {e2fsprogs}
-* libcrypto3-3.5.4-r0 x86_64 {openssl}
-* libffi-3.5.2-r0 x86_64 {libffi}
-* libintl-0.24.1-r1 x86_64 {gettext}
-* libncursesw-6.5_p20251123-r0 x86_64 {ncurses}
-* libnsl-2.0.1-r1 x86_64 {libnsl}
-* libpanelw-6.5_p20251123-r0 x86_64 {ncurses}
-* libssl3-3.5.4-r0 x86_64 {openssl}
+* libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
+* libcrypto3-3.5.10-r0 x86_64 {openssl}
+* libffi-3.8.3-r0 x86_64 {libffi}
+* libintl-1.0-r0 x86_64 {gettext}
+* libncursesw-6.6_p20261114-r0 x86_64 {ncurses}
+* libnsl-2.0.1-r2 x86_64 {libnsl}
+* libpanelw-6.6_p20261114-r0 x86_64 {ncurses}
+* libssl3-3.5.10-r0 x86_64 {openssl}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
-* libuuid-2.41.2-r0 x86_64 {util-linux}
+* libuuid-2.42.4-r3 x86_64 {util-linux}
 * libverto-0.3.2-r2 x86_64 {libverto}
-* musl-1.2.5-r21 x86_64 {musl}
-* musl-utils-1.2.5-r21 x86_64 {musl}
-* ncurses-terminfo-base-6.5_p20251123-r0 x86_64 {ncurses}
-* readline-8.3.1-r0 x86_64 {readline}
-* scanelf-1.3.8-r2 x86_64 {pax-utils}
-* sqlite-libs-3.51.1-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r30 x86_64 {busybox}
-* tzdata-2025c-r0 x86_64 {tzdata}
-* xz-libs-5.8.1-r0 x86_64 {xz}
-* zlib-1.3.1-r2 x86_64 {zlib}
+* musl-1.2.6-r7 x86_64 {musl}
+* musl-utils-1.2.6-r7 x86_64 {musl}
+* ncurses-terminfo-base-6.6_p20261114-r0 x86_64 {ncurses}
+* readline-8.3.3-r1 x86_64 {readline}
+* scanelf-1.3.11-r0 x86_64 {pax-utils}
+* sqlite-libs-3.54.1-r0 x86_64 {sqlite}
+* ssl_client-1.38.0-r9 x86_64 {busybox}
+* tzdata-2026f-r0 x86_64 {tzdata}
+* xz-libs-5.8.5-r0 x86_64 {xz}
+* zlib-1.4-r0 x86_64 {zlib}

@@ -1,9 +1,9 @@
-# `demisto/qrcode:1.0.0.15130156`
+# `demisto/qrcode:1.0.0.15705143`
 
 ## Docker Metadata
-- Image Size: 243.70 MB
-- Image ID: `sha256:94d11fb947c5283ed89ba55ef57cae5dce03530a8479a46a381ef6e77176441b`
-- Created: `2026-11-25T06:40:25.984544258Z`
+- Image Size: 256.88 MB
+- Image ID: `sha256:deec083503e2d50c3b67301b261154fdd67add115c58f243844588bdb65b9a3d`
+- Created: `2026-12-10T11:11:22.858695098Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/qrcode:1.0.0.15130156`
+  - `DOCKER_IMAGE=demisto/qrcode:1.0.0.15705143`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:59add55bde70c2daaad288f279b83a1e15bfd1b0`
-  - `org.opencontainers.image.version:1.0.0.15130156`
-  - `panw.builtby.pipeline:15130342`
+  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
+  - `org.opencontainers.image.version:1.0.0.15705143`
+  - `panw.builtby.pipeline:15709854`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -88,7 +88,7 @@ No trust data is available
 ### `distlib`
 
 * Summary: Distribution utilities
-* Version: 0.4.4
+* Version: 0.4.5
 * Pypi: https://pypi.org/project/distlib/
 * Homepage: https://github.com/pypa/distlib
 * Author: Vinay Sajip vinay_sajip@red-dove.com
@@ -97,7 +97,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.3.1
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -166,11 +166,10 @@ No trust data is available
 ### `numpy`
 
 * Summary: Fundamental package for array computing in Python
-* Version: 2.2.6
+* Version: 2.5.5
 * Pypi: https://pypi.org/project/numpy/
 * Homepage: None
 * Author: Travis E. Oliphant et al.
-* License: Copyright (c) 2005-2024, NumPy Developers.
 
 ### `olefile`
 
@@ -184,7 +183,7 @@ No trust data is available
 ### `opencv-contrib-python`
 
 * Summary: Wrapper package for OpenCV python bindings.
-* Version: 4.12.0.88
+* Version: 5.1.0.95
 * Pypi: https://pypi.org/project/opencv-contrib-python/
 * Homepage: https://github.com/opencv/opencv-python
 * Author: None
@@ -201,7 +200,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -210,7 +209,7 @@ No trust data is available
 ### `platformdirs`
 
 * Summary: A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`.
-* Version: 4.14.8
+* Version: 4.14.10
 * Pypi: https://pypi.org/project/platformdirs/
 * Homepage: None
 * Author: None
@@ -235,7 +234,7 @@ No trust data is available
 ### `python-discovery`
 
 * Summary: Python interpreter discovery
-* Version: 1.9.7
+* Version: 1.9.11
 * Pypi: https://pypi.org/project/python-discovery/
 * Homepage: None
 * Author: None
@@ -252,7 +251,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -363,7 +362,7 @@ No trust data is available
 ### `virtualenv`
 
 * Summary: Virtual Python Environment builder
-* Version: 21.15.13
+* Version: 21.17.2
 * Pypi: https://pypi.org/project/virtualenv/
 * Homepage: None
 * Author: None
@@ -416,13 +415,13 @@ No trust data is available
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt1:amd64	1:4.4.38-1
 * libdb5.3t64:amd64	5.3.28+dfsg2-9
-* libdbus-1-3:amd64	1.16.2-2
+* libdbus-1-3:amd64	1.16.6-0+deb13u1
 * libdebconfclient0:amd64	0.280
 * libdrm-amdgpu1:amd64	2.4.124-2
 * libdrm-common	2.4.124-2
@@ -475,7 +474,7 @@ No trust data is available
 * libsm6:amd64	2:1.2.6-1
 * libsmartcols1:amd64	2.41.5-0+deb13u1
 * libsqlite3-0:amd64	3.46.1-7+deb13u2
-* libssl3t64:amd64	3.5.9-1~deb13u1
+* libssl3t64:amd64	3.5.10-1~deb13u1
 * libstdc++6:amd64	14.2.0-19
 * libsystemd0:amd64	257.13-1~deb13u1
 * libtasn1-6:amd64	4.20.0-2+deb13u1
@@ -508,18 +507,18 @@ No trust data is available
 * libxxhash0:amd64	0.8.3-2
 * libz3-4:amd64	4.13.3-1
 * libzbar0t64:amd64	0.23.93-8
-* libzstd1:amd64	1.5.7+dfsg-1
+* libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2
+* login.defs	1:4.17.4-2+deb13u1
 * mawk	1.3.4.20250131-1
 * mesa-libgallium:amd64	25.0.7-2+deb13u1
 * mount	2.41.5-0+deb13u1
 * ncurses-base	6.5+20250216-2
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5
-* openssl	3.5.9-1~deb13u1
-* openssl-provider-legacy	3.5.9-1~deb13u1
-* passwd	1:4.17.4-2
+* openssl	3.5.10-1~deb13u1
+* openssl-provider-legacy	3.5.10-1~deb13u1
+* passwd	1:4.17.4-2+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * readline-common	8.2-6

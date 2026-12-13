@@ -1,9 +1,9 @@
-# `demisto/tesseract:1.0.0.15090810`
+# `demisto/tesseract:1.0.0.15705143`
 
 ## Docker Metadata
-- Image Size: 342.83 MB
-- Image ID: `sha256:462cf2e185aef9eefa29f8a1c9cdd097d9931eebd8ca2b6d5b3081324dbbe7c5`
-- Created: `2026-11-24T11:03:00.627291226Z`
+- Image Size: 347.03 MB
+- Image ID: `sha256:f73a521d95361d712501002e067421f0eaea4a33e809206c230b7c7206df34d5`
+- Created: `2026-12-10T11:10:15.80769049Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/tesseract:1.0.0.15090810`
+  - `DOCKER_IMAGE=demisto/tesseract:1.0.0.15705143`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:66098b37353a238c059001e4994689ffa054aa40`
-  - `org.opencontainers.image.version:1.0.0.15090810`
-  - `panw.builtby.pipeline:15095129`
+  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
+  - `org.opencontainers.image.version:1.0.0.15705143`
+  - `panw.builtby.pipeline:15709847`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -88,7 +88,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.0.10
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -165,7 +165,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -200,7 +200,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -333,9 +333,9 @@ No trust data is available
 * gzip	1.13-1+deb13u1
 * hicolor-icon-theme	0.18-2
 * hostname	3.25
-* imagemagick	8:7.1.1.43+dfsg1-1+deb13u14
-* imagemagick-7-common	8:7.1.1.43+dfsg1-1+deb13u14
-* imagemagick-7.q16	8:7.1.1.43+dfsg1-1+deb13u14
+* imagemagick	8:7.1.1.43+dfsg1-1+deb13u15
+* imagemagick-7-common	8:7.1.1.43+dfsg1-1+deb13u15
+* imagemagick-7.q16	8:7.1.1.43+dfsg1-1+deb13u15
 * init-system-helpers	1.69~deb13u1
 * libacl1:amd64	2.3.2-2+b1
 * libapt-pkg7.0:amd64	3.0.4
@@ -347,14 +347,14 @@ No trust data is available
 * libbrotli1:amd64	1.1.0-2+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt1:amd64	1:4.4.38-1
 * libdav1d7:amd64	1.5.1-1
 * libdb5.3t64:amd64	5.3.28+dfsg2-9
-* libde265-0:amd64	1.0.15-1+deb13u2
+* libde265-0:amd64	1.1.3-0+deb13u1
 * libdebconfclient0:amd64	0.280
 * libdeflate0:amd64	1.23-2
 * libexpat1:amd64	2.9.0-1~deb13u1
@@ -387,8 +387,8 @@ No trust data is available
 * liblzma5:amd64	5.8.1-1+deb13u2
 * libmagic-mgc	1:5.46-5
 * libmagic1t64:amd64	1:5.46-5
-* libmagickcore-7.q16-10:amd64	8:7.1.1.43+dfsg1-1+deb13u14
-* libmagickwand-7.q16-10:amd64	8:7.1.1.43+dfsg1-1+deb13u14
+* libmagickcore-7.q16-10:amd64	8:7.1.1.43+dfsg1-1+deb13u15
+* libmagickwand-7.q16-10:amd64	8:7.1.1.43+dfsg1-1+deb13u15
 * libmd0:amd64	1.1.0-2+b1
 * libmount1:amd64	2.41.5-0+deb13u1
 * libncursesw6:amd64	6.5+20250216-2
@@ -413,7 +413,7 @@ No trust data is available
 * libsharpyuv0:amd64	1.5.0-0.1
 * libsmartcols1:amd64	2.41.5-0+deb13u1
 * libsqlite3-0:amd64	3.46.1-7+deb13u2
-* libssl3t64:amd64	3.5.9-1~deb13u1
+* libssl3t64:amd64	3.5.10-1~deb13u1
 * libstdc++6:amd64	14.2.0-19
 * libsystemd0:amd64	257.13-1~deb13u1
 * libtasn1-6:amd64	4.20.0-2+deb13u1
@@ -433,19 +433,19 @@ No trust data is available
 * libxext6:amd64	2:1.3.4-1+b3
 * libxml2:amd64	2.12.7+dfsg+really2.9.14-2.1+deb13u3
 * libxxhash0:amd64	0.8.3-2
-* libzstd1:amd64	1.5.7+dfsg-1
+* libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * linux-sysctl-defaults	4.17~bpo13+1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2
+* login.defs	1:4.17.4-2+deb13u1
 * manpages	6.9.1-1
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
 * ncurses-base	6.5+20250216-2
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5
-* openssl	3.5.9-1~deb13u1
-* openssl-provider-legacy	3.5.9-1~deb13u1
-* passwd	1:4.17.4-2
+* openssl	3.5.10-1~deb13u1
+* openssl-provider-legacy	3.5.10-1~deb13u1
+* passwd	1:4.17.4-2+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * publicsuffix	20250328.1952-0.1

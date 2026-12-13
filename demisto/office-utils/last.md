@@ -1,9 +1,9 @@
-# `demisto/office-utils:2.0.0.15586092`
+# `demisto/office-utils:2.0.0.15705143`
 
 ## Docker Metadata
-- Image Size: 396.68 MB
-- Image ID: `sha256:28e7a280ab4a7efbe69582c7f74775f75b2b666f8bfbfeddbc1ca3e0ad4843be`
-- Created: `2026-12-07T21:28:45.159191135Z`
+- Image Size: 397.94 MB
+- Image ID: `sha256:3d7e2092425d9f167d621bd28aacd23d76b8671a43193f5545e9765b8d90a07d`
+- Created: `2026-12-10T11:15:18.219723486Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/office-utils:2.0.0.15586092`
+  - `DOCKER_IMAGE=demisto/office-utils:2.0.0.15705143`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
-  - `org.opencontainers.image.version:2.0.0.15586092`
-  - `panw.builtby.pipeline:15587043`
+  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
+  - `org.opencontainers.image.version:2.0.0.15705143`
+  - `panw.builtby.pipeline:15709848`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -97,7 +97,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.0.10
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -216,7 +216,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -269,7 +269,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -450,8 +450,8 @@ No trust data is available
 * libbrotli1:amd64	1.1.0-2+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcairo2:amd64	1.18.4-1+b1
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2-bin	1:2.75-10+deb13u1+b3
@@ -467,7 +467,7 @@ No trust data is available
 * libcurl3t64-gnutls:amd64	8.14.1-2+deb13u7
 * libcurl4t64:amd64	8.14.1-2+deb13u7
 * libdb5.3t64:amd64	5.3.28+dfsg2-9
-* libdbus-1-3:amd64	1.16.2-2
+* libdbus-1-3:amd64	1.16.6-0+deb13u1
 * libdconf1:amd64	0.40.0-5
 * libdebconfclient0:amd64	0.280
 * libdeflate0:amd64	1.23-2
@@ -604,7 +604,7 @@ No trust data is available
 * libsmartcols1:amd64	2.41.5-0+deb13u1
 * libsqlite3-0:amd64	3.46.1-7+deb13u2
 * libssh2-1t64:amd64	1.11.1-1+deb13u2
-* libssl3t64:amd64	3.5.9-1~deb13u1
+* libssl3t64:amd64	3.5.10-1~deb13u1
 * libstaroffice-0.0-0:amd64	0.0.7-1+b2
 * libstdc++6:amd64	14.2.0-19
 * libsuitesparseconfig7:amd64	1:7.10.1+dfsg-1
@@ -646,11 +646,11 @@ No trust data is available
 * libxxhash0:amd64	0.8.3-2
 * libyajl2:amd64	2.1.0-5+b2
 * libzmf-0.0-0:amd64	0.0.2-1+b9
-* libzstd1:amd64	1.5.7+dfsg-1
+* libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * libzxcvbn0:amd64	2.5+dfsg-2+b2
 * libzxing3:amd64	2.3.0-4
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2
+* login.defs	1:4.17.4-2+deb13u1
 * mawk	1.3.4.20250131-1
 * media-types	13.0.0
 * mount	2.41.5-0+deb13u1
@@ -658,9 +658,9 @@ No trust data is available
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5
 * openjdk-21-jre-headless:amd64	21.0.13.1+2-1~deb13u1
-* openssl	3.5.9-1~deb13u1
-* openssl-provider-legacy	3.5.9-1~deb13u1
-* passwd	1:4.17.4-2
+* openssl	3.5.10-1~deb13u1
+* openssl-provider-legacy	3.5.10-1~deb13u1
+* passwd	1:4.17.4-2+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * pinentry-curses	1.3.1-2
 * procps	2:4.0.4-9

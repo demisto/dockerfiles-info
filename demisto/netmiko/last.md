@@ -1,9 +1,9 @@
-# `demisto/netmiko:1.0.0.15090810`
+# `demisto/netmiko:1.0.0.15705143`
 
 ## Docker Metadata
-- Image Size: 80.91 MB
-- Image ID: `sha256:b5e9e5c2fdc3d9f0903d666dd6dfffae555b00edbfc460baf3f841ec4efd1c3b`
-- Created: `2026-11-24T11:01:55.81878417Z`
+- Image Size: 81.20 MB
+- Image ID: `sha256:a8875dbe61c031547d9d4d69d35c64876767cc03fd63bc2b55abead9947d1ace`
+- Created: `2026-12-10T11:13:45.670051708Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/netmiko:1.0.0.15090810`
+  - `DOCKER_IMAGE=demisto/netmiko:1.0.0.15705143`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:66098b37353a238c059001e4994689ffa054aa40`
-  - `org.opencontainers.image.version:1.0.0.15090810`
-  - `panw.builtby.pipeline:15095089`
+  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
+  - `org.opencontainers.image.version:1.0.0.15705143`
+  - `panw.builtby.pipeline:15709840`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -57,7 +57,7 @@ No trust data is available
 * Pypi: https://pypi.org/project/bcrypt/
 * Homepage: None
 * Author: The Python Cryptographic Authority developers <cryptography-dev@python.org>
-* License :: OSI Approved :: Apache Software License
+* License: Apache-2.0
 
 ### `certifi`
 
@@ -113,7 +113,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.0.10
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -242,7 +242,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -475,8 +475,8 @@ No trust data is available
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt1:amd64	1:4.4.38-1
@@ -508,24 +508,24 @@ No trust data is available
 * libsepol2:amd64	3.8.1-1
 * libsmartcols1:amd64	2.41.5-0+deb13u1
 * libsqlite3-0:amd64	3.46.1-7+deb13u2
-* libssl3t64:amd64	3.5.9-1~deb13u1
+* libssl3t64:amd64	3.5.10-1~deb13u1
 * libstdc++6:amd64	14.2.0-19
 * libsystemd0:amd64	257.13-1~deb13u1
 * libtinfo6:amd64	6.5+20250216-2
 * libudev1:amd64	257.13-1~deb13u1
 * libuuid1:amd64	2.41.5-0+deb13u1
 * libxxhash0:amd64	0.8.3-2
-* libzstd1:amd64	1.5.7+dfsg-1
+* libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2
+* login.defs	1:4.17.4-2+deb13u1
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
 * ncurses-base	6.5+20250216-2
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5
-* openssl	3.5.9-1~deb13u1
-* openssl-provider-legacy	3.5.9-1~deb13u1
-* passwd	1:4.17.4-2
+* openssl	3.5.10-1~deb13u1
+* openssl-provider-legacy	3.5.10-1~deb13u1
+* passwd	1:4.17.4-2+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * readline-common	8.2-6

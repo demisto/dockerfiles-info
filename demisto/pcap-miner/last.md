@@ -1,9 +1,9 @@
-# `demisto/pcap-miner:1.0.0.15611968`
+# `demisto/pcap-miner:1.0.0.15744606`
 
 ## Docker Metadata
-- Image Size: 87.14 MB
-- Image ID: `sha256:cff881fe3bf549e9af6f84a4eb7e334e19d845841e08d75c4e54be85b5c8a8ea`
-- Created: `2026-12-08T13:48:15.585364821Z`
+- Image Size: 81.70 MB
+- Image ID: `sha256:666badcbe9a29a508d545671a87c4b2739806777966127ccffd99074f6f6e4f7`
+- Created: `2026-12-11T02:03:02.685122006Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,21 +12,21 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/pcap-miner:1.0.0.15611968`
+  - `DOCKER_IMAGE=demisto/pcap-miner:1.0.0.15744606`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:cb4636d7f577431f333b156e5ff7f1a095d2f79f`
-  - `org.opencontainers.image.version:1.0.0.15611968`
-  - `panw.builtby.pipeline:15616368`
+  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
+  - `org.opencontainers.image.version:1.0.0.15744606`
+  - `panw.builtby.pipeline:15746543`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.24.4`
-  - `PRETTY_NAME="Alpine Linux v3.24"`
+  - `VERSION_ID=3.25.0`
+  - `PRETTY_NAME="Alpine Linux v3.25"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
 
@@ -188,7 +188,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -349,15 +349,15 @@ No trust data is available
 
 ## `OS Packages`
 
-* .python-rundeps-20261105.193119 noarch {.python-rundeps}
-* alpine-baselayout-3.7.2-r1 x86_64 {alpine-baselayout}
-* alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
+* .python-rundeps-20261208.012857 noarch {.python-rundeps}
+* alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout}
+* alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.24.4-r0 x86_64 {alpine-base}
+* alpine-release-3.25.0-r0 x86_64 {alpine-base}
 * apk-tools-3.0.11-r0 x86_64 {apk-tools}
 * brotli-libs-1.2.1-r0 x86_64 {brotli}
-* busybox-1.37.0-r32 x86_64 {busybox}
-* busybox-binsh-1.37.0-r32 x86_64 {busybox}
+* busybox-1.38.0-r9 x86_64 {busybox}
+* busybox-binsh-1.38.0-r9 x86_64 {busybox}
 * c-ares-1.34.9-r0 x86_64 {c-ares}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
 * ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
@@ -375,7 +375,7 @@ No trust data is available
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
 * libcrypto3-3.5.10-r0 x86_64 {openssl}
 * libeconf-0.8.8-r0 x86_64 {libeconf}
-* libffi-3.8.2-r1 x86_64 {libffi}
+* libffi-3.8.3-r0 x86_64 {libffi}
 * libgcrypt-1.12.4-r0 x86_64 {libgcrypt}
 * libgpg-error-1.61-r0 x86_64 {libgpg-error}
 * libidn2-2.3.8-r0 x86_64 {libidn2}
@@ -383,10 +383,10 @@ No trust data is available
 * libmagic-5.48-r0 x86_64 {file}
 * libmaxminddb-libs-1.13.3-r0 x86_64 {libmaxminddb}
 * libmount-2.42.4-r4 x86_64 {util-linux}
-* libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
+* libncursesw-6.6_p20261114-r0 x86_64 {ncurses}
 * libnl3-3.12.0-r0 x86_64 {libnl3}
 * libnsl-2.0.1-r2 x86_64 {libnsl}
-* libpanelw-6.6_p20260516-r0 x86_64 {ncurses}
+* libpanelw-6.6_p20261114-r0 x86_64 {ncurses}
 * libpcap-1.11.1-r0 x86_64 {libpcap}
 * libsmi-0.5.0-r5 x86_64 {libsmi}
 * libssh-0.12.2-r0 x86_64 {libssh}
@@ -395,24 +395,24 @@ No trust data is available
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
 * libunistring-1.4.2-r0 x86_64 {libunistring}
-* libuuid-2.42.3-r1 x86_64 {util-linux}
+* libuuid-2.42.4-r3 x86_64 {util-linux}
 * libverto-0.3.2-r2 x86_64 {libverto}
 * libxml2-2.13.9-r5 x86_64 {libxml2}
 * libxslt-1.1.43-r4 x86_64 {libxslt}
 * lua5.4-libs-5.4.9-r0 x86_64 {lua5.4}
 * lz4-libs-1.10.0-r1 x86_64 {lz4}
 * musl-1.2.6-r7 x86_64 {musl}
-* musl-utils-1.2.6-r3 x86_64 {musl}
-* ncurses-terminfo-base-6.6_p20260516-r0 x86_64 {ncurses}
+* musl-utils-1.2.6-r7 x86_64 {musl}
+* ncurses-terminfo-base-6.6_p20261114-r0 x86_64 {ncurses}
 * nettle-3.10.2-r0 x86_64 {nettle}
 * nghttp2-libs-1.71.0-r0 x86_64 {nghttp2}
 * p11-kit-0.26.2-r1 x86_64 {p11-kit}
 * pcre2-10.49-r0 x86_64 {pcre2}
 * readline-8.3.3-r1 x86_64 {readline}
-* scanelf-1.3.9-r1 x86_64 {pax-utils}
+* scanelf-1.3.11-r0 x86_64 {pax-utils}
 * speexdsp-1.2.1-r2 x86_64 {speexdsp}
 * sqlite-libs-3.54.1-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r32 x86_64 {busybox}
+* ssl_client-1.38.0-r9 x86_64 {busybox}
 * tzdata-2026f-r0 x86_64 {tzdata}
 * xz-libs-5.8.5-r0 x86_64 {xz}
 * zlib-1.4-r0 x86_64 {zlib}

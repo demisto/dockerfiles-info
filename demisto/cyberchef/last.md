@@ -1,9 +1,9 @@
-# `demisto/cyberchef:1.0.0.15601895`
+# `demisto/cyberchef:1.0.0.15744606`
 
 ## Docker Metadata
-- Image Size: 153.26 MB
-- Image ID: `sha256:11d01ff7692d06b0dc21a5005e195b6cbb74daaa9cd27bd6586d06f3e29bc33b`
-- Created: `2026-12-08T11:13:56.526694636Z`
+- Image Size: 153.25 MB
+- Image ID: `sha256:4693ebec92ea1ad86b73d667bb99cbbbeed8edb84a50d0caf9ece42c512b4cd9`
+- Created: `2026-12-11T02:02:44.803460615Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,22 +12,22 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/cyberchef:1.0.0.15601895`
+  - `DOCKER_IMAGE=demisto/cyberchef:1.0.0.15744606`
   - `NODE_PATH=/usr/local/lib/node_modules`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1b691d78ec103eb4629d2353a28f461eb4182312`
-  - `org.opencontainers.image.version:1.0.0.15601895`
-  - `panw.builtby.pipeline:15607831`
+  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
+  - `org.opencontainers.image.version:1.0.0.15744606`
+  - `panw.builtby.pipeline:15746528`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.24.4`
-  - `PRETTY_NAME="Alpine Linux v3.24"`
+  - `VERSION_ID=3.25.0`
+  - `PRETTY_NAME="Alpine Linux v3.25"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
 
@@ -171,7 +171,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -306,22 +306,23 @@ No trust data is available
 
 ## `OS Packages`
 
-* .python-rundeps-20261105.193119 noarch {.python-rundeps}
-* ada-libs-4.0.0-r0 x86_64 {ada}
-* alpine-baselayout-3.7.2-r1 x86_64 {alpine-baselayout}
-* alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
+* .python-rundeps-20261208.012857 noarch {.python-rundeps}
+* ada-libs-4.1.1-r0 x86_64 {ada}
+* alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout}
+* alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.24.4-r0 x86_64 {alpine-base}
+* alpine-release-3.25.0-r0 x86_64 {alpine-base}
 * apk-tools-3.0.11-r0 x86_64 {apk-tools}
 * brotli-libs-1.2.1-r0 x86_64 {brotli}
-* busybox-1.37.0-r32 x86_64 {busybox}
-* busybox-binsh-1.37.0-r32 x86_64 {busybox}
+* busybox-1.38.0-r9 x86_64 {busybox}
+* busybox-binsh-1.38.0-r9 x86_64 {busybox}
 * c-ares-1.34.9-r0 x86_64 {c-ares}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
 * ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * gdbm-1.26-r0 x86_64 {gdbm}
-* icu-data-en-78.1-r0 x86_64 {icu}
-* icu-libs-78.1-r0 x86_64 {icu}
+* hdrhistogram-c-0.12.1-r0 x86_64 {hdrhistogram-c}
+* icu-data-en-78.3-r0 x86_64 {icu}
+* icu-libs-78.3-r0 x86_64 {icu}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
 * krb5-libs-1.22.3-r0 x86_64 {krb5}
@@ -329,29 +330,30 @@ No trust data is available
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
 * libcrypto3-3.5.10-r0 x86_64 {openssl}
-* libffi-3.8.2-r0 x86_64 {libffi}
-* libgcc-15.2.0-r5 x86_64 {gcc}
+* libffi-3.8.3-r0 x86_64 {libffi}
+* libgcc-15.2.0-r9 x86_64 {gcc}
 * libintl-1.0-r0 x86_64 {gettext}
-* libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
+* libncursesw-6.6_p20261114-r0 x86_64 {ncurses}
 * libnsl-2.0.1-r2 x86_64 {libnsl}
-* libpanelw-6.6_p20260516-r0 x86_64 {ncurses}
+* libpanelw-6.6_p20261114-r0 x86_64 {ncurses}
 * libssl3-3.5.10-r0 x86_64 {openssl}
-* libstdc++-15.2.0-r5 x86_64 {gcc}
+* libstdc++-15.2.0-r9 x86_64 {gcc}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
-* libuuid-2.42.3-r1 x86_64 {util-linux}
+* libuuid-2.42.4-r3 x86_64 {util-linux}
 * libverto-0.3.2-r2 x86_64 {libverto}
-* musl-1.2.6-r3 x86_64 {musl}
-* musl-utils-1.2.6-r3 x86_64 {musl}
-* ncurses-terminfo-base-6.6_p20260516-r0 x86_64 {ncurses}
-* nghttp2-libs-1.70.0-r0 x86_64 {nghttp2}
-* nodejs-24.22.3-r0 x86_64 {nodejs}
+* llhttp-9.4.4-r0 x86_64 {llhttp}
+* musl-1.2.6-r7 x86_64 {musl}
+* musl-utils-1.2.6-r7 x86_64 {musl}
+* ncurses-terminfo-base-6.6_p20261114-r0 x86_64 {ncurses}
+* nghttp2-libs-1.71.0-r0 x86_64 {nghttp2}
+* nodejs-26.15.0-r1 x86_64 {nodejs}
 * readline-8.3.3-r1 x86_64 {readline}
-* scanelf-1.3.9-r1 x86_64 {pax-utils}
-* simdjson-4.2.4-r0 x86_64 {simdjson}
-* simdutf-9.0.0-r0 x86_64 {simdutf}
-* sqlite-libs-3.53.4-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r32 x86_64 {busybox}
+* scanelf-1.3.11-r0 x86_64 {pax-utils}
+* simdjson-5.2.0-r0 x86_64 {simdjson}
+* simdutf-9.4.0-r0 x86_64 {simdutf}
+* sqlite-libs-3.54.1-r0 x86_64 {sqlite}
+* ssl_client-1.38.0-r9 x86_64 {busybox}
 * tzdata-2026f-r0 x86_64 {tzdata}
 * xz-libs-5.8.5-r0 x86_64 {xz}
 * zlib-1.4-r0 x86_64 {zlib}

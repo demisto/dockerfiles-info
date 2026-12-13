@@ -1,9 +1,9 @@
-# `demisto/xsoar-tools:1.0.0.15632996`
+# `demisto/xsoar-tools:1.0.0.15738041`
 
 ## Docker Metadata
-- Image Size: 152.00 MB
-- Image ID: `sha256:d74551dffa6d39b82ff06389f0479538faf93497c904fe161b6c60a554019a04`
-- Created: `2026-12-08T19:48:27.079608873Z`
+- Image Size: 148.33 MB
+- Image ID: `sha256:c3ee2a7f8865b1cf86c02e663936c9cb003a4d9814162c34ac31a8f5dc6b499d`
+- Created: `2026-12-10T22:13:41.226016346Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,23 +12,23 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/xsoar-tools:1.0.0.15632996`
+  - `DOCKER_IMAGE=demisto/xsoar-tools:1.0.0.15738041`
   - `DEMISTO_SDK_IGNORE_CONTENT_WARNING=true`
   - `DEMISTO_SDK_SKIP_LOGGER_SETUP=true`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:c6ee5d7ac149c17b5fef5f6175491cf1353d7e83`
-  - `org.opencontainers.image.version:1.0.0.15632996`
-  - `panw.builtby.pipeline:15635049`
+  - `org.opencontainers.image.revision:51fe76b6794baa1d143b403e1ca9263e063438d8`
+  - `org.opencontainers.image.version:1.0.0.15738041`
+  - `panw.builtby.pipeline:15739920`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.24.4`
-  - `PRETTY_NAME="Alpine Linux v3.24"`
+  - `VERSION_ID=3.25.0`
+  - `PRETTY_NAME="Alpine Linux v3.25"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
 
@@ -813,7 +813,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -1332,7 +1332,7 @@ No trust data is available
 ### `uv`
 
 * Summary: An extremely fast Python package and project manager, written in Rust.
-* Version: 0.13.13
+* Version: 0.13.14
 * Pypi: https://pypi.org/project/uv/
 * Homepage: https://pypi.org/project/uv/
 * Author: Astral Software Inc., OpenAI hey@astral.sh
@@ -1340,7 +1340,7 @@ No trust data is available
 ### `virtualenv`
 
 * Summary: Virtual Python Environment builder
-* Version: 21.16.0
+* Version: 21.17.3
 * Pypi: https://pypi.org/project/virtualenv/
 * Homepage: None
 * Author: None
@@ -1399,22 +1399,22 @@ No trust data is available
 
 ## `OS Packages`
 
-* .python-rundeps-20261105.193119 noarch {.python-rundeps}
-* alpine-baselayout-3.7.2-r1 x86_64 {alpine-baselayout}
-* alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
+* .python-rundeps-20261208.012857 noarch {.python-rundeps}
+* alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout}
+* alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.24.4-r0 x86_64 {alpine-base}
+* alpine-release-3.25.0-r0 x86_64 {alpine-base}
 * apk-tools-3.0.11-r0 x86_64 {apk-tools}
 * brotli-libs-1.2.1-r0 x86_64 {brotli}
-* busybox-1.37.0-r32 x86_64 {busybox}
-* busybox-binsh-1.37.0-r32 x86_64 {busybox}
+* busybox-1.38.0-r9 x86_64 {busybox}
+* busybox-binsh-1.38.0-r9 x86_64 {busybox}
 * c-ares-1.34.9-r0 x86_64 {c-ares}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
 * ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * curl-8.23.0-r0 x86_64 {curl}
 * gdbm-1.26-r0 x86_64 {gdbm}
-* git-2.54.1-r0 x86_64 {git}
-* git-init-template-2.54.1-r0 x86_64 {git}
+* git-2.56.1-r0 x86_64 {git}
+* git-init-template-2.56.1-r0 x86_64 {git}
 * grep-3.12-r0 x86_64 {grep}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
@@ -1425,30 +1425,30 @@ No trust data is available
 * libcrypto3-3.5.10-r0 x86_64 {openssl}
 * libcurl-8.23.0-r0 x86_64 {curl}
 * libexpat-2.11.0-r0 x86_64 {expat}
-* libffi-3.8.2-r0 x86_64 {libffi}
-* libgcc-15.2.0-r5 x86_64 {gcc}
+* libffi-3.8.3-r0 x86_64 {libffi}
+* libgcc-15.2.0-r9 x86_64 {gcc}
 * libidn2-2.3.8-r0 x86_64 {libidn2}
 * libintl-1.0-r0 x86_64 {gettext}
-* libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
+* libncursesw-6.6_p20261114-r0 x86_64 {ncurses}
 * libnsl-2.0.1-r2 x86_64 {libnsl}
-* libpanelw-6.6_p20260516-r0 x86_64 {ncurses}
+* libpanelw-6.6_p20261114-r0 x86_64 {ncurses}
 * libpsl-0.21.5-r3 x86_64 {libpsl}
 * libssl3-3.5.10-r0 x86_64 {openssl}
-* libstdc++-15.2.0-r5 x86_64 {gcc}
+* libstdc++-15.2.0-r9 x86_64 {gcc}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
 * libunistring-1.4.2-r0 x86_64 {libunistring}
-* libuuid-2.42.3-r1 x86_64 {util-linux}
+* libuuid-2.42.4-r3 x86_64 {util-linux}
 * libverto-0.3.2-r2 x86_64 {libverto}
-* musl-1.2.6-r3 x86_64 {musl}
-* musl-utils-1.2.6-r3 x86_64 {musl}
-* ncurses-terminfo-base-6.6_p20260516-r0 x86_64 {ncurses}
-* nghttp2-libs-1.70.0-r0 x86_64 {nghttp2}
+* musl-1.2.6-r7 x86_64 {musl}
+* musl-utils-1.2.6-r7 x86_64 {musl}
+* ncurses-terminfo-base-6.6_p20261114-r0 x86_64 {ncurses}
+* nghttp2-libs-1.71.0-r0 x86_64 {nghttp2}
 * pcre2-10.49-r0 x86_64 {pcre2}
 * readline-8.3.3-r1 x86_64 {readline}
-* scanelf-1.3.9-r1 x86_64 {pax-utils}
-* sqlite-libs-3.53.4-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r32 x86_64 {busybox}
+* scanelf-1.3.11-r0 x86_64 {pax-utils}
+* sqlite-libs-3.54.1-r0 x86_64 {sqlite}
+* ssl_client-1.38.0-r9 x86_64 {busybox}
 * tzdata-2026f-r0 x86_64 {tzdata}
 * xz-libs-5.8.5-r0 x86_64 {xz}
 * zlib-1.4-r0 x86_64 {zlib}

@@ -1,9 +1,9 @@
-# `demisto/processing-image-file:1.0.0.15637497`
+# `demisto/processing-image-file:1.0.0.15755182`
 
 ## Docker Metadata
-- Image Size: 322.19 MB
-- Image ID: `sha256:2d61a6a44c08ac0469f7a7e4bb782709cfa73710b9fc9712ce8257c51919f0f9`
-- Created: `2026-12-08T21:53:48.278838413Z`
+- Image Size: 322.20 MB
+- Image ID: `sha256:a6b59658e94f3f6abed57d55fa8851a7968899add70db8d38294e4c6148d2bd5`
+- Created: `2026-12-11T14:55:24.648765545Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/processing-image-file:1.0.0.15637497`
+  - `DOCKER_IMAGE=demisto/processing-image-file:1.0.0.15755182`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:e8faaf3dca37e323ed1942620dd75452b27b26af`
-  - `org.opencontainers.image.version:1.0.0.15637497`
-  - `panw.builtby.pipeline:15639224`
+  - `org.opencontainers.image.revision:965decd464f2fed18d12cadcbb7151f6fec6f544`
+  - `org.opencontainers.image.version:1.0.0.15755182`
+  - `panw.builtby.pipeline:15756038`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -214,7 +214,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -386,7 +386,7 @@ No trust data is available
 ### `zxing-cpp`
 
 * Summary: Python bindings for the zxing-cpp barcode library
-* Version: 3.1.1
+* Version: 3.2.1
 * Pypi: https://pypi.org/project/zxing-cpp/
 * Homepage: None
 * Author: zxing-cpp community <zxingcpp@gmail.com>

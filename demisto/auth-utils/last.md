@@ -1,9 +1,9 @@
-# `demisto/auth-utils:1.0.0.15655244`
+# `demisto/auth-utils:1.0.0.15755182`
 
 ## Docker Metadata
-- Image Size: 68.81 MB
-- Image ID: `sha256:0410eb971f6447dc3c07b9715d3da3c07d5a5af1d03e8fa803aa7d3bbd1a186f`
-- Created: `2026-12-09T11:26:53.91424929Z`
+- Image Size: 67.11 MB
+- Image ID: `sha256:7a5612d5819493e3a35e986844390d1efb88e33bd1aa895ea1f26c616e7fffa0`
+- Created: `2026-12-11T14:54:24.629202364Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,21 +12,21 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/auth-utils:1.0.0.15655244`
+  - `DOCKER_IMAGE=demisto/auth-utils:1.0.0.15755182`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:d582f50f1e3948db51693ed995f0fc6bf6e6a521`
-  - `org.opencontainers.image.version:1.0.0.15655244`
-  - `panw.builtby.pipeline:15661921`
+  - `org.opencontainers.image.revision:965decd464f2fed18d12cadcbb7151f6fec6f544`
+  - `org.opencontainers.image.version:1.0.0.15755182`
+  - `panw.builtby.pipeline:15756034`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.24.4`
-  - `PRETTY_NAME="Alpine Linux v3.24"`
+  - `VERSION_ID=3.25.0`
+  - `PRETTY_NAME="Alpine Linux v3.25"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
 
@@ -109,7 +109,7 @@ No trust data is available
 ### `azure-kusto-data`
 
 * Summary: Kusto Data Client
-* Version: 6.0.4
+* Version: 6.0.6
 * Pypi: https://pypi.org/project/azure-kusto-data/
 * Homepage: None
 * Author: Microsoft Corporation Microsoft Corporation <kustalk@microsoft.com>
@@ -136,7 +136,7 @@ No trust data is available
 ### `certifi`
 
 * Summary: Python package for providing Mozilla's CA Bundle.
-* Version: 2026.10.23
+* Version: 2026.11.20
 * Pypi: https://pypi.org/project/certifi/
 * Homepage: https://github.com/certifi/python-certifi
 * Author: Kenneth Reitz me@kennethreitz.com
@@ -162,7 +162,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -178,7 +178,7 @@ No trust data is available
 ### `deepmerge`
 
 * Summary: A toolset for deeply merging Python dictionaries.
-* Version: 4.0.0
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/deepmerge/
 * Homepage: None
 * Author: Yusuke Tsutsumi <yusuke@tsutsumi.io>
@@ -205,7 +205,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.2.10
+* Version: 4.3.3
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -249,7 +249,7 @@ No trust data is available
 ### `httpx`
 
 * Summary: The next generation HTTP client.
-* Version: 0.28.1
+* Version: 0.29.0
 * Pypi: https://pypi.org/project/httpx/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>
@@ -282,7 +282,7 @@ No trust data is available
 ### `msal`
 
 * Summary: The Microsoft Authentication Library (MSAL) for Python library enables your app to access the Microsoft Cloud by supporting authentication of users with Microsoft Azure Active Directory accounts (AAD) and Microsoft Accounts (MSA) using industry standard OAuth2 and OpenID Connect.
-* Version: 1.37.0
+* Version: 1.40.0
 * Pypi: https://pypi.org/project/msal/
 * Homepage: https://github.com/AzureAD/microsoft-authentication-library-for-python
 * Author: Microsoft Corporation nugetaad@microsoft.com
@@ -327,7 +327,7 @@ No trust data is available
 ### `packaging`
 
 * Summary: Core utilities for Python packages
-* Version: 26.3
+* Version: 26.4
 * Pypi: https://pypi.org/project/packaging/
 * Homepage: None
 * Author: Donald Stufft <donald@stufft.io>
@@ -335,16 +335,15 @@ No trust data is available
 ### `pem`
 
 * Summary: PEM file parsing in Python.
-* Version: 23.1.0
+* Version: 26.1.0
 * Pypi: https://pypi.org/project/pem/
 * Homepage: None
 * Author: Hynek Schlawack <hs@ox.cx>
-* License: 
 
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -389,7 +388,7 @@ No trust data is available
 ### `pydantic`
 
 * Summary: Data validation using Python type hints
-* Version: 2.14.3
+* Version: 2.14.4
 * Pypi: https://pypi.org/project/pydantic/
 * Homepage: None
 * Author: Samuel Colvin <s@muelcolvin.com>, Eric Jolibois <em.jolibois@gmail.com>, Hasan Ramezani <hasan.r67@gmail.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, Terrence Dorsey <terry@pydantic.dev>, David Montague <david@pydantic.dev>, Serge Matveenko <lig@countzero.co>, Marcelo Trylesinski <marcelotryle@gmail.com>, Sydney Runkle <sydneymarierunkle@gmail.com>, David Hewitt <mail@davidhewitt.dev>, Alex Hall <alex.mojaki@gmail.com>, Victorien Plot <contact@vctrn.dev>
@@ -397,7 +396,7 @@ No trust data is available
 ### `pydantic_core`
 
 * Summary: Core functionality for Pydantic validation and serialization
-* Version: 2.50.4
+* Version: 2.50.5
 * Pypi: https://pypi.org/project/pydantic_core/
 * Homepage: https://github.com/pydantic/pydantic
 * Author: Samuel Colvin <s@muelcolvin.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, David Montague <david@pydantic.dev>, David Hewitt <mail@davidhewitt.dev>, Sydney Runkle <sydneymarierunkle@gmail.com>, Victorien Plot <contact@vctrn.dev>
@@ -502,7 +501,7 @@ No trust data is available
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.11.19
+* Version: 2026.12.6
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -664,14 +663,14 @@ No trust data is available
 
 ## `OS Packages`
 
-* .python-rundeps-20261105.193119 noarch {.python-rundeps}
-* alpine-baselayout-3.7.2-r1 x86_64 {alpine-baselayout}
-* alpine-baselayout-data-3.7.2-r1 x86_64 {alpine-baselayout}
+* .python-rundeps-20261208.012857 noarch {.python-rundeps}
+* alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout}
+* alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.24.4-r0 x86_64 {alpine-base}
-* apk-tools-3.0.9-r0 x86_64 {apk-tools}
-* busybox-1.37.0-r31 x86_64 {busybox}
-* busybox-binsh-1.37.0-r31 x86_64 {busybox}
+* alpine-release-3.25.0-r0 x86_64 {alpine-base}
+* apk-tools-3.0.11-r0 x86_64 {apk-tools}
+* busybox-1.38.0-r9 x86_64 {busybox}
+* busybox-binsh-1.38.0-r9 x86_64 {busybox}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
 * ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * e2fsprogs-libs-1.47.4-r0 x86_64 {e2fsprogs}
@@ -680,30 +679,30 @@ No trust data is available
 * krb5-1.22.3-r0 x86_64 {krb5}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
 * krb5-libs-1.22.3-r0 x86_64 {krb5}
-* libapk-3.0.9-r0 x86_64 {apk-tools}
+* libapk-3.0.11-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
 * libcrypto3-3.5.10-r0 x86_64 {openssl}
 * libffi-3.8.3-r0 x86_64 {libffi}
 * libintl-1.0-r0 x86_64 {gettext}
-* libncursesw-6.6_p20260516-r0 x86_64 {ncurses}
+* libncursesw-6.6_p20261114-r0 x86_64 {ncurses}
 * libnsl-2.0.1-r2 x86_64 {libnsl}
-* libpanelw-6.6_p20260516-r0 x86_64 {ncurses}
+* libpanelw-6.6_p20261114-r0 x86_64 {ncurses}
 * libssl3-3.5.10-r0 x86_64 {openssl}
 * libtirpc-1.3.5-r1 x86_64 {libtirpc}
 * libtirpc-conf-1.3.5-r1 x86_64 {libtirpc}
-* libuuid-2.42.3-r1 x86_64 {util-linux}
+* libuuid-2.42.4-r3 x86_64 {util-linux}
 * libverto-0.3.2-r2 x86_64 {libverto}
-* musl-1.2.6-r3 x86_64 {musl}
-* musl-utils-1.2.6-r3 x86_64 {musl}
-* ncurses-terminfo-base-6.6_p20260516-r0 x86_64 {ncurses}
+* musl-1.2.6-r7 x86_64 {musl}
+* musl-utils-1.2.6-r7 x86_64 {musl}
+* ncurses-terminfo-base-6.6_p20261114-r0 x86_64 {ncurses}
 * openssl-3.5.10-r0 x86_64 {openssl}
 * openssl-dev-3.5.10-r0 x86_64 {openssl}
-* pkgconf-2.5.1-r0 x86_64 {pkgconf}
+* pkgconf-3.0.11-r0 x86_64 {pkgconf}
 * readline-8.3.3-r1 x86_64 {readline}
-* scanelf-1.3.9-r1 x86_64 {pax-utils}
+* scanelf-1.3.11-r0 x86_64 {pax-utils}
 * sqlite-libs-3.54.1-r0 x86_64 {sqlite}
-* ssl_client-1.37.0-r31 x86_64 {busybox}
+* ssl_client-1.38.0-r9 x86_64 {busybox}
 * tzdata-2026f-r0 x86_64 {tzdata}
-* xz-libs-5.8.4-r0 x86_64 {xz}
+* xz-libs-5.8.5-r0 x86_64 {xz}
 * zlib-1.4-r0 x86_64 {zlib}

@@ -1,9 +1,9 @@
-# `demisto/pwsh-ata:1.0.0.11334222`
+# `demisto/pwsh-ata:1.0.0.15705143`
 
 ## Docker Metadata
-- Image Size: 98.57 MB
-- Image ID: `sha256:8126a3626870bfd92024a034ff4b70ef1a5f6400b7ded79f063e0c05b27737c7`
-- Created: `2026-07-26T14:40:20.581985841Z`
+- Image Size: 102.73 MB
+- Image ID: `sha256:306254e5ce1c454b6c5bfa5dcc30c9795ce97fd0612aad2c8c3d242c9f466178`
+- Created: `2026-12-10T11:10:39.51624757Z`
 - Arch: `linux`/`amd64`
 - Command: `["pwsh"]`
 - Environment:
@@ -14,7 +14,7 @@
   - `LANG=en_US.UTF-8`
   - `PSModuleAnalysisCachePath=/var/cache/microsoft/powershell/PSModuleAnalysisCache/ModuleAnalysisCache`
   - `POWERSHELL_DISTRIBUTION_CHANNEL=PSDocker-Alpine-3.20`
-  - `DOCKER_IMAGE=demisto/pwsh-ata:1.0.0.11334222`
+  - `DOCKER_IMAGE=demisto/pwsh-ata:1.0.0.15705143`
 - Labels:
   - `com.visualstudio.mscodehub.image.build.buildnumber:PSDocker-Build-561111-version_v7.5.0_channel_stable_01`
   - `com.visualstudio.mscodehub.image.build.builduri:vstfs:///Build/Build/561111`
@@ -25,9 +25,13 @@
   - `com.visualstudio.mscodehub.image.build.sourceversion:e3f885c3eb5033f54ed2ebdf4218fddf51e27192`
   - `com.visualstudio.mscodehub.image.system.teamfoundationcollectionuri:https://mscodehub.visualstudio.com/`
   - `com.visualstudio.mscodehub.image.system.teamproject:PowerShellCore`
+  - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:81b306f9f8091b0464b56e93ad75f379b4f4b55c`
-  - `org.opencontainers.image.version:1.0.0.11334222`
+  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
+  - `org.opencontainers.image.version:1.0.0.15705143`
+  - `panw.builtby.pipeline:15709843`
+  - `panw.builtby.project:xdr/cortex-content/dockerfiles`
+  - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
@@ -39,17 +43,7 @@
 
 ## Docker Trust
 ```
-
-Signatures for demisto/pwsh-ata:1.0.0.11334222
-
-SIGNED TAG       DIGEST                                                             SIGNERS
-1.0.0.11334222   3fe51494b6a31114daa3f7f9ab293d667c442506cfb21685b81c3fe968079b5a   (Repo Admin)
-
-Administrative keys for demisto/pwsh-ata:1.0.0.11334222
-
-  Repository Key:	0ca316557311c84da0dcdad3ff666cc1514aee2fed0ab8d369d67469775bbe44
-  Root Key:	8d75f43f600e6495245357c4ad771231eac8f12e3b2e8a52e043ae34b96ad7cf
-
+No trust data is available
 ```
 
 ## `Python Packages`
@@ -83,9 +77,9 @@ Administrative keys for demisto/pwsh-ata:1.0.0.11334222
 * musl-1.2.5-r3 x86_64 {musl}
 * musl-utils-1.2.5-r3 x86_64 {musl}
 * ncurses-terminfo-base-6.4_p20240420-r2 x86_64 {ncurses}
-* openssh-client-common-10.4_p1-r0 x86_64 {openssh}
-* openssh-client-default-10.4_p1-r0 x86_64 {openssh}
-* openssh-keygen-10.4_p1-r0 x86_64 {openssh}
+* openssh-client-common-10.6_p1-r1 x86_64 {openssh}
+* openssh-client-default-10.6_p1-r1 x86_64 {openssh}
+* openssh-keygen-10.6_p1-r1 x86_64 {openssh}
 * scanelf-1.3.7-r2 x86_64 {pax-utils}
 * ssl_client-1.36.1-r31 x86_64 {busybox}
 * tzdata-2026b-r0 x86_64 {tzdata}

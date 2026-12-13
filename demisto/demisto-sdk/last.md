@@ -1,9 +1,9 @@
-# `demisto/demisto-sdk:1.39.16.15685421`
+# `demisto/demisto-sdk:1.39.16.15738041`
 
 ## Docker Metadata
-- Image Size: 692.22 MB
-- Image ID: `sha256:3952152c6311a2e3adac6558474dbe9b7f2030caf42d85457014af340d149a82`
-- Created: `2026-12-09T18:46:03.468816734Z`
+- Image Size: 692.27 MB
+- Image ID: `sha256:73bab3bca78f63f7e5e12078134ddf41e84b67e487682f304a7c9d23643fdb30`
+- Created: `2026-12-10T22:14:38.28566168Z`
 - Arch: `linux`/`amd64`
 - Command: `["demisto-sdk","--help"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/demisto-sdk:1.39.16.15685421`
+  - `DOCKER_IMAGE=demisto/demisto-sdk:1.39.16.15738041`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1ef734b602c0e9be0ca348d52dc9bbef4a722bf3`
-  - `org.opencontainers.image.version:1.39.16.15685421`
-  - `panw.builtby.pipeline:15686006`
+  - `org.opencontainers.image.revision:51fe76b6794baa1d143b403e1ca9263e063438d8`
+  - `org.opencontainers.image.version:1.39.16.15738041`
+  - `panw.builtby.pipeline:15739894`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -310,7 +310,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 3.32.7
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -813,7 +813,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>

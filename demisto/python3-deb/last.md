@@ -1,9 +1,9 @@
-# `demisto/python3-deb:3.12.16.15586092`
+# `demisto/python3-deb:3.12.16.15755182`
 
 ## Docker Metadata
-- Image Size: 61.85 MB
-- Image ID: `sha256:c5b1a8476f2d7bb84b53abd4ff4965b9564a55c90b9290280a080dbbd53959f2`
-- Created: `2026-12-07T21:26:27.45447433Z`
+- Image Size: 67.98 MB
+- Image ID: `sha256:1554e7129fd1c65f8fd109af4910a56cd4531f77c53752ce0a2e8c531a4ecafa`
+- Created: `2026-12-11T14:54:53.455148764Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/python3-deb:3.12.16.15586092`
+  - `DOCKER_IMAGE=demisto/python3-deb:3.12.16.15755182`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:419241c589ad104844799572529e43d3464acefe`
-  - `org.opencontainers.image.version:3.12.16.15586092`
-  - `panw.builtby.pipeline:15587052`
+  - `org.opencontainers.image.revision:965decd464f2fed18d12cadcbb7151f6fec6f544`
+  - `org.opencontainers.image.version:3.12.16.15755182`
+  - `panw.builtby.pipeline:15756048`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -165,7 +165,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -337,8 +337,8 @@ No trust data is available
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt1:amd64	1:4.4.38-1
