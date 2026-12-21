@@ -1,9 +1,9 @@
-# `demisto/snowflake:1.0.0.15637497`
+# `demisto/snowflake:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 91.36 MB
-- Image ID: `sha256:2b88ffdbf8a99a3d8ddc1e1ad0c96f8cba4917f48314b274ef40438ba5385567`
-- Created: `2026-12-08T21:53:43.036332658Z`
+- Image Size: 93.90 MB
+- Image ID: `sha256:3258833ac3addcdb3e0f616b9796366b237fcf0fa04845830b861f569fb5a7d8`
+- Created: `2026-12-20T15:57:37.430592649Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/snowflake:1.0.0.15637497`
+  - `DOCKER_IMAGE=demisto/snowflake:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:e8faaf3dca37e323ed1942620dd75452b27b26af`
-  - `org.opencontainers.image.version:1.0.0.15637497`
-  - `panw.builtby.pipeline:15639227`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097066`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -181,7 +181,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -294,7 +294,7 @@ No trust data is available
 ### `snowflake-connector-python`
 
 * Summary: Snowflake DB driver for Python
-* Version: 5.2.0
+* Version: 5.3.0
 * Pypi: https://pypi.org/project/snowflake-connector-python/
 * Homepage: None
 * Author: None
@@ -311,7 +311,7 @@ No trust data is available
 ### `tomlkit`
 
 * Summary: Style preserving TOML library
-* Version: 0.15.2
+* Version: 0.15.3
 * Pypi: https://pypi.org/project/tomlkit/
 * Homepage: None
 * Author: Sébastien Eustace sebastien@eustace.io

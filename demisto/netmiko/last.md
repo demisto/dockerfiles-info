@@ -1,9 +1,9 @@
-# `demisto/netmiko:1.0.0.15705143`
+# `demisto/netmiko:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 81.20 MB
-- Image ID: `sha256:a8875dbe61c031547d9d4d69d35c64876767cc03fd63bc2b55abead9947d1ace`
-- Created: `2026-12-10T11:13:45.670051708Z`
+- Image Size: 81.23 MB
+- Image ID: `sha256:a1307541e358ec785c93836c1caa084cc907c1e6cf6dc3cce6bdd1e753966d10`
+- Created: `2026-12-20T15:51:00.567401569Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/netmiko:1.0.0.15705143`
+  - `DOCKER_IMAGE=demisto/netmiko:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
-  - `org.opencontainers.image.version:1.0.0.15705143`
-  - `panw.builtby.pipeline:15709840`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097051`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

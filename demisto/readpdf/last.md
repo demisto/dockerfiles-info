@@ -1,9 +1,9 @@
-# `demisto/readpdf:1.0.0.15637497`
+# `demisto/readpdf:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 108.43 MB
-- Image ID: `sha256:3ed772fe86bbfb9d6152ba674ce8f2ee4a4e100e3f4e3db7f0034e18edc8c9ee`
-- Created: `2026-12-08T21:53:47.839070673Z`
+- Image Size: 108.70 MB
+- Image ID: `sha256:75be2ef1ed66975ba647ba5af41e284082c4c951e9d1ce16bdc79f1644733862`
+- Created: `2026-12-20T15:54:41.933288899Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/readpdf:1.0.0.15637497`
+  - `DOCKER_IMAGE=demisto/readpdf:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:e8faaf3dca37e323ed1942620dd75452b27b26af`
-  - `org.opencontainers.image.version:1.0.0.15637497`
-  - `panw.builtby.pipeline:15639228`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097037`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -140,7 +140,7 @@ No trust data is available
 ### `lxml`
 
 * Summary: Powerful and Pythonic XML processing library combining libxml2/libxslt with the ElementTree API.
-* Version: 6.1.3
+* Version: 6.2.1
 * Pypi: https://pypi.org/project/lxml/
 * Homepage: https://lxml.de/
 * Author: lxml dev team lxml@lxml.de
@@ -174,7 +174,7 @@ No trust data is available
 ### `pikepdf`
 
 * Summary: Read, write, repair, and transform PDFs in Python, powered by qpdf
-* Version: 10.18.2
+* Version: 10.18.4
 * Pypi: https://pypi.org/project/pikepdf/
 * Homepage: None
 * Author: "James R. Barlow" <james@purplerock.ca>
@@ -191,7 +191,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>

@@ -1,9 +1,9 @@
-# `demisto/boto3py3:1.0.0.15744606`
+# `demisto/boto3py3:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 74.50 MB
-- Image ID: `sha256:d01dc497398bf7842422f62a600f4cf2621705c651aac6800fba22abc169b6c6`
-- Created: `2026-12-11T02:03:43.436087549Z`
+- Image Size: 74.95 MB
+- Image ID: `sha256:ab98ce874e8d09710d30e6d92b07d84b1c7c878cdaab9aa5ef351de0af3de2e8`
+- Created: `2026-12-20T15:51:56.273276545Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/boto3py3:1.0.0.15744606`
+  - `DOCKER_IMAGE=demisto/boto3py3:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
-  - `org.opencontainers.image.version:1.0.0.15744606`
-  - `panw.builtby.pipeline:15746519`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097049`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -58,7 +58,7 @@ No trust data is available
 ### `boto3`
 
 * Summary: The AWS SDK for Python (Boto3)
-* Version: 1.44.19
+* Version: 1.45.0
 * Pypi: https://pypi.org/project/boto3/
 * Homepage: https://github.com/boto/boto3
 * Author: Amazon Web Services
@@ -67,7 +67,7 @@ No trust data is available
 ### `botocore`
 
 * Summary: Low-level, data-driven core of boto 3.
-* Version: 1.44.20
+* Version: 1.45.3
 * Pypi: https://pypi.org/project/botocore/
 * Homepage: https://github.com/boto/botocore
 * Author: Amazon Web Services
@@ -313,7 +313,7 @@ No trust data is available
 ### `s3transfer`
 
 * Summary: An Amazon S3 Transfer Manager
-* Version: 0.19.3
+* Version: 0.19.4
 * Pypi: https://pypi.org/project/s3transfer/
 * Homepage: https://github.com/boto/s3transfer
 * Author: Amazon Web Services kyknapp1@gmail.com
@@ -372,7 +372,7 @@ No trust data is available
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.8.0
+* Version: 2.8.1
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>

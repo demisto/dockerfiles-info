@@ -1,9 +1,9 @@
-# `demisto/bigquery:1.0.0.15655244`
+# `demisto/bigquery:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 86.70 MB
-- Image ID: `sha256:25fb1aea138b4ceae14eedcec434be771190c470edfaba53661a34b7f5089ba0`
-- Created: `2026-12-09T11:28:37.573700354Z`
+- Image Size: 86.81 MB
+- Image ID: `sha256:1dc90565c896476d680d28124d5b70951e96e307f113ed2272d7f65320fc180a`
+- Created: `2026-12-20T15:48:39.959331706Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/bigquery:1.0.0.15655244`
+  - `DOCKER_IMAGE=demisto/bigquery:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:d582f50f1e3948db51693ed995f0fc6bf6e6a521`
-  - `org.opencontainers.image.version:1.0.0.15655244`
-  - `panw.builtby.pipeline:15661917`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097003`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -121,7 +121,7 @@ No trust data is available
 ### `google-api-core`
 
 * Summary: Google API client core library
-* Version: 2.45.0
+* Version: 2.46.1
 * Pypi: https://pypi.org/project/google-api-core/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
@@ -130,7 +130,7 @@ No trust data is available
 ### `google-auth`
 
 * Summary: Google Authentication Library
-* Version: 2.63.3
+* Version: 2.63.5
 * Pypi: https://pypi.org/project/google-auth/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth
 * Author: Google Cloud Platform googleapis-packages@google.com
@@ -139,7 +139,7 @@ No trust data is available
 ### `google-cloud-bigquery`
 
 * Summary: Google BigQuery API client library
-* Version: 3.47.1
+* Version: 3.47.2
 * Pypi: https://pypi.org/project/google-cloud-bigquery/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
@@ -148,7 +148,7 @@ No trust data is available
 ### `google-cloud-core`
 
 * Summary: Google Cloud API client core library
-* Version: 2.8.0
+* Version: 2.9.1
 * Pypi: https://pypi.org/project/google-cloud-core/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-core
 * Author: Google LLC googleapis-packages@google.com
@@ -235,7 +235,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -285,7 +285,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -303,11 +303,11 @@ No trust data is available
 ### `protobuf`
 
 * Summary: None
-* Version: 7.36.2
+* Version: 7.37.0
 * Pypi: https://pypi.org/project/protobuf/
 * Homepage: https://developers.google.com/protocol-buffers/
 * Author: protobuf@googlegroups.com protobuf@googlegroups.com
-* License: 3-Clause BSD License
+* License: BSD-3-Clause
 
 ### `pyasn1`
 

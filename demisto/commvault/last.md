@@ -1,9 +1,9 @@
-# `demisto/commvault:1.0.0.15744606`
+# `demisto/commvault:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 45.09 MB
-- Image ID: `sha256:ede922d2bafd2cc94666403913ed3889a70e178fc3805f4d20d3d1b22b697fbf`
-- Created: `2026-12-11T02:01:53.875975855Z`
+- Image Size: 45.27 MB
+- Image ID: `sha256:092ace6035aa5dec0f38338332082ded00f284445e5ce936d841f51ba825e667`
+- Created: `2026-12-20T15:48:55.571082305Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/commvault:1.0.0.15744606`
+  - `DOCKER_IMAGE=demisto/commvault:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
-  - `org.opencontainers.image.version:1.0.0.15744606`
-  - `panw.builtby.pipeline:15746517`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097024`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -118,7 +118,7 @@ No trust data is available
 ### `fastapi`
 
 * Summary: FastAPI framework, high performance, easy to learn, fast to code, ready for production
-* Version: 0.165.2
+* Version: 0.168.1
 * Pypi: https://pypi.org/project/fastapi/
 * Homepage: None
 * Author: Sebastián Ramírez <tiangolo@gmail.com>
@@ -187,7 +187,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -221,7 +221,7 @@ No trust data is available
 ### `opentelemetry-api`
 
 * Summary: OpenTelemetry Python API
-* Version: 1.46.1
+* Version: 1.46.2
 * Pypi: https://pypi.org/project/opentelemetry-api/
 * Homepage: None
 * Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
@@ -415,7 +415,7 @@ No trust data is available
 ### `uvicorn`
 
 * Summary: The lightning-fast ASGI server.
-* Version: 0.56.0
+* Version: 0.57.0
 * Pypi: https://pypi.org/project/uvicorn/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>

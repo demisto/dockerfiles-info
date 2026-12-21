@@ -1,9 +1,9 @@
-# `demisto/chromium:158.0.8127.15611968`
+# `demisto/chromium:159.0.8154.16085467`
 
 ## Docker Metadata
-- Image Size: 887.20 MB
-- Image ID: `sha256:8c8d5a0f6028e180d7f6c58ad471ae8309e56f0e2dfa652cf514910df57c1c88`
-- Created: `2026-12-08T13:49:08.514925763Z`
+- Image Size: 892.40 MB
+- Image ID: `sha256:8582b5ecd9014d36e2e043873dd3ef236fb4746b5d30d4fe2d23106d8903494a`
+- Created: `2026-12-20T15:54:53.300452698Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,14 +12,14 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/chromium:158.0.8127.15611968`
+  - `DOCKER_IMAGE=demisto/chromium:159.0.8154.16085467`
   - `CHROME_EXE=/opt/google/chrome/google-chrome`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:cb4636d7f577431f333b156e5ff7f1a095d2f79f`
-  - `org.opencontainers.image.version:158.0.8127.15611968`
-  - `panw.builtby.pipeline:15616367`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:159.0.8154.16085467`
+  - `panw.builtby.pipeline:16097009`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -218,7 +218,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -511,12 +511,12 @@ No trust data is available
 * cpp-14-x86-64-linux-gnu	14.2.0-19
 * cpp-x86-64-linux-gnu	4:14.2.0-1
 * dash	0.5.12-12
-* dbus	1.16.2-2
-* dbus-bin	1.16.2-2
-* dbus-daemon	1.16.2-2
-* dbus-session-bus-common	1.16.2-2
-* dbus-system-bus-common	1.16.2-2
-* dbus-user-session	1.16.2-2
+* dbus	1.16.6-0+deb13u1
+* dbus-bin	1.16.6-0+deb13u1
+* dbus-daemon	1.16.6-0+deb13u1
+* dbus-session-bus-common	1.16.6-0+deb13u1
+* dbus-system-bus-common	1.16.6-0+deb13u1
+* dbus-user-session	1.16.6-0+deb13u1
 * dconf-gsettings-backend:amd64	0.40.0-5
 * dconf-service	0.40.0-5
 * debconf	1.5.91
@@ -551,7 +551,7 @@ No trust data is available
 * gnupg	2.4.7-21+deb13u1
 * gnupg-l10n	2.4.7-21+deb13u1
 * gnupg2	2.4.7-21+deb13u1
-* google-chrome-stable	158.0.8127.107-1
+* google-chrome-stable	159.0.8154.112-1
 * gpg	2.4.7-21+deb13u1+b5
 * gpg-agent	2.4.7-21+deb13u1+b5
 * gpg-wks-client	2.4.7-21+deb13u1+b5
@@ -562,9 +562,9 @@ No trust data is available
 * gzip	1.13-1+deb13u1
 * hicolor-icon-theme	0.18-2
 * hostname	3.25
-* imagemagick	8:7.1.1.43+dfsg1-1+deb13u14
-* imagemagick-7-common	8:7.1.1.43+dfsg1-1+deb13u14
-* imagemagick-7.q16	8:7.1.1.43+dfsg1-1+deb13u14
+* imagemagick	8:7.1.1.43+dfsg1-1+deb13u15
+* imagemagick-7-common	8:7.1.1.43+dfsg1-1+deb13u15
+* imagemagick-7.q16	8:7.1.1.43+dfsg1-1+deb13u15
 * init-system-helpers	1.69~deb13u1
 * krb5-multidev:amd64	1.21.3-5+deb13u2
 * libacl1:amd64	2.3.2-2+b1
@@ -600,10 +600,10 @@ No trust data is available
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
 * libbz2-dev:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc-dev-bin	2.41-12+deb13u5
-* libc6-dev:amd64	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc-dev-bin	2.41-12+deb13u6
+* libc6-dev:amd64	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcairo-gobject2:amd64	1.18.4-1+b1
 * libcairo-script-interpreter2:amd64	1.18.4-1+b1
 * libcairo2-dev:amd64	1.18.4-1+b1
@@ -627,7 +627,7 @@ No trust data is available
 * libdatrie1:amd64	0.2.13-3+b1
 * libdav1d7:amd64	1.5.1-1
 * libdb5.3t64:amd64	5.3.28+dfsg2-9
-* libdbus-1-3:amd64	1.16.2-2
+* libdbus-1-3:amd64	1.16.6-0+deb13u1
 * libdconf1:amd64	0.40.0-5
 * libde265-0:amd64	1.1.3-0+deb13u1
 * libdebconfclient0:amd64	0.280
@@ -720,11 +720,11 @@ No trust data is available
 * libgtk-3-common	3.24.49-3
 * libgudev-1.0-0:amd64	238-6
 * libharfbuzz0b:amd64	10.2.0-1+deb13u1
-* libheif-plugin-aomenc:amd64	1.23.6-2~deb13u1
-* libheif-plugin-dav1d:amd64	1.23.6-2~deb13u1
-* libheif-plugin-libde265:amd64	1.23.6-2~deb13u1
-* libheif-plugin-x265:amd64	1.23.6-2~deb13u1
-* libheif1:amd64	1.23.6-2~deb13u1
+* libheif-plugin-aomenc:amd64	1.23.7-2~deb13u1
+* libheif-plugin-dav1d:amd64	1.23.7-2~deb13u1
+* libheif-plugin-libde265:amd64	1.23.7-2~deb13u1
+* libheif-plugin-x265:amd64	1.23.7-2~deb13u1
+* libheif1:amd64	1.23.7-2~deb13u1
 * libhogweed6t64:amd64	3.10.1-1
 * libhtml-form-perl	6.12-1
 * libhtml-format-perl	2.16-2
@@ -791,9 +791,9 @@ No trust data is available
 * liblzma-dev:amd64	5.8.1-1+deb13u2
 * liblzma5:amd64	5.8.1-1+deb13u2
 * liblzo2-2:amd64	2.10-3+b1
-* libmagickcore-7.q16-10-extra:amd64	8:7.1.1.43+dfsg1-1+deb13u14
-* libmagickcore-7.q16-10:amd64	8:7.1.1.43+dfsg1-1+deb13u14
-* libmagickwand-7.q16-10:amd64	8:7.1.1.43+dfsg1-1+deb13u14
+* libmagickcore-7.q16-10-extra:amd64	8:7.1.1.43+dfsg1-1+deb13u15
+* libmagickcore-7.q16-10:amd64	8:7.1.1.43+dfsg1-1+deb13u15
+* libmagickwand-7.q16-10:amd64	8:7.1.1.43+dfsg1-1+deb13u15
 * libmailtools-perl	2.22-1
 * libmd0:amd64	1.1.0-2+b1
 * libmd4c0:amd64	0.5.2-2+b1
@@ -927,7 +927,7 @@ No trust data is available
 * libtsan2:amd64	14.2.0-19
 * libubsan1:amd64	14.2.0-19
 * libudev1:amd64	257.13-1~deb13u1
-* libunbound8:amd64	1.26.2-0+deb13u1
+* libunbound8:amd64	1.26.3-0+deb13u1
 * libunistring5:amd64	1.3-2
 * libunwind8:amd64	1.8.1-0.1
 * liburi-perl	5.30-1
@@ -1016,7 +1016,7 @@ No trust data is available
 * libz3-4:amd64	4.13.3-1
 * libzstd-dev:amd64	1.5.7+dfsg-1+deb13u1
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
-* linux-libc-dev	6.12.121-1
+* linux-libc-dev	6.12.122-1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
 * login.defs	1:4.17.4-2+deb13u1
 * luit	2.0.20240910-1

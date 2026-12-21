@@ -1,9 +1,9 @@
-# `demisto/google-k8s-engine:1.0.0.15676656`
+# `demisto/google-k8s-engine:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 85.24 MB
-- Image ID: `sha256:7f1fe682a8018f619424b29467501c94036ff1dbfb98593eb9780a1f0262b94f`
-- Created: `2026-12-09T16:10:28.352208461Z`
+- Image Size: 85.30 MB
+- Image ID: `sha256:ba82e0c86b22b64a27aad773ea818950bf799fdd00313c4b8992d5fb5acd877f`
+- Created: `2026-12-20T15:52:45.176535126Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/google-k8s-engine:1.0.0.15676656`
+  - `DOCKER_IMAGE=demisto/google-k8s-engine:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:abea753a0e725c4d8cab8f23ab523998f2b8f286`
-  - `org.opencontainers.image.version:1.0.0.15676656`
-  - `panw.builtby.pipeline:15678870`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097017`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -240,7 +240,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>

@@ -1,9 +1,9 @@
-# `demisto/media-analysis:1.0.0.15676656`
+# `demisto/media-analysis:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 1126.42 MB
-- Image ID: `sha256:15ae45335984e49cfc45357b51ebe90f9d75ea3d03f695403fcabd72cdd98713`
-- Created: `2026-12-09T16:13:46.435442398Z`
+- Image Size: 1132.55 MB
+- Image ID: `sha256:916b097f3823b1db1cecbb15b5ba63099455c30564e8a8578a90a7b8a5bdc007`
+- Created: `2026-12-20T16:03:53.133586231Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.15676656`
+  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.16085467`
   - `PYTHONUNBUFFERED=1`
   - `PIP_NO_CACHE_DIR=1`
   - `EASYOCR_MODULE_PATH=/root/.EasyOCR`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:abea753a0e725c4d8cab8f23ab523998f2b8f286`
-  - `org.opencontainers.image.version:1.0.0.15676656`
-  - `panw.builtby.pipeline:15678872`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097025`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -276,7 +276,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -579,8 +579,8 @@ No trust data is available
 * libbs2b0:amd64	3.1.0+dfsg-8+b1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcaca0:amd64	0.99.beta20-5+deb13u1
 * libcairo-gobject2:amd64	1.18.4-1+b1
 * libcairo2:amd64	1.18.4-1+b1

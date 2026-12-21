@@ -1,9 +1,9 @@
-# `demisto/aquatone:2.0.0.15632996`
+# `demisto/aquatone:2.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 79.99 MB
-- Image ID: `sha256:1d1100c5f1e450890fe43a31dc2057395ce932d54613356be3e0327f259cefcd`
-- Created: `2026-12-08T19:47:52.325393516Z`
+- Image Size: 80.00 MB
+- Image ID: `sha256:cc63a7410c5aca65aba6b88d893a90239fd54d70a775d166f6749dc25fb169ee`
+- Created: `2026-12-20T15:50:58.652041899Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/aquatone:2.0.0.15632996`
+  - `DOCKER_IMAGE=demisto/aquatone:2.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:c6ee5d7ac149c17b5fef5f6175491cf1353d7e83`
-  - `org.opencontainers.image.version:2.0.0.15632996`
-  - `panw.builtby.pipeline:15635038`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:2.0.0.16085467`
+  - `panw.builtby.pipeline:16097004`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -165,7 +165,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>

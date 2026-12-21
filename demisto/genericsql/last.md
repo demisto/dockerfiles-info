@@ -1,9 +1,9 @@
-# `demisto/genericsql:1.2.0.15655244`
+# `demisto/genericsql:1.2.0.16085467`
 
 ## Docker Metadata
-- Image Size: 312.49 MB
-- Image ID: `sha256:9bc05f382c987ba12f909f618088cbb486eab4d5afbdb2f85b31d343c75415fb`
-- Created: `2026-12-09T11:28:12.67399379Z`
+- Image Size: 313.02 MB
+- Image ID: `sha256:2d7331ef770e9ea3a5fd45a75e2534b66db73ae5b3eba11707c1d361597203b7`
+- Created: `2026-12-20T15:52:04.99839103Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/genericsql:1.2.0.15655244`
+  - `DOCKER_IMAGE=demisto/genericsql:1.2.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:d582f50f1e3948db51693ed995f0fc6bf6e6a521`
-  - `org.opencontainers.image.version:1.2.0.15655244`
-  - `panw.builtby.pipeline:15661920`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.2.0.16085467`
+  - `panw.builtby.pipeline:16097040`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -218,7 +218,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -544,7 +544,7 @@ No trust data is available
 * libuuid1:amd64	2.41.5-0+deb13u1
 * libxxhash0:amd64	0.8.3-2
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
-* linux-libc-dev	6.12.121-1
+* linux-libc-dev	6.12.122-1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
 * login.defs	1:4.17.4-2+deb13u1
 * mawk	1.3.4.20250131-1

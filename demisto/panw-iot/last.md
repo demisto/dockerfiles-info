@@ -1,24 +1,24 @@
-# `demisto/panw-iot:1.0.0.15577199`
+# `demisto/panw-iot:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 144.88 MB
-- Image ID: `sha256:36fccfe7f0e03efca201eb1b627ebf0adba8c4e05120f746de5a8280cd493126`
-- Created: `2026-12-07T16:29:43.020971853Z`
+- Image Size: 139.57 MB
+- Image ID: `sha256:e29180d6ae0ce07453689767235da0e5638004c954a11397456e80801929e12e`
+- Created: `2026-12-20T15:56:52.763790311Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
   - `PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
   - `LANG=C.UTF-8`
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
-  - `PYTHON_VERSION=3.12.14`
-  - `PYTHON_SHA256=5c8462af5790baf43a321a1559dbe0db06d1be4300fb85fb53c40060668e548a`
-  - `DOCKER_IMAGE=demisto/panw-iot:1.0.0.15577199`
+  - `PYTHON_VERSION=3.12.16`
+  - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
+  - `DOCKER_IMAGE=demisto/panw-iot:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:7006ffe16524b321830877dab4b68f0d7bb32ec8`
-  - `org.opencontainers.image.version:1.0.0.15577199`
-  - `panw.builtby.pipeline:15579689`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097033`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -28,7 +28,7 @@
   - `VERSION_ID="13"`
   - `VERSION="13 (trixie)"`
   - `VERSION_CODENAME=trixie`
-  - `DEBIAN_VERSION_FULL=13.7`
+  - `DEBIAN_VERSION_FULL=13.8`
   - `ID=debian`
   - `HOME_URL="https://www.debian.org/"`
   - `SUPPORT_URL="https://www.debian.org/support"`
@@ -54,10 +54,18 @@ No trust data is available
 ### `anyio`
 
 * Summary: High-level concurrency and networking framework on top of asyncio or Trio
-* Version: 4.14.2
+* Version: 4.16.0
 * Pypi: https://pypi.org/project/anyio/
 * Homepage: None
 * Author: Alex Grönholm <alex.gronholm@nextday.fi>
+
+### `anytree`
+
+* Summary: Powerful and Lightweight Python Tree Data Structure with various plugins
+* Version: 2.13.0
+* Pypi: https://pypi.org/project/anytree/
+* Homepage: None
+* Author: c0fec0de <c0fec0de@gmail.com>
 
 ### `aristaproto`
 
@@ -71,7 +79,7 @@ No trust data is available
 ### `asyncua`
 
 * Summary: Pure Python OPC-UA client and server library
-* Version: 2.0.1
+* Version: 2.2.0
 * Pypi: https://pypi.org/project/asyncua/
 * Homepage: None
 * Author: Olivier Roulet-Dubonnet <olivier.roulet@gmail.com>
@@ -98,7 +106,7 @@ No trust data is available
 ### `certifi`
 
 * Summary: Python package for providing Mozilla's CA Bundle.
-* Version: 2026.7.22
+* Version: 2026.11.20
 * Pypi: https://pypi.org/project/certifi/
 * Homepage: https://github.com/certifi/python-certifi
 * Author: Kenneth Reitz me@kennethreitz.com
@@ -115,7 +123,7 @@ No trust data is available
 ### `charset-normalizer`
 
 * Summary: The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.
-* Version: 3.5.1
+* Version: 3.5.3
 * Pypi: https://pypi.org/project/charset-normalizer/
 * Homepage: None
 * Author: "Ahmed R. TAHRI" <tahri.ahmed@proton.me>
@@ -124,7 +132,7 @@ No trust data is available
 ### `cloudvision`
 
 * Summary: A Python library for Arista's CloudVision APIs and Provisioning Action integrations.
-* Version: 1.34.0
+* Version: 1.35.0
 * Pypi: https://pypi.org/project/cloudvision/
 * Homepage: None
 * Author: None
@@ -132,7 +140,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.1
+* Version: 50.0.2
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -140,7 +148,7 @@ No trust data is available
 ### `dateparser`
 
 * Summary: Date parsing library designed to parse dates from HTML pages
-* Version: 1.4.3
+* Version: 1.5.1
 * Pypi: https://pypi.org/project/dateparser/
 * Homepage: None
 * Author: Scrapinghub <opensource@zyte.com>
@@ -157,7 +165,7 @@ No trust data is available
 ### `dnspython`
 
 * Summary: DNS toolkit
-* Version: 2.8.0
+* Version: 2.9.2
 * Pypi: https://pypi.org/project/dnspython/
 * Homepage: None
 * Author: Bob Halley Bob Halley <halley@dnspython.org>
@@ -166,7 +174,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 3.32.4
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -183,7 +191,7 @@ No trust data is available
 ### `grpcio`
 
 * Summary: HTTP/2-based RPC framework
-* Version: 1.84.0
+* Version: 1.86.0
 * Pypi: https://pypi.org/project/grpcio/
 * Homepage: None
 * Author: The gRPC Authors <grpc-io@googlegroups.com>
@@ -247,12 +255,12 @@ No trust data is available
 * Pypi: https://pypi.org/project/hyperframe/
 * Homepage: None
 * Author: Cory Benfield <cory@lukasa.co.uk>
-* License :: OSI Approved :: MIT License
+* License: The MIT License (MIT)
 
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.20
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -260,7 +268,7 @@ No trust data is available
 ### `more-itertools`
 
 * Summary: More routines for operating on iterables, beyond itertools
-* Version: 11.1.0
+* Version: 11.2.1
 * Pypi: https://pypi.org/project/more-itertools/
 * Homepage: None
 * Author: Erik Rose <erikrose@grinchcentral.com>
@@ -268,7 +276,7 @@ No trust data is available
 ### `msgpack`
 
 * Summary: MessagePack serializer
-* Version: 1.2.2
+* Version: 1.2.4
 * Pypi: https://pypi.org/project/msgpack/
 * Homepage: None
 * Author: Inada Naoki <songofacandy@gmail.com>
@@ -276,16 +284,15 @@ No trust data is available
 ### `multidict`
 
 * Summary: multidict implementation
-* Version: 6.9.1
+* Version: 7.2.1
 * Pypi: https://pypi.org/project/multidict/
 * Homepage: None
 * Author: Andrew Svetlov <andrew.svetlov@gmail.com>
-* License: Apache License 2.0
 
 ### `numpy`
 
 * Summary: Fundamental package for array computing in Python
-* Version: 2.5.3
+* Version: 2.5.5
 * Pypi: https://pypi.org/project/numpy/
 * Homepage: None
 * Author: Travis E. Oliphant et al.
@@ -293,7 +300,7 @@ No trust data is available
 ### `oauthlib`
 
 * Summary: A generic, spec-compliant, thorough implementation of the OAuth request-signing logic
-* Version: 3.3.1
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/oauthlib/
 * Homepage: https://github.com/oauthlib/oauthlib
 * Author: The OAuthlib Community
@@ -328,16 +335,15 @@ No trust data is available
 ### `pandas`
 
 * Summary: Powerful data structures for data analysis, time series, and statistics
-* Version: 3.0.6
+* Version: 3.1.2
 * Pypi: https://pypi.org/project/pandas/
 * Homepage: None
 * Author: The Pandas Development Team <pandas-dev@python.org>
-* License: BSD 3-Clause License
 
 ### `ping3`
 
 * Summary: A pure python3 version of ICMP ping implementation using raw socket.
-* Version: 5.1.5
+* Version: 5.1.6
 * Pypi: https://pypi.org/project/ping3/
 * Homepage: None
 * Author: Kyan <kai@kyan001.com>
@@ -345,7 +351,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -354,11 +360,11 @@ No trust data is available
 ### `protobuf`
 
 * Summary: None
-* Version: 7.36.2
+* Version: 7.37.0
 * Pypi: https://pypi.org/project/protobuf/
 * Homepage: https://developers.google.com/protocol-buffers/
 * Author: protobuf@googlegroups.com protobuf@googlegroups.com
-* License: 3-Clause BSD License
+* License: BSD-3-Clause
 
 ### `psutil`
 
@@ -380,16 +386,16 @@ No trust data is available
 ### `pyasn1`
 
 * Summary: Pure-Python implementation of ASN.1 types and DER/BER/CER codecs (X.208)
-* Version: 0.4.8
+* Version: 0.6.5
 * Pypi: https://pypi.org/project/pyasn1/
 * Homepage: None
 * Author: Ilya Etingof <etingof@gmail.com>
-* License: BSD
+* License: BSD-2-Clause
 
 ### `pyavd-utils`
 
 * Summary: Rust based utilities used by PyAVD. Should not be used directly and may not follow semantic versioning.
-* Version: 0.0.1
+* Version: 0.0.7
 * Pypi: https://pypi.org/project/pyavd-utils/
 * Homepage: None
 * Author: Arista Networks <avd-dev@arista.com>
@@ -397,27 +403,19 @@ No trust data is available
 ### `pycparser`
 
 * Summary: C parser in Python
-* Version: 3.0
+* Version: 3.12
 * Pypi: https://pypi.org/project/pycparser/
 * Homepage: None
 * Author: Eli Bendersky <eliben@gmail.com>
 
-### `pyOpenSSL`
-
-* Summary: Python wrapper module around the OpenSSL library
-* Version: 26.4.0
-* Pypi: https://pypi.org/project/pyOpenSSL/
-* Homepage: https://pyopenssl.org/
-* Author: The pyOpenSSL developers cryptography-dev@python.org
-* License: Apache License, Version 2.0
-
 ### `pysnmp`
 
 * Summary: A Python library for SNMP
-* Version: 7.1.22
+* Version: 7.1.36
 * Pypi: https://pypi.org/project/pysnmp/
 * Homepage: None
 * Author: Ilya Etingof <etingof@gmail.com>, "LeXtudio Inc." <support@lextudio.com>
+* License :: BSD 2-Clause License
 
 ### `PySocks`
 
@@ -431,7 +429,7 @@ No trust data is available
 ### `pyspnego`
 
 * Summary: Windows Negotiate Authentication Client and Server
-* Version: 0.12.1
+* Version: 0.13.0
 * Pypi: https://pypi.org/project/pyspnego/
 * Homepage: None
 * Author: Jordan Borean <jborean93@gmail.com>
@@ -448,7 +446,7 @@ No trust data is available
 ### `python-snap7`
 
 * Summary: Pure Python S7 communication library for Siemens PLCs
-* Version: 3.2.0
+* Version: 3.8.0
 * Pypi: https://pypi.org/project/python-snap7/
 * Homepage: None
 * Author: Gijs Molenaar <gijsmolenaar@gmail.com>
@@ -456,7 +454,7 @@ No trust data is available
 ### `pytz`
 
 * Summary: World timezone definitions, modern and historical
-* Version: 2026.3.post1
+* Version: 2026.6
 * Pypi: https://pypi.org/project/pytz/
 * Homepage: http://pythonhosted.org/pytz
 * Author: Stuart Bishop stuart@stuartbishop.net
@@ -474,7 +472,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.3
+* Version: 6.0.4
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -483,7 +481,7 @@ No trust data is available
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.9.3
+* Version: 2026.11.19
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -536,7 +534,7 @@ No trust data is available
 ### `setuptools`
 
 * Summary: Most extensible Python build backend with support for C/C++ extension modules
-* Version: 84.0.0
+* Version: 84.2.1
 * Pypi: https://pypi.org/project/setuptools/
 * Homepage: None
 * Author: Python Packaging Authority <distutils-sig@python.org>
@@ -562,7 +560,7 @@ No trust data is available
 ### `soupsieve`
 
 * Summary: A modern CSS selector implementation for Beautiful Soup.
-* Version: 2.9.2
+* Version: 4.1.5
 * Pypi: https://pypi.org/project/soupsieve/
 * Homepage: None
 * Author: Isaac Muse <Isaac.Muse@gmail.com>
@@ -571,7 +569,7 @@ No trust data is available
 ### `tldextract`
 
 * Summary: Accurately separates a URL's subdomain, domain, and public suffix, using the Public Suffix List (PSL). By default, this includes the public ICANN TLDs and their exceptions. You can optionally support the Public Suffix List's private domains as well.
-* Version: 5.3.2
+* Version: 5.4.0
 * Pypi: https://pypi.org/project/tldextract/
 * Homepage: None
 * Author: John Kurkowski <john.kurkowski@gmail.com>
@@ -584,10 +582,19 @@ No trust data is available
 * Homepage: None
 * Author: "Guido van Rossum, Jukka Lehtosalo, Łukasz Langa, Michael Lee" <levkivskyi@gmail.com>
 
+### `tzdata`
+
+* Summary: Provider of IANA time zone data
+* Version: 2026.6
+* Pypi: https://pypi.org/project/tzdata/
+* Homepage: https://github.com/python/tzdata
+* Author: Python Software Foundation datetime-sig@python.org
+* License: Apache-2.0
+
 ### `tzlocal`
 
 * Summary: tzinfo object for the local timezone
-* Version: 5.4.4
+* Version: 5.4.5
 * Pypi: https://pypi.org/project/tzlocal/
 * Homepage: None
 * Author: Lennart Regebro <regebro@gmail.com>
@@ -612,7 +619,7 @@ No trust data is available
 ### `websockets`
 
 * Summary: An implementation of the WebSocket Protocol (RFC 6455 & 7692)
-* Version: 17.1
+* Version: 17.4
 * Pypi: https://pypi.org/project/websockets/
 * Homepage: None
 * Author: Aymeric Augustin <aymeric.augustin@m4x.org>
@@ -628,7 +635,7 @@ No trust data is available
 ### `xmltodict`
 
 * Summary: Makes working with XML feel like you are working with JSON
-* Version: 1.0.4
+* Version: 1.1.1
 * Pypi: https://pypi.org/project/xmltodict/
 * Homepage: None
 * Author: Martin Blech
@@ -636,12 +643,12 @@ No trust data is available
 ## `OS Packages`
 
 * adduser	3.152
-* apt	3.0.3
-* base-files	13.8+deb13u7
+* apt	3.0.4
+* base-files	13.8+deb13u8
 * base-passwd	3.6.7
 * bash	5.2.37-2+b10
 * bsdutils	1:2.41.5-0+deb13u1
-* ca-certificates	20250419
+* ca-certificates	20250419+deb13u1
 * coreutils	9.7-3
 * dash	0.5.12-12
 * debconf	1.5.91
@@ -656,15 +663,15 @@ No trust data is available
 * hostname	3.25
 * init-system-helpers	1.69~deb13u1
 * libacl1:amd64	2.3.2-2+b1
-* libapt-pkg7.0:amd64	3.0.3
+* libapt-pkg7.0:amd64	3.0.4
 * libattr1:amd64	1:2.5.2-3
 * libaudit-common	1:4.0.2-2+deb13u1
 * libaudit1:amd64	1:4.0.2-2+deb13u1
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt1:amd64	1:4.4.38-1
@@ -678,7 +685,7 @@ No trust data is available
 * libidn2-0:amd64	2.3.8-2
 * liblastlog2-2:amd64	2.41.5-0+deb13u1
 * liblz4-1:amd64	1.10.0-4
-* liblzma5:amd64	5.8.1-1+deb13u1
+* liblzma5:amd64	5.8.1-1+deb13u2
 * libmd0:amd64	1.1.0-2+b1
 * libmount1:amd64	2.41.5-0+deb13u1
 * libncursesw6:amd64	6.5+20250216-2
@@ -687,7 +694,7 @@ No trust data is available
 * libpam-modules:amd64	1.7.0-5
 * libpam-runtime	1.7.0-5
 * libpam0g:amd64	1.7.0-5
-* libpcre2-8-0:amd64	10.46-1~deb13u2
+* libpcre2-8-0:amd64	10.46-1~deb13u3
 * libproc2-0:amd64	2:4.0.4-9
 * libreadline8t64:amd64	8.2-6
 * libseccomp2:amd64	2.6.0-2
@@ -697,7 +704,7 @@ No trust data is available
 * libsepol2:amd64	3.8.1-1
 * libsmartcols1:amd64	2.41.5-0+deb13u1
 * libsqlite3-0:amd64	3.46.1-7+deb13u2
-* libssl3t64:amd64	3.5.7-1~deb13u2
+* libssl3t64:amd64	3.5.10-1~deb13u1
 * libstdc++6:amd64	14.2.0-19
 * libsystemd0:amd64	257.13-1~deb13u1
 * libtinfo6:amd64	6.5+20250216-2
@@ -705,17 +712,17 @@ No trust data is available
 * libunistring5:amd64	1.3-2
 * libuuid1:amd64	2.41.5-0+deb13u1
 * libxxhash0:amd64	0.8.3-2
-* libzstd1:amd64	1.5.7+dfsg-1
+* libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2
+* login.defs	1:4.17.4-2+deb13u1
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
 * ncurses-base	6.5+20250216-2
 * ncurses-bin	6.5+20250216-2
 * netbase	6.5
-* openssl	3.5.7-1~deb13u2
-* openssl-provider-legacy	3.5.7-1~deb13u2
-* passwd	1:4.17.4-2
+* openssl	3.5.10-1~deb13u1
+* openssl-provider-legacy	3.5.10-1~deb13u1
+* passwd	1:4.17.4-2+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * readline-common	8.2-6
@@ -723,6 +730,6 @@ No trust data is available
 * sqv	1.3.0-3+b2
 * sysvinit-utils	3.14-4
 * tar	1.35+dfsg-3.1
-* tzdata	2026c-0+deb13u1
+* tzdata	2026f-0+deb13u1
 * util-linux	2.41.5-0+deb13u1
 * zlib1g:amd64	1:1.3.dfsg+really1.3.1-1+deb13u1

@@ -1,9 +1,9 @@
-# `demisto/datadog-api-client:1.0.0.15744606`
+# `demisto/datadog-api-client:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 42.86 MB
-- Image ID: `sha256:ca3de91c5503054249c0da09d9e11318cab63230aaad6b78d11bf37abf9e2777`
-- Created: `2026-12-11T02:03:07.249588235Z`
+- Image Size: 44.29 MB
+- Image ID: `sha256:764d4fffc02de0728bca95af5f270f1e9b901c1caf352805cf8cad3715588bb8`
+- Created: `2026-12-20T15:54:03.48595155Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/datadog-api-client:1.0.0.15744606`
+  - `DOCKER_IMAGE=demisto/datadog-api-client:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
-  - `org.opencontainers.image.version:1.0.0.15744606`
-  - `panw.builtby.pipeline:15746527`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097007`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -67,7 +67,7 @@ No trust data is available
 ### `datadog-api-client`
 
 * Summary: Collection of all Datadog Public endpoints
-* Version: 2.62.0
+* Version: 2.63.0
 * Pypi: https://pypi.org/project/datadog-api-client/
 * Homepage: https://github.com/DataDog/datadog-api-client-python
 * Author: Datadog, Inc. packages@datadoghq.com

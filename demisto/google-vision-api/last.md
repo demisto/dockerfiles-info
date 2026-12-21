@@ -1,9 +1,9 @@
-# `demisto/google-vision-api:1.0.0.15655244`
+# `demisto/google-vision-api:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 139.03 MB
-- Image ID: `sha256:c49653af7a9e1bab1f6d14d784295586da85d54749f2df879924d1ac377612b5`
-- Created: `2026-12-09T11:29:20.425761174Z`
+- Image Size: 139.59 MB
+- Image ID: `sha256:f6e9fe7ad7db40fa512a5c2b9f0fa86b68761a6cf9980480b78fc7d02dcb55b9`
+- Created: `2026-12-20T15:50:10.668687912Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/google-vision-api:1.0.0.15655244`
+  - `DOCKER_IMAGE=demisto/google-vision-api:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:d582f50f1e3948db51693ed995f0fc6bf6e6a521`
-  - `org.opencontainers.image.version:1.0.0.15655244`
-  - `panw.builtby.pipeline:15661939`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097018`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -164,7 +164,7 @@ No trust data is available
 ### `google-api-core`
 
 * Summary: Google API client core library
-* Version: 2.45.0
+* Version: 2.46.1
 * Pypi: https://pypi.org/project/google-api-core/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
@@ -173,7 +173,7 @@ No trust data is available
 ### `google-api-python-client`
 
 * Summary: Google API Client Library for Python
-* Version: 2.203.0
+* Version: 2.204.1
 * Pypi: https://pypi.org/project/google-api-python-client/
 * Homepage: https://github.com/googleapis/google-api-python-client/
 * Author: Google LLC googleapis-packages@google.com
@@ -182,7 +182,7 @@ No trust data is available
 ### `google-auth`
 
 * Summary: Google Authentication Library
-* Version: 2.63.3
+* Version: 2.63.6
 * Pypi: https://pypi.org/project/google-auth/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth
 * Author: Google Cloud Platform googleapis-packages@google.com
@@ -209,7 +209,7 @@ No trust data is available
 ### `google-cloud-aiplatform`
 
 * Summary: Vertex AI API client library
-* Version: 2.11.0
+* Version: 2.12.0
 * Pypi: https://pypi.org/project/google-cloud-aiplatform/
 * Homepage: https://github.com/googleapis/python-aiplatform
 * Author: Google LLC googleapis-packages@google.com
@@ -218,7 +218,7 @@ No trust data is available
 ### `google-cloud-bigquery`
 
 * Summary: Google BigQuery API client library
-* Version: 3.47.1
+* Version: 3.47.2
 * Pypi: https://pypi.org/project/google-cloud-bigquery/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
@@ -227,7 +227,7 @@ No trust data is available
 ### `google-cloud-core`
 
 * Summary: Google Cloud API client core library
-* Version: 2.8.0
+* Version: 2.9.1
 * Pypi: https://pypi.org/project/google-cloud-core/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-core
 * Author: Google LLC googleapis-packages@google.com
@@ -245,7 +245,7 @@ No trust data is available
 ### `google-cloud-storage`
 
 * Summary: Google Cloud Storage API client library
-* Version: 3.17.3
+* Version: 3.18.1
 * Pypi: https://pypi.org/project/google-cloud-storage/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-storage
 * Author: Google LLC googleapis-packages@google.com
@@ -306,7 +306,7 @@ No trust data is available
 ### `grpcio`
 
 * Summary: HTTP/2-based RPC framework
-* Version: 1.86.0
+* Version: 1.86.1
 * Pypi: https://pypi.org/project/grpcio/
 * Homepage: None
 * Author: The gRPC Authors <grpc-io@googlegroups.com>
@@ -358,7 +358,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -417,7 +417,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -435,11 +435,11 @@ No trust data is available
 ### `protobuf`
 
 * Summary: None
-* Version: 7.36.2
+* Version: 7.37.0
 * Pypi: https://pypi.org/project/protobuf/
 * Homepage: https://developers.google.com/protocol-buffers/
 * Author: protobuf@googlegroups.com protobuf@googlegroups.com
-* License: 3-Clause BSD License
+* License: BSD-3-Clause
 
 ### `pyasn1`
 
@@ -668,7 +668,7 @@ No trust data is available
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.8.0
+* Version: 2.8.1
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>

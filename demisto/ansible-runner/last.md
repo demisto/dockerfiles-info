@@ -1,9 +1,9 @@
-# `demisto/ansible-runner:1.0.0.15655244`
+# `demisto/ansible-runner:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 275.83 MB
-- Image ID: `sha256:98cf269de28529d3d4c2259c09ebdb878c93048fd6bcb132dc9173db0a3d8dc4`
-- Created: `2026-12-09T11:31:31.473528018Z`
+- Image Size: 276.34 MB
+- Image ID: `sha256:8380ddff0f9f254bc540bf575c82f4b2103ad1531053793e4d1648d06e02fb2f`
+- Created: `2026-12-20T15:57:07.298409Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/ansible-runner:1.0.0.15655244`
+  - `DOCKER_IMAGE=demisto/ansible-runner:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:d582f50f1e3948db51693ed995f0fc6bf6e6a521`
-  - `org.opencontainers.image.version:1.0.0.15655244`
-  - `panw.builtby.pipeline:15661936`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097006`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -470,11 +470,10 @@ No trust data is available
 ### `azure-mgmt-loganalytics`
 
 * Summary: Microsoft Azure Loganalytics Management Client Library for Python
-* Version: 1.0.0
+* Version: 14.0.0
 * Pypi: https://pypi.org/project/azure-mgmt-loganalytics/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
-* License: MIT License
 
 ### `azure-mgmt-managedservices`
 
@@ -567,11 +566,10 @@ No trust data is available
 ### `azure-mgmt-recoveryservicesbackup`
 
 * Summary: Microsoft Azure Recoveryservicesbackup Management Client Library for Python
-* Version: 9.2.0
+* Version: 11.2.0
 * Pypi: https://pypi.org/project/azure-mgmt-recoveryservicesbackup/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
-* License: MIT License
 
 ### `azure-mgmt-redis`
 
@@ -870,7 +868,7 @@ No trust data is available
 * Pypi: https://pypi.org/project/hyperframe/
 * Homepage: None
 * Author: Cory Benfield <cory@lukasa.co.uk>
-* License :: OSI Approved :: MIT License
+* License: The MIT License (MIT)
 
 ### `idna`
 
@@ -879,6 +877,14 @@ No trust data is available
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
+
+### `invoke`
+
+* Summary: Pythonic task execution
+* Version: 3.0.3
+* Pypi: https://pypi.org/project/invoke/
+* Homepage: None
+* Author: Jeff Forcier <jeff@bitprophet.org>
 
 ### `isodate`
 
@@ -1191,11 +1197,10 @@ No trust data is available
 ### `paramiko`
 
 * Summary: SSH2 protocol library
-* Version: 2.12.0
+* Version: 5.1.0
 * Pypi: https://pypi.org/project/paramiko/
 * Homepage: None
 * Author: Jeff Forcier <jeff@bitprophet.org>
-* License: LGPL
 
 ### `pexpect`
 
@@ -1209,7 +1214,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>

@@ -1,9 +1,9 @@
-# `demisto/ntlm:1.0.0.15705143`
+# `demisto/ntlm:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 74.25 MB
-- Image ID: `sha256:d82e2e9ce1573eb67b242190295ed1abda7d06989a1846dcee87953b0fe14117`
-- Created: `2026-12-10T11:14:10.567722758Z`
+- Image Size: 74.30 MB
+- Image ID: `sha256:cc992b6259a26b584229f87309bc05aefec57f25531e1f92ba587457ecba3e57`
+- Created: `2026-12-20T15:55:39.690129889Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/ntlm:1.0.0.15705143`
+  - `DOCKER_IMAGE=demisto/ntlm:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
-  - `org.opencontainers.image.version:1.0.0.15705143`
-  - `panw.builtby.pipeline:15709851`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097075`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

@@ -1,9 +1,9 @@
-# `demisto/crypto:1.0.0.15744606`
+# `demisto/crypto:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 49.37 MB
-- Image ID: `sha256:b728f64c54dbe046d8f58d865e3a1ee9aa760000e93f91a3d51b0c9ec21a647e`
-- Created: `2026-12-11T02:03:50.597201778Z`
+- Image Size: 49.55 MB
+- Image ID: `sha256:ba104b3959c57bab74097a4fd234a9d14ef579c6fe5070788e797538da529a64`
+- Created: `2026-12-20T15:55:12.918837411Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/crypto:1.0.0.15744606`
+  - `DOCKER_IMAGE=demisto/crypto:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
-  - `org.opencontainers.image.version:1.0.0.15744606`
-  - `panw.builtby.pipeline:15746522`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097029`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -93,7 +93,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -187,7 +187,7 @@ No trust data is available
 ### `msal`
 
 * Summary: The Microsoft Authentication Library (MSAL) for Python library enables your app to access the Microsoft Cloud by supporting authentication of users with Microsoft Azure Active Directory accounts (AAD) and Microsoft Accounts (MSA) using industry standard OAuth2 and OpenID Connect.
-* Version: 1.39.0
+* Version: 1.40.0
 * Pypi: https://pypi.org/project/msal/
 * Homepage: https://github.com/AzureAD/microsoft-authentication-library-for-python
 * Author: Microsoft Corporation nugetaad@microsoft.com
@@ -256,11 +256,11 @@ No trust data is available
 ### `pyOpenSSL`
 
 * Summary: Python wrapper module around the OpenSSL library
-* Version: 26.4.0
+* Version: 26.5.1
 * Pypi: https://pypi.org/project/pyOpenSSL/
 * Homepage: https://pyopenssl.org/
 * Author: The pyOpenSSL developers cryptography-dev@python.org
-* License: Apache License, Version 2.0
+* License: Apache-2.0
 
 ### `PySocks`
 

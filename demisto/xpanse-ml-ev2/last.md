@@ -1,9 +1,9 @@
-# `demisto/xpanse-ml-ev2:1.0.0.15705143`
+# `demisto/xpanse-ml-ev2:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 199.19 MB
-- Image ID: `sha256:ad33327b08399ce834c82bb5ada5b1f7095d5055a397a2dfc0e36d3283447fa3`
-- Created: `2026-12-10T11:10:07.95114015Z`
+- Image Size: 199.87 MB
+- Image ID: `sha256:000c48d558849776460bcbad0064cecab3f6681fa20fe793534c3bf4bca845e5`
+- Created: `2026-12-20T15:57:19.95244067Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/xpanse-ml-ev2:1.0.0.15705143`
+  - `DOCKER_IMAGE=demisto/xpanse-ml-ev2:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
-  - `org.opencontainers.image.version:1.0.0.15705143`
-  - `panw.builtby.pipeline:15709842`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097079`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -79,11 +79,10 @@ No trust data is available
 ### `cloudpickle`
 
 * Summary: Pickler class to extend the standard pickle.Pickler functionality
-* Version: 3.1.2
+* Version: 3.1.3
 * Pypi: https://pypi.org/project/cloudpickle/
 * Homepage: None
 * Author: The cloudpickle developer team <cloudpipe@googlegroups.com>
-* License: BSD-3-Clause
 
 ### `cryptography`
 
@@ -139,7 +138,7 @@ No trust data is available
 ### `google-api-core`
 
 * Summary: Google API client core library
-* Version: 2.45.0
+* Version: 2.46.1
 * Pypi: https://pypi.org/project/google-api-core/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
@@ -148,7 +147,7 @@ No trust data is available
 ### `google-auth`
 
 * Summary: Google Authentication Library
-* Version: 2.63.3
+* Version: 2.63.5
 * Pypi: https://pypi.org/project/google-auth/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth
 * Author: Google Cloud Platform googleapis-packages@google.com
@@ -157,7 +156,7 @@ No trust data is available
 ### `google-cloud-core`
 
 * Summary: Google Cloud API client core library
-* Version: 2.8.0
+* Version: 2.9.1
 * Pypi: https://pypi.org/project/google-cloud-core/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-core
 * Author: Google LLC googleapis-packages@google.com
@@ -166,7 +165,7 @@ No trust data is available
 ### `google-cloud-storage`
 
 * Summary: Google Cloud Storage API client library
-* Version: 3.17.3
+* Version: 3.18.1
 * Pypi: https://pypi.org/project/google-cloud-storage/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-storage
 * Author: Google LLC googleapis-packages@google.com
@@ -228,7 +227,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -252,7 +251,7 @@ No trust data is available
 ### `narwhals`
 
 * Summary: Extremely lightweight compatibility layer between dataframe libraries
-* Version: 2.28.0
+* Version: 2.31.0
 * Pypi: https://pypi.org/project/narwhals/
 * Homepage: None
 * Author: Marco Gorelli Marco Gorelli <hello_narwhals@proton.me>
@@ -319,11 +318,11 @@ No trust data is available
 ### `protobuf`
 
 * Summary: None
-* Version: 7.36.2
+* Version: 7.37.0
 * Pypi: https://pypi.org/project/protobuf/
 * Homepage: https://developers.google.com/protocol-buffers/
 * Author: protobuf@googlegroups.com protobuf@googlegroups.com
-* License: 3-Clause BSD License
+* License: BSD-3-Clause
 
 ### `pyasn1`
 
@@ -424,7 +423,7 @@ No trust data is available
 ### `scikit-learn`
 
 * Summary: A set of python modules for machine learning and data mining
-* Version: 1.9.1
+* Version: 1.10.0
 * Pypi: https://pypi.org/project/scikit-learn/
 * Homepage: None
 * Author: None
@@ -458,7 +457,7 @@ No trust data is available
 ### `threadpoolctl`
 
 * Summary: threadpoolctl
-* Version: 3.7.0
+* Version: 3.8.0
 * Pypi: https://pypi.org/project/threadpoolctl/
 * Homepage: None
 * Author: Thomas Moreau <thomas.moreau.2010@gmail.com>

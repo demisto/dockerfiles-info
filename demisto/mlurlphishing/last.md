@@ -1,9 +1,9 @@
-# `demisto/mlurlphishing:1.0.0.15611968`
+# `demisto/mlurlphishing:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 497.89 MB
-- Image ID: `sha256:ba5bb42ce37eace22e2c512173947d7f98f0aa9132c3456257732847a3a12310`
-- Created: `2026-12-08T13:49:14.675805792Z`
+- Image Size: 504.96 MB
+- Image ID: `sha256:ffec6095bf0cbdb7c73e91db89c267b8e9165c2ef8f0bd06fbdce10dfcf775bf`
+- Created: `2026-12-20T15:56:38.121088487Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/mlurlphishing:1.0.0.15611968`
+  - `DOCKER_IMAGE=demisto/mlurlphishing:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:cb4636d7f577431f333b156e5ff7f1a095d2f79f`
-  - `org.opencontainers.image.version:1.0.0.15611968`
-  - `panw.builtby.pipeline:15616366`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097028`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -313,7 +313,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -367,7 +367,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -554,10 +554,10 @@ No trust data is available
 * libblkid1:amd64	2.41.5-0+deb13u1
 * libbsd0:amd64	0.12.2-2
 * libbz2-1.0:amd64	1.0.8-6
-* libc-bin	2.41-12+deb13u5
-* libc-dev-bin	2.41-12+deb13u5
-* libc6-dev:amd64	2.41-12+deb13u5
-* libc6:amd64	2.41-12+deb13u5
+* libc-bin	2.41-12+deb13u6
+* libc-dev-bin	2.41-12+deb13u6
+* libc6-dev:amd64	2.41-12+deb13u6
+* libc6:amd64	2.41-12+deb13u6
 * libcap-ng0:amd64	0.8.5-4+b1
 * libcap2:amd64	1:2.75-10+deb13u1+b3
 * libcrypt-dev:amd64	1:4.4.38-1
@@ -650,7 +650,7 @@ No trust data is available
 * libxxhash0:amd64	0.8.3-2
 * libz3-4:amd64	4.13.3-1
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
-* linux-libc-dev	6.12.121-1
+* linux-libc-dev	6.12.122-1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
 * login.defs	1:4.17.4-2+deb13u1
 * mawk	1.3.4.20250131-1

@@ -1,9 +1,9 @@
-# `demisto/google-cloud-storage:1.0.0.15738041`
+# `demisto/google-cloud-storage:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 54.86 MB
-- Image ID: `sha256:a727c18f90815ac61a1e1afb9d0587897fee9b5cdefa7ec104bc21a862738449`
-- Created: `2026-12-10T22:13:32.376321377Z`
+- Image Size: 55.04 MB
+- Image ID: `sha256:2ce3c9583241851eb5ade2326e4bec6f8993f2a00fad11dba776dce3f8f23cc3`
+- Created: `2026-12-20T16:00:30.046514434Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/google-cloud-storage:1.0.0.15738041`
+  - `DOCKER_IMAGE=demisto/google-cloud-storage:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:51fe76b6794baa1d143b403e1ca9263e063438d8`
-  - `org.opencontainers.image.version:1.0.0.15738041`
-  - `panw.builtby.pipeline:15739901`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097011`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -126,7 +126,7 @@ No trust data is available
 ### `google-api-core`
 
 * Summary: Google API client core library
-* Version: 2.46.0
+* Version: 2.46.1
 * Pypi: https://pypi.org/project/google-api-core/
 * Homepage: None
 * Author: Google LLC <googleapis-packages@google.com>
@@ -135,7 +135,7 @@ No trust data is available
 ### `google-auth`
 
 * Summary: Google Authentication Library
-* Version: 2.63.3
+* Version: 2.63.5
 * Pypi: https://pypi.org/project/google-auth/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth
 * Author: Google Cloud Platform googleapis-packages@google.com
@@ -144,7 +144,7 @@ No trust data is available
 ### `google-cloud-core`
 
 * Summary: Google Cloud API client core library
-* Version: 2.9.0
+* Version: 2.9.1
 * Pypi: https://pypi.org/project/google-cloud-core/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-core
 * Author: Google LLC googleapis-packages@google.com
@@ -153,7 +153,7 @@ No trust data is available
 ### `google-cloud-pubsub`
 
 * Summary: Google Cloud Pub/Sub API client library
-* Version: 2.44.0
+* Version: 2.44.1
 * Pypi: https://pypi.org/project/google-cloud-pubsub/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-pubsub
 * Author: Google LLC googleapis-packages@google.com
@@ -162,7 +162,7 @@ No trust data is available
 ### `google-cloud-storage`
 
 * Summary: Google Cloud Storage API client library
-* Version: 3.17.3
+* Version: 3.18.1
 * Pypi: https://pypi.org/project/google-cloud-storage/
 * Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-storage
 * Author: Google LLC googleapis-packages@google.com
@@ -249,7 +249,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -324,11 +324,11 @@ No trust data is available
 ### `protobuf`
 
 * Summary: None
-* Version: 7.36.2
+* Version: 7.37.0
 * Pypi: https://pypi.org/project/protobuf/
 * Homepage: https://developers.google.com/protocol-buffers/
 * Author: protobuf@googlegroups.com protobuf@googlegroups.com
-* License: 3-Clause BSD License
+* License: BSD-3-Clause
 
 ### `pyasn1`
 

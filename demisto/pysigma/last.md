@@ -1,9 +1,9 @@
-# `demisto/pysigma:1.0.0.15744606`
+# `demisto/pysigma:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 37.52 MB
-- Image ID: `sha256:00bf76331d2d8ac7d4abc3146cc7ae14ec219101fdc01e5eecb5cd7312c83cb9`
-- Created: `2026-12-11T02:02:56.175145493Z`
+- Image Size: 37.53 MB
+- Image ID: `sha256:e3b51d79562a86ae0e7fd97877e38e8f6dac1d39251f9b1a9cdd1a83f5908b88`
+- Created: `2026-12-20T15:56:39.97521772Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/pysigma:1.0.0.15744606`
+  - `DOCKER_IMAGE=demisto/pysigma:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
-  - `org.opencontainers.image.version:1.0.0.15744606`
-  - `panw.builtby.pipeline:15746544`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097070`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -197,7 +197,7 @@ No trust data is available
 ### `pyparsing`
 
 * Summary: pyparsing - Classes and methods to define and execute parsing grammars
-* Version: 3.3.2
+* Version: 3.3.3
 * Pypi: https://pypi.org/project/pyparsing/
 * Homepage: None
 * Author: Paul McGuire <ptmcg.gm+pyparsing@gmail.com>

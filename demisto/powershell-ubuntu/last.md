@@ -1,9 +1,9 @@
-# `demisto/powershell-ubuntu:7.5.0.14498468`
+# `demisto/powershell-ubuntu:7.5.0.16085467`
 
 ## Docker Metadata
-- Image Size: 179.28 MB
-- Image ID: `sha256:01e00c42d05a813469cb7109781dff7724e85ca55a03c35d2cfa9aebb8b1d14b`
-- Created: `2026-11-08T09:53:21.099122128Z`
+- Image Size: 194.26 MB
+- Image ID: `sha256:2b3855cee20f7459c8c0dc62e8af3fa0060462f6106b7d86fc24c044d7a76f8a`
+- Created: `2026-12-20T15:52:44.553214898Z`
 - Arch: `linux`/`amd64`
 - Command: `["pwsh-preview"]`
 - Environment:
@@ -14,7 +14,7 @@
   - `PS_INSTALL_FOLDER=/opt/microsoft/powershell/7`
   - `PSModuleAnalysisCachePath=/var/cache/microsoft/powershell/PSModuleAnalysisCache/ModuleAnalysisCache`
   - `POWERSHELL_DISTRIBUTION_CHANNEL=PSDocker-Ubuntu-22.04`
-  - `DOCKER_IMAGE=demisto/powershell-ubuntu:7.5.0.14498468`
+  - `DOCKER_IMAGE=demisto/powershell-ubuntu:7.5.0.16085467`
 - Labels:
   - `com.visualstudio.mscodehub.image.build.buildnumber:PSDocker-Build-561111-version_v7.5.0_channel_stable_01`
   - `com.visualstudio.mscodehub.image.build.builduri:vstfs:///Build/Build/561111`
@@ -28,9 +28,9 @@
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
   - `org.opencontainers.image.ref.name:ubuntu`
-  - `org.opencontainers.image.revision:9411d7caac75e160769540d113e704e5516359ed`
-  - `org.opencontainers.image.version:7.5.0.14498468`
-  - `panw.builtby.pipeline:14499289`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:7.5.0.16085467`
+  - `panw.builtby.pipeline:16097034`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -64,16 +64,16 @@ No trust data is available
 * base-passwd	3.5.52build1
 * bash	5.1-6ubuntu1.1
 * bsdutils	1:2.37.2-4ubuntu3.6
-* ca-certificates	20260816ubuntu0.22.04.2
+* ca-certificates	20261130ubuntu0.22.04.1
 * coreutils	8.32-4.1ubuntu1.4
 * dash	0.5.11+git20210903+057cd650a4ed-3build1
 * debconf	1.5.79ubuntu1
 * debianutils	5.5-1ubuntu2
 * diffutils	1:3.8-0ubuntu2.1
-* dpkg	1.21.1ubuntu2.6
+* dpkg	1.21.1ubuntu2.7
 * e2fsprogs	1.46.5-2ubuntu1.2
 * findutils	4.8.0-1ubuntu3
-* gcc-12-base:amd64	12.3.0-1ubuntu1~22.04.3
+* gcc-12-base:amd64	12.3.0-1ubuntu1~22.04.5
 * gpgv	2.2.27-3ubuntu2.5
 * grep	3.7-1build1
 * gss-ntlmssp	1.2.0-1
@@ -89,10 +89,10 @@ No trust data is available
 * libblkid1:amd64	2.37.2-4ubuntu3.6
 * libbsd0:amd64	0.11.5-1
 * libbz2-1.0:amd64	1.0.8-5ubuntu0.1
-* libc6:amd64	2.35-0ubuntu3.15
+* libc6:amd64	2.35-0ubuntu3.19
 * libcap2:amd64	1:2.44-1ubuntu0.22.04.3
 * libcap-ng0:amd64	0.7.9-2.2build3
-* libc-bin	2.35-0ubuntu3.15
+* libc-bin	2.35-0ubuntu3.19
 * libcbor0.8:amd64	0.8.0-2ubuntu1
 * libcom-err2:amd64	1.46.5-2ubuntu1.2
 * libcrypt1:amd64	1:4.4.27-1
@@ -102,19 +102,19 @@ No trust data is available
 * libext2fs2:amd64	1.46.5-2ubuntu1.2
 * libffi8:amd64	3.4.2-4
 * libfido2-1:amd64	1.10.0-1
-* libgcc-s1:amd64	12.3.0-1ubuntu1~22.04.3
+* libgcc-s1:amd64	12.3.0-1ubuntu1~22.04.5
 * libgcrypt20:amd64	1.9.4-3ubuntu3.3
 * libgmp10:amd64	2:6.2.1+dfsg-3ubuntu1
 * libgnutls30:amd64	3.7.3-4ubuntu1.9
 * libgpg-error0:amd64	1.43-3
-* libgssapi-krb5-2:amd64	1.19.2-2ubuntu0.10
+* libgssapi-krb5-2:amd64	1.19.2-2ubuntu0.12
 * libhogweed6:amd64	3.7.3-1build2
-* libicu70:amd64	70.1-2
+* libicu70:amd64	70.1-2ubuntu1.2
 * libidn2-0:amd64	2.3.2-2build1
-* libk5crypto3:amd64	1.19.2-2ubuntu0.10
+* libk5crypto3:amd64	1.19.2-2ubuntu0.12
 * libkeyutils1:amd64	1.6.1-2ubuntu3
-* libkrb5-3:amd64	1.19.2-2ubuntu0.10
-* libkrb5support0:amd64	1.19.2-2ubuntu0.10
+* libkrb5-3:amd64	1.19.2-2ubuntu0.12
+* libkrb5support0:amd64	1.19.2-2ubuntu0.12
 * liblttng-ust1:amd64	2.13.1-1ubuntu1
 * liblttng-ust-common1:amd64	2.13.1-1ubuntu1
 * liblttng-ust-ctl5:amd64	2.13.1-1ubuntu1
@@ -122,8 +122,8 @@ No trust data is available
 * liblzma5:amd64	5.2.5-2ubuntu1.2
 * libmd0:amd64	1.0.4-1build1
 * libmount1:amd64	2.37.2-4ubuntu3.6
-* libncurses6:amd64	6.3-2ubuntu0.3
-* libncursesw6:amd64	6.3-2ubuntu0.3
+* libncurses6:amd64	6.3-2ubuntu0.4
+* libncursesw6:amd64	6.3-2ubuntu0.4
 * libnettle8:amd64	3.7.3-1build2
 * libnsl2:amd64	1.3.0-2build2
 * libnuma1:amd64	2.0.14-3ubuntu2
@@ -143,44 +143,44 @@ No trust data is available
 * libsepol2:amd64	3.3-1build1
 * libsmartcols1:amd64	2.37.2-4ubuntu3.6
 * libss2:amd64	1.46.5-2ubuntu1.2
-* libssl3:amd64	3.0.2-0ubuntu1.30
-* libstdc++6:amd64	12.3.0-1ubuntu1~22.04.3
+* libssl3:amd64	3.0.2-0ubuntu1.31
+* libstdc++6:amd64	12.3.0-1ubuntu1~22.04.5
 * libsystemd0:amd64	249.11-0ubuntu3.23
-* libtalloc2:amd64	2.3.3-2build1
+* libtalloc2:amd64	2.3.3-2ubuntu0.1
 * libtasn1-6:amd64	4.18.0-4ubuntu0.2
 * libtevent0:amd64	0.11.0-1build1
-* libtinfo6:amd64	6.3-2ubuntu0.3
+* libtinfo6:amd64	6.3-2ubuntu0.4
 * libtirpc3:amd64	1.3.2-2ubuntu0.1
 * libtirpc-common	1.3.2-2ubuntu0.1
 * libudev1:amd64	249.11-0ubuntu3.23
 * libunistring2:amd64	1.0-1
 * libuuid1:amd64	2.37.2-4ubuntu3.6
-* libwbclient0:amd64	2:4.15.13+dfsg-0ubuntu1.13
+* libwbclient0:amd64	2:4.15.13+dfsg-0ubuntu1.17
 * libxxhash0:amd64	0.8.1-1
 * libzstd1:amd64	1.4.8+dfsg-3build1
-* locales	2.35-0ubuntu3.15
-* login	1:4.8.1-2ubuntu2.2
+* locales	2.35-0ubuntu3.19
+* login	1:4.8.1-2ubuntu2.3
 * logsave	1.46.5-2ubuntu1.2
 * lsb-base	11.1.0ubuntu4
 * mawk	1.3.4.20200120-3
 * mount	2.37.2-4ubuntu3.6
-* ncurses-base	6.3-2ubuntu0.3
-* ncurses-bin	6.3-2ubuntu0.3
+* ncurses-base	6.3-2ubuntu0.4
+* ncurses-bin	6.3-2ubuntu0.4
 * netbase	6.3
 * openssh-client	1:8.9p1-3ubuntu0.18
-* openssl	3.0.2-0ubuntu1.30
-* passwd	1:4.8.1-2ubuntu2.2
-* perl-base	5.34.0-3ubuntu1.9
+* openssl	3.0.2-0ubuntu1.31
+* passwd	1:4.8.1-2ubuntu2.3
+* perl-base	5.34.0-3ubuntu1.13
 * powershell	7.5.0-1.deb
 * procps	2:3.3.17-6ubuntu2.1
 * publicsuffix	20211207.1025-1
 * sed	4.8-1ubuntu2.1
 * sensible-utils	0.0.17
 * sysvinit-utils	3.01-1ubuntu1
-* tar	1.34+dfsg-1ubuntu0.1.22.04.6
-* tzdata	2026e-0ubuntu0.22.04.1
+* tar	1.34+dfsg-1ubuntu0.1.22.04.7
+* tzdata	2026f-0ubuntu0.22.04.1
 * ubuntu-keyring	2021.03.26
 * usrmerge	25ubuntu2
 * util-linux	2.37.2-4ubuntu3.6
-* wget	1.21.2-2ubuntu1.5
+* wget	1.21.2-2ubuntu1.6
 * zlib1g:amd64	1:1.2.11.dfsg-2ubuntu9.2

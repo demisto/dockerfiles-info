@@ -1,9 +1,9 @@
-# `demisto/ml:1.0.0.15705143`
+# `demisto/ml:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 1080.65 MB
-- Image ID: `sha256:6ecca618c47177f95b22f3b26eb171d7930adbdeb01b9e6487847eb453d651c5`
-- Created: `2026-12-10T11:17:16.772925025Z`
+- Image Size: 1053.82 MB
+- Image ID: `sha256:b1aacbfcfa3986bf26d5fc59e6f5550cffa46637e085a4b44b5bc306b017cf0f`
+- Created: `2026-12-20T15:54:52.943681486Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/ml:1.0.0.15705143`
+  - `DOCKER_IMAGE=demisto/ml:1.0.0.16085467`
   - `HF_HOME=/ml/.cache`
   - `NLTK_DATA=/ml/nltk_data`
   - `MPLCONFIGDIR=/ml/matplotlib`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
-  - `org.opencontainers.image.version:1.0.0.15705143`
-  - `panw.builtby.pipeline:15709839`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097027`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -135,7 +135,7 @@ No trust data is available
 ### `confection`
 
 * Summary: The sweetest config system for Python
-* Version: 1.3.3
+* Version: 1.3.4
 * Pypi: https://pypi.org/project/confection/
 * Homepage: https://github.com/explosion/confection
 * Author: Explosion contact@explosion.ai
@@ -224,7 +224,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.3.3
+* Version: 4.6.1
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -300,11 +300,29 @@ No trust data is available
 * Author: Tom Christie <tom@tomchristie.com>
 * License :: OSI Approved :: BSD License
 
+### `httpcore2`
+
+* Summary: A minimal low-level HTTP client.
+* Version: 2.18.1
+* Pypi: https://pypi.org/project/httpcore2/
+* Homepage: None
+* Author: Tom Christie <tom@tomchristie.com>
+* License :: OSI Approved :: BSD License
+
 ### `httpx`
 
 * Summary: The next generation HTTP client.
 * Version: 0.28.1
 * Pypi: https://pypi.org/project/httpx/
+* Homepage: None
+* Author: Tom Christie <tom@tomchristie.com>
+* License :: OSI Approved :: BSD License
+
+### `httpx2`
+
+* Summary: The next generation HTTP client.
+* Version: 2.18.1
+* Pypi: https://pypi.org/project/httpx2/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>
 * License :: OSI Approved :: BSD License
@@ -321,7 +339,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.15
+* Version: 3.21
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -576,11 +594,11 @@ No trust data is available
 ### `protobuf`
 
 * Summary: None
-* Version: 7.36.2
+* Version: 7.37.0
 * Pypi: https://pypi.org/project/protobuf/
 * Homepage: https://developers.google.com/protocol-buffers/
 * Author: protobuf@googlegroups.com protobuf@googlegroups.com
-* License: 3-Clause BSD License
+* License: BSD-3-Clause
 
 ### `pybind11`
 
@@ -594,7 +612,7 @@ No trust data is available
 ### `pycryptodome`
 
 * Summary: Self-contained cryptographic library for Python, classical and post-quantum
-* Version: 4.7.0
+* Version: 4.8.0
 * Pypi: https://pypi.org/project/pycryptodome/
 * Homepage: None
 * Author: Helder Eijs <helderijs@gmail.com>
@@ -787,7 +805,7 @@ No trust data is available
 ### `spacy`
 
 * Summary: Industrial-strength Natural Language Processing (NLP) in Python
-* Version: 3.8.16
+* Version: 3.8.21
 * Pypi: https://pypi.org/project/spacy/
 * Homepage: https://spacy.io
 * Author: Explosion contact@explosion.ai
@@ -874,12 +892,12 @@ No trust data is available
 
 ### `tokenizers`
 
-* Summary: None
+* Summary: Reworked tokenizers Python bindings, over the pipeline encode path (not for release yet)
 * Version: 0.23.2
 * Pypi: https://pypi.org/project/tokenizers/
 * Homepage: None
-* Author: Nicolas Patry <patry.nicolas@protonmail.com>, Anthony Moi <anthony@huggingface.co>
-* License :: OSI Approved :: Apache Software License
+* Author: None
+* License: 
 
 ### `torch`
 
@@ -907,6 +925,14 @@ No trust data is available
 * Homepage: https://github.com/huggingface/transformers
 * Author: The Hugging Face team (past and future) with the help of all our contributors (https://github.com/huggingface/transformers/graphs/contributors) transformers@huggingface.co
 * License: Apache 2.0 License
+
+### `truststore`
+
+* Summary: Verify certificates using native system trust stores
+* Version: 0.10.5
+* Pypi: https://pypi.org/project/truststore/
+* Homepage: None
+* Author: Seth Michael Larson <sethmichaellarson@gmail.com>, David Glick <david@glicksoftware.com>
 
 ### `typer`
 
@@ -970,7 +996,7 @@ No trust data is available
 ### `weasel`
 
 * Summary: Weasel: A small and easy workflow system
-* Version: 1.0.0
+* Version: 1.1.0
 * Pypi: https://pypi.org/project/weasel/
 * Homepage: https://github.com/explosion/weasel/
 * Author: Explosion contact@explosion.ai
@@ -1069,7 +1095,7 @@ No trust data is available
 * libxxhash0:amd64	0.8.3-2
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2+deb13u1
+* login.defs	1:4.17.5-0+deb13u1
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
 * ncurses-base	6.5+20250216-2
@@ -1077,7 +1103,7 @@ No trust data is available
 * netbase	6.5
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
-* passwd	1:4.17.4-2+deb13u1
+* passwd	1:4.17.5-0+deb13u1
 * perl	5.40.1-6+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * perl-modules-5.40	5.40.1-6+deb13u1

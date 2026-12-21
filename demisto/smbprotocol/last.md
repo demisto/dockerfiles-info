@@ -1,9 +1,9 @@
-# `demisto/smbprotocol:1.0.0.15632996`
+# `demisto/smbprotocol:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 74.38 MB
-- Image ID: `sha256:30f14766799ab90872a3f453675a49a7940f8b3fd24cb408f9864c94401622b3`
-- Created: `2026-12-08T19:48:56.983453278Z`
+- Image Size: 74.44 MB
+- Image ID: `sha256:6eea2e84cf3a85d5ab522cf2432c5d379eb73dcde75044ad516fe656ada74828`
+- Created: `2026-12-20T15:53:51.94904824Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/smbprotocol:1.0.0.15632996`
+  - `DOCKER_IMAGE=demisto/smbprotocol:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:c6ee5d7ac149c17b5fef5f6175491cf1353d7e83`
-  - `org.opencontainers.image.version:1.0.0.15632996`
-  - `panw.builtby.pipeline:15635047`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097072`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -181,7 +181,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>

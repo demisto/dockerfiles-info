@@ -1,9 +1,9 @@
-# `demisto/stringsifter:3.20230711.15110613`
+# `demisto/stringsifter:3.20230711.16085467`
 
 ## Docker Metadata
-- Image Size: 188.38 MB
-- Image ID: `sha256:0fce34c6f7042dee95e6cbe429ad209230d6f343a7a628ed45ec78fe794076d4`
-- Created: `2026-11-24T16:00:32.963066744Z`
+- Image Size: 187.86 MB
+- Image ID: `sha256:779109b9d932dc0f35ee5f1d8ecf5ff973a288437a11287facc5fb5270281448`
+- Created: `2026-12-20T15:56:04.600332113Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D`
   - `PYTHON_VERSION=3.11.10`
   - `PYTHON_SHA256=07a4356e912900e61a15cb0949a06c4a05012e213ecd6b4e84d0f67aabbee372`
-  - `DOCKER_IMAGE=demisto/stringsifter:3.20230711.15110613`
+  - `DOCKER_IMAGE=demisto/stringsifter:3.20230711.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:792039548f45e5be56ae4ef43d893b7fcbdf0dd3`
-  - `org.opencontainers.image.version:3.20230711.15110613`
-  - `panw.builtby.pipeline:15112681`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:3.20230711.16085467`
+  - `panw.builtby.pipeline:16097069`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -170,7 +170,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -323,7 +323,7 @@ No trust data is available
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.8.0
+* Version: 2.8.1
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>

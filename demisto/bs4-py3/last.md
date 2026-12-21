@@ -1,9 +1,9 @@
-# `demisto/bs4-py3:1.0.0.15744606`
+# `demisto/bs4-py3:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 40.51 MB
-- Image ID: `sha256:a217f0801e576734663075d597eefa2b2da554fdee80575820a5a8ee8ac2a2fc`
-- Created: `2026-12-11T02:04:07.415506098Z`
+- Image Size: 40.52 MB
+- Image ID: `sha256:6adef47bff670cc311730bda7317c2b214ae3f3d8f99c3b5322a6800870259e5`
+- Created: `2026-12-20T15:55:11.705294629Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/bs4-py3:1.0.0.15744606`
+  - `DOCKER_IMAGE=demisto/bs4-py3:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
-  - `org.opencontainers.image.version:1.0.0.15744606`
-  - `panw.builtby.pipeline:15746536`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097022`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -341,7 +341,7 @@ No trust data is available
 ### `xmltodict`
 
 * Summary: Makes working with XML feel like you are working with JSON
-* Version: 1.1.0
+* Version: 1.1.1
 * Pypi: https://pypi.org/project/xmltodict/
 * Homepage: None
 * Author: Martin Blech

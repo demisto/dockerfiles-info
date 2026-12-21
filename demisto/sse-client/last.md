@@ -1,9 +1,9 @@
-# `demisto/sse-client:1.0.0.15744606`
+# `demisto/sse-client:1.0.0.16085467`
 
 ## Docker Metadata
 - Image Size: 34.30 MB
-- Image ID: `sha256:373913a7b439857a21e772473dc02933b264a6dfdb97d74ceba4eafef4a43307`
-- Created: `2026-12-11T02:02:32.655972983Z`
+- Image ID: `sha256:067d992e273ac214c23f17bab40db3ce3c1d346d9e5511781b59c422467b3a47`
+- Created: `2026-12-20T15:55:06.467798786Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/sse-client:1.0.0.15744606`
+  - `DOCKER_IMAGE=demisto/sse-client:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
-  - `org.opencontainers.image.version:1.0.0.15744606`
-  - `panw.builtby.pipeline:15746562`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097062`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -257,11 +257,10 @@ No trust data is available
 ### `sseclient-py`
 
 * Summary: Server-Sent Events client for Python
-* Version: 1.9.0
+* Version: 2.1.1
 * Pypi: https://pypi.org/project/sseclient-py/
 * Homepage: None
 * Author: Maxime Petazzoni <maxime.petazzoni@bulix.org>
-* License: Apache Software License v2
 
 ### `tldextract`
 

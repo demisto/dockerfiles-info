@@ -1,9 +1,9 @@
-# `demisto/pymisp2:2.5.34.3.15744606`
+# `demisto/pymisp2:3.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 50.68 MB
-- Image ID: `sha256:ce67da8a6be9bb3700cb082541909a06b18e5dcc669d8a044c4f8a52d290ec26`
-- Created: `2026-12-11T02:04:07.435273372Z`
+- Image Size: 50.82 MB
+- Image ID: `sha256:9e00590f10a30bf58015783e473aa0e6cf4ea60a84f23d977db9172bfcc238aa`
+- Created: `2026-12-20T15:49:16.470824419Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/pymisp2:2.5.34.3.15744606`
+  - `DOCKER_IMAGE=demisto/pymisp2:3.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
-  - `org.opencontainers.image.version:2.5.34.3.15744606`
-  - `panw.builtby.pipeline:15746542`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:3.0.0.16085467`
+  - `panw.builtby.pipeline:16097046`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -136,11 +136,10 @@ No trust data is available
 ### `Deprecated`
 
 * Summary: Python @deprecated decorator to deprecate old python classes, functions or methods.
-* Version: 1.3.1
+* Version: 3.0.1
 * Pypi: https://pypi.org/project/Deprecated/
 * Homepage: None
 * Author: Laurent LAPORTE <laurent.laporte.pro@gmail.com>
-* License: MIT
 
 ### `easygui`
 
@@ -284,7 +283,7 @@ No trust data is available
 ### `pymisp`
 
 * Summary: Python API for MISP.
-* Version: 2.5.34.3
+* Version: 3.0.0
 * Pypi: https://pypi.org/project/pymisp/
 * Homepage: None
 * Author: Raphaël Vinot raphael.vinot@circl.lu
@@ -310,11 +309,10 @@ No trust data is available
 ### `python-dateutil`
 
 * Summary: Extensions to the standard Python datetime module
-* Version: 2.9.0.post0
+* Version: 4.0.0
 * Pypi: https://pypi.org/project/python-dateutil/
 * Homepage: None
 * Author: Gustavo Niemeyer <gustavo@niemeyer.net>
-* License: Dual License
 
 ### `pytz`
 
@@ -395,15 +393,6 @@ No trust data is available
 * Homepage: None
 * Author: Python Packaging Authority <distutils-sig@python.org>
 
-### `six`
-
-* Summary: Python 2 and 3 compatibility utilities
-* Version: 1.17.0
-* Pypi: https://pypi.org/project/six/
-* Homepage: https://github.com/benjaminp/six
-* Author: Benjamin Peterson benjamin@python.org
-* License :: OSI Approved :: MIT License
-
 ### `soupsieve`
 
 * Summary: A modern CSS selector implementation for Beautiful Soup.
@@ -432,7 +421,7 @@ No trust data is available
 ### `tzdata`
 
 * Summary: Provider of IANA time zone data
-* Version: 2026.6
+* Version: 2025.1
 * Pypi: https://pypi.org/project/tzdata/
 * Homepage: https://github.com/python/tzdata
 * Author: Python Software Foundation datetime-sig@python.org
@@ -450,7 +439,7 @@ No trust data is available
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.8.0
+* Version: 2.8.1
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>

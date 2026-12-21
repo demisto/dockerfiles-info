@@ -1,9 +1,9 @@
-# `demisto/demisto-sdk:1.39.16.15738041`
+# `demisto/demisto-sdk:1.39.17.16085467`
 
 ## Docker Metadata
-- Image Size: 692.27 MB
-- Image ID: `sha256:73bab3bca78f63f7e5e12078134ddf41e84b67e487682f304a7c9d23643fdb30`
-- Created: `2026-12-10T22:14:38.28566168Z`
+- Image Size: 693.00 MB
+- Image ID: `sha256:19c9cb1dd579cab9d0c896d428ec2b60072a3f776a5d7b5e1e96158c5e0f45d9`
+- Created: `2026-12-20T15:54:18.652080508Z`
 - Arch: `linux`/`amd64`
 - Command: `["demisto-sdk","--help"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/demisto-sdk:1.39.16.15738041`
+  - `DOCKER_IMAGE=demisto/demisto-sdk:1.39.17.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:51fe76b6794baa1d143b403e1ca9263e063438d8`
-  - `org.opencontainers.image.version:1.39.16.15738041`
-  - `panw.builtby.pipeline:15739894`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.39.17.16085467`
+  - `panw.builtby.pipeline:16097012`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -247,7 +247,7 @@ No trust data is available
 ### `demisto-sdk`
 
 * Summary: "A Python library for the Demisto SDK"
-* Version: 1.39.16
+* Version: 1.39.17
 * Pypi: https://pypi.org/project/demisto-sdk/
 * Homepage: None
 * Author: Demisto
@@ -1642,7 +1642,7 @@ No trust data is available
 * libtsan2:amd64	14.2.0-19
 * libubsan1:amd64	14.2.0-19
 * libudev1:amd64	257.13-1~deb13u1
-* libunbound8:amd64	1.26.2-0+deb13u1
+* libunbound8:amd64	1.26.3-0+deb13u1
 * libunistring5:amd64	1.3-2
 * libuuid1:amd64	2.41.5-0+deb13u1
 * libx11-6:amd64	2:1.8.12-1
@@ -1671,7 +1671,7 @@ No trust data is available
 * libz3-dev:amd64	4.13.3-1
 * libzstd-dev:amd64	1.5.7+dfsg-1+deb13u1
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
-* linux-libc-dev	6.12.121-1
+* linux-libc-dev	6.12.122-1
 * llvm	1:19.0-63
 * llvm-19	1:19.1.7-3+b1
 * llvm-19-dev	1:19.1.7-3+b1
@@ -1680,7 +1680,7 @@ No trust data is available
 * llvm-19-tools	1:19.1.7-3+b1
 * llvm-runtime:amd64	1:19.0-63
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2+deb13u1
+* login.defs	1:4.17.5-0+deb13u1
 * lsb-release	12.1-1
 * make	4.4.1-2
 * manpages	6.9.1-1
@@ -1696,7 +1696,7 @@ No trust data is available
 * openssh-client	1:10.0p1-7+deb13u4
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
-* passwd	1:4.17.4-2+deb13u1
+* passwd	1:4.17.5-0+deb13u1
 * patch	2.8-2+deb13u1
 * perl	5.40.1-6+deb13u1
 * perl-base	5.40.1-6+deb13u1

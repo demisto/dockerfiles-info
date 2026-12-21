@@ -1,9 +1,9 @@
-# `demisto/tesseract:1.0.0.15705143`
+# `demisto/tesseract:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 347.03 MB
-- Image ID: `sha256:f73a521d95361d712501002e067421f0eaea4a33e809206c230b7c7206df34d5`
-- Created: `2026-12-10T11:10:15.80769049Z`
+- Image Size: 349.25 MB
+- Image ID: `sha256:10298990ffe226709acaf01531783e373d926857c7bb6f67cbc2d4bbe5c571ea`
+- Created: `2026-12-20T15:57:44.380833067Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/tesseract:1.0.0.15705143`
+  - `DOCKER_IMAGE=demisto/tesseract:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
-  - `org.opencontainers.image.version:1.0.0.15705143`
-  - `panw.builtby.pipeline:15709847`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097076`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -370,9 +370,9 @@ No trust data is available
 * libgmp10:amd64	2:6.3.0+dfsg-3
 * libgnutls30t64:amd64	3.8.9-3+deb13u4
 * libgomp1:amd64	14.2.0-19
-* libheif-plugin-dav1d:amd64	1.23.6-2~deb13u1
-* libheif-plugin-libde265:amd64	1.23.6-2~deb13u1
-* libheif1:amd64	1.23.6-2~deb13u1
+* libheif-plugin-dav1d:amd64	1.23.7-2~deb13u1
+* libheif-plugin-libde265:amd64	1.23.7-2~deb13u1
+* libheif1:amd64	1.23.7-2~deb13u1
 * libhogweed6t64:amd64	3.10.1-1
 * libidn2-0:amd64	2.3.8-2
 * libjbig0:amd64	2.1-6.1+b2
@@ -436,7 +436,7 @@ No trust data is available
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * linux-sysctl-defaults	4.17~bpo13+1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2+deb13u1
+* login.defs	1:4.17.5-0+deb13u1
 * manpages	6.9.1-1
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
@@ -445,7 +445,7 @@ No trust data is available
 * netbase	6.5
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
-* passwd	1:4.17.4-2+deb13u1
+* passwd	1:4.17.5-0+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * publicsuffix	20250328.1952-0.1

@@ -1,9 +1,9 @@
-# `demisto/py3-tools:1.0.0.15755182`
+# `demisto/py3-tools:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 81.78 MB
-- Image ID: `sha256:384a0e5153fa500f267988f7adf5a11346f87e0346c0717c1f2ad3f2470ab554`
-- Created: `2026-12-11T14:54:21.168230863Z`
+- Image Size: 81.16 MB
+- Image ID: `sha256:47fab79a80bbe6e50140994df22db9540caf515df91dc6f06296c8318bf42346`
+- Created: `2026-12-20T15:52:10.238970212Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/py3-tools:1.0.0.15755182`
+  - `DOCKER_IMAGE=demisto/py3-tools:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:965decd464f2fed18d12cadcbb7151f6fec6f544`
-  - `org.opencontainers.image.version:1.0.0.15755182`
-  - `panw.builtby.pipeline:15756058`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097047`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -225,7 +225,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.2
+* Version: 51.0.1
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -277,7 +277,7 @@ No trust data is available
 ### `emoji`
 
 * Summary: Emoji for Python
-* Version: 2.15.0
+* Version: 2.16.0
 * Pypi: https://pypi.org/project/emoji/
 * Homepage: None
 * Author: Taehoon Kim <carpedm20@gmail.com>, Kevin Wurster <wursterk@gmail.com>
@@ -419,7 +419,7 @@ No trust data is available
 ### `httpx`
 
 * Summary: The next generation HTTP client.
-* Version: 0.28.1
+* Version: 0.29.0
 * Pypi: https://pypi.org/project/httpx/
 * Homepage: None
 * Author: Tom Christie <tom@tomchristie.com>
@@ -499,7 +499,7 @@ No trust data is available
 ### `mail-parser`
 
 * Summary: A tool that parses emails by enhancing the Python standard library, extracting all details into a comprehensive object.
-* Version: 4.8.0
+* Version: 4.15.0
 * Pypi: https://pypi.org/project/mail-parser/
 * Homepage: None
 * Author: Fedele Mantuano <mantuano.fedele@gmail.com>
@@ -507,7 +507,7 @@ No trust data is available
 ### `markdownify`
 
 * Summary: Convert HTML to markdown.
-* Version: 1.2.3
+* Version: 1.2.4
 * Pypi: https://pypi.org/project/markdownify/
 * Homepage: None
 * Author: Matthew Tretter <m@tthewwithanm.com>
@@ -603,11 +603,10 @@ No trust data is available
 ### `paho-mqtt`
 
 * Summary: MQTT version 5.0/3.1.1 client class
-* Version: 1.6.1
+* Version: 2.2.0
 * Pypi: https://pypi.org/project/paho-mqtt/
 * Homepage: None
 * Author: Roger Light <roger@atchoo.org>
-* License: Eclipse Public License v2.0 / Eclipse Distribution License v1.0
 
 ### `pip`
 
@@ -683,7 +682,7 @@ No trust data is available
 ### `pydantic`
 
 * Summary: Data validation using Python type hints
-* Version: 2.14.2
+* Version: 2.14.4
 * Pypi: https://pypi.org/project/pydantic/
 * Homepage: None
 * Author: Samuel Colvin <s@muelcolvin.com>, Eric Jolibois <em.jolibois@gmail.com>, Hasan Ramezani <hasan.r67@gmail.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, Terrence Dorsey <terry@pydantic.dev>, David Montague <david@pydantic.dev>, Serge Matveenko <lig@countzero.co>, Marcelo Trylesinski <marcelotryle@gmail.com>, Sydney Runkle <sydneymarierunkle@gmail.com>, David Hewitt <mail@davidhewitt.dev>, Alex Hall <alex.mojaki@gmail.com>, Victorien Plot <contact@vctrn.dev>
@@ -691,7 +690,7 @@ No trust data is available
 ### `pydantic_core`
 
 * Summary: Core functionality for Pydantic validation and serialization
-* Version: 2.50.2
+* Version: 2.50.5
 * Pypi: https://pypi.org/project/pydantic_core/
 * Homepage: https://github.com/pydantic/pydantic
 * Author: Samuel Colvin <s@muelcolvin.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, David Montague <david@pydantic.dev>, David Hewitt <mail@davidhewitt.dev>, Sydney Runkle <sydneymarierunkle@gmail.com>, Victorien Plot <contact@vctrn.dev>
@@ -725,11 +724,10 @@ No trust data is available
 ### `python-dateutil`
 
 * Summary: Extensions to the standard Python datetime module
-* Version: 2.9.0.post0
+* Version: 4.0.0
 * Pypi: https://pypi.org/project/python-dateutil/
 * Homepage: None
 * Author: Gustavo Niemeyer <gustavo@niemeyer.net>
-* License: Dual License
 
 ### `python-http-client`
 
@@ -743,7 +741,7 @@ No trust data is available
 ### `pytz`
 
 * Summary: World timezone definitions, modern and historical
-* Version: 2026.3.post1
+* Version: 2026.6
 * Pypi: https://pypi.org/project/pytz/
 * Homepage: http://pythonhosted.org/pytz
 * Author: Stuart Bishop stuart@stuartbishop.net
@@ -929,7 +927,7 @@ No trust data is available
 ### `tldextract`
 
 * Summary: Accurately separates a URL's subdomain, domain, and public suffix, using the Public Suffix List (PSL). By default, this includes the public ICANN TLDs and their exceptions. You can optionally support the Public Suffix List's private domains as well.
-* Version: 5.3.2
+* Version: 5.4.0
 * Pypi: https://pypi.org/project/tldextract/
 * Homepage: None
 * Author: John Kurkowski <john.kurkowski@gmail.com>

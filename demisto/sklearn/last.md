@@ -1,9 +1,9 @@
-# `demisto/sklearn:1.0.0.15744606`
+# `demisto/sklearn:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 283.99 MB
-- Image ID: `sha256:0f70387c4607038c0a9dcf17140e4a8bb0d447c3a1f11a1ce775c3292b4e2186`
-- Created: `2026-12-11T02:03:17.574607411Z`
+- Image Size: 284.60 MB
+- Image ID: `sha256:959d0dfb2aac09d3ce8ffedc1f1d5b04608f73eee4600249e34d36e988f5f50f`
+- Created: `2026-12-20T16:00:55.044252912Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/sklearn:1.0.0.15744606`
+  - `DOCKER_IMAGE=demisto/sklearn:1.0.0.16085467`
   - `NLTK_DATA=/ml/nltk_data`
   - `OPENBLAS_NUM_THREADS=1`
   - `OMP_NUM_THREADS=4`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
-  - `org.opencontainers.image.version:1.0.0.15744606`
-  - `panw.builtby.pipeline:15746551`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097071`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -87,11 +87,10 @@ No trust data is available
 ### `cloudpickle`
 
 * Summary: Pickler class to extend the standard pickle.Pickler functionality
-* Version: 3.1.2
+* Version: 3.1.3
 * Pypi: https://pypi.org/project/cloudpickle/
 * Homepage: None
 * Author: The cloudpickle developer team <cloudpipe@googlegroups.com>
-* License: BSD-3-Clause
 
 ### `dateparser`
 
@@ -199,7 +198,7 @@ No trust data is available
 ### `narwhals`
 
 * Summary: Extremely lightweight compatibility layer between dataframe libraries
-* Version: 2.28.0
+* Version: 2.31.0
 * Pypi: https://pypi.org/project/narwhals/
 * Homepage: None
 * Author: Marco Gorelli Marco Gorelli <hello_narwhals@proton.me>
@@ -336,7 +335,7 @@ No trust data is available
 ### `scikit-learn`
 
 * Summary: A set of python modules for machine learning and data mining
-* Version: 1.9.1
+* Version: 1.10.0
 * Pypi: https://pypi.org/project/scikit-learn/
 * Homepage: None
 * Author: None

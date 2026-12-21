@@ -1,9 +1,9 @@
-# `demisto/sane-pdf-reports:1.0.0.15566618`
+# `demisto/sane-pdf-reports:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 963.74 MB
-- Image ID: `sha256:5cc28b3a3cf53b717ba3543ddc2fbf8ac9a540f5221987a84435477c2a95c80b`
-- Created: `2026-12-07T12:59:50.7853444Z`
+- Image Size: 959.13 MB
+- Image ID: `sha256:86f6a0647394a2e05841303e953d1f435ed8011481b6382f74b75ef549f98811`
+- Created: `2026-12-20T15:58:56.061666425Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.11`
   - `PYTHON_SHA256=c30bb24b7f1e9a19b11b55a546434f74e739bb4c271a3e3a80ff4380d49f7adb`
-  - `DOCKER_IMAGE=demisto/sane-pdf-reports:1.0.0.15566618`
+  - `DOCKER_IMAGE=demisto/sane-pdf-reports:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:32982c4bc471b9f9f0e06811dd749f72373f1067`
-  - `org.opencontainers.image.version:1.0.0.15566618`
-  - `panw.builtby.pipeline:15567996`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097043`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -87,7 +87,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 3.32.4
+* Version: 4.3.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -156,7 +156,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -236,7 +236,7 @@ No trust data is available
 ### `setuptools`
 
 * Summary: Most extensible Python build backend with support for C/C++ extension modules
-* Version: 84.0.0
+* Version: 84.2.1
 * Pypi: https://pypi.org/project/setuptools/
 * Homepage: None
 * Author: Python Packaging Authority <distutils-sig@python.org>

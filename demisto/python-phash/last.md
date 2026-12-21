@@ -1,9 +1,9 @@
-# `demisto/python-phash:1.0.0.15637497`
+# `demisto/python-phash:1.0.0.16085467`
 
 ## Docker Metadata
-- Image Size: 144.18 MB
-- Image ID: `sha256:bfda286e7ca7d749dff5127f7e96d608119bbc5d8697e85deca88a63594f2211`
-- Created: `2026-12-08T21:53:39.566666125Z`
+- Image Size: 144.22 MB
+- Image ID: `sha256:7a0ff52d1450a76433296a5a8ad95e45716eaea75ac7606e3d4069b181419894`
+- Created: `2026-12-20T15:50:37.025396115Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/python-phash:1.0.0.15637497`
+  - `DOCKER_IMAGE=demisto/python-phash:1.0.0.16085467`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:e8faaf3dca37e323ed1942620dd75452b27b26af`
-  - `org.opencontainers.image.version:1.0.0.15637497`
-  - `panw.builtby.pipeline:15639223`
+  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
+  - `org.opencontainers.image.version:1.0.0.16085467`
+  - `panw.builtby.pipeline:16097042`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -190,7 +190,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
