@@ -1,9 +1,9 @@
-# `demisto/ssdeep:1.0.0.16085467`
+# `demisto/ssdeep:1.0.0.16159732`
 
 ## Docker Metadata
-- Image Size: 68.29 MB
-- Image ID: `sha256:539dcadf728c152c83a42b0842fe33b4948ea9bda98bd6f8e2cee2b96cdd9dd1`
-- Created: `2026-12-20T15:56:47.613942489Z`
+- Image Size: 57.47 MB
+- Image ID: `sha256:37c43ffa94f89f3564e14c9e6ff12eccaee8a6f6a7a385339212ad54f1f5b06e`
+- Created: `2026-12-22T04:48:11.088537022Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/ssdeep:1.0.0.16085467`
+  - `DOCKER_IMAGE=demisto/ssdeep:1.0.0.16159732`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:1.0.0.16085467`
-  - `panw.builtby.pipeline:16097048`
+  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
+  - `org.opencontainers.image.version:1.0.0.16159732`
+  - `panw.builtby.pipeline:16163727`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -200,7 +200,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -379,7 +379,7 @@ No trust data is available
 * libxxhash0:amd64	0.8.3-2
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2+deb13u1
+* login.defs	1:4.17.5-0+deb13u1
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
 * ncurses-base	6.5+20250216-2
@@ -387,7 +387,7 @@ No trust data is available
 * netbase	6.5
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
-* passwd	1:4.17.4-2+deb13u1
+* passwd	1:4.17.5-0+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * readline-common	8.2-6

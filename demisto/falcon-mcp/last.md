@@ -1,9 +1,9 @@
-# `demisto/falcon-mcp:1.0.0.16085467`
+# `demisto/falcon-mcp:1.0.0.16131418`
 ## 🔴 IMPORTANT: This image is deprecated 🔴
 ## Docker Metadata
 - Image Size: 49.33 MB
-- Image ID: `sha256:58f955d12dec27bd203ed2c736a494a2ae0df4cc560d9d7d265d9c8edd538648`
-- Created: `2026-12-20T15:55:56.976732303Z`
+- Image ID: `sha256:47c0855f75288abee301411cbb16c83931e5c6b60551dfefd72d3bbd5c5a6486`
+- Created: `2026-12-21T16:40:09.290686048Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,15 +12,15 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/falcon-mcp:1.0.0.16085467`
+  - `DOCKER_IMAGE=demisto/falcon-mcp:1.0.0.16131418`
   - `DEPRECATED_IMAGE=true`
   - `DEPRECATED_REASON=Image not in use by any content item.`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:1.0.0.16085467`
-  - `panw.builtby.pipeline:16097010`
+  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
+  - `org.opencontainers.image.version:1.0.0.16131418`
+  - `panw.builtby.pipeline:16144367`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

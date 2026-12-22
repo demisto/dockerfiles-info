@@ -1,9 +1,9 @@
-# `demisto/python3-deb-bullseye:3.12.11.16085467`
+# `demisto/python3-deb-bullseye:3.12.11.16131418`
 
 ## Docker Metadata
 - Image Size: 75.34 MB
-- Image ID: `sha256:c50ad6a515109a10c30e2915714d7ab4765d41bb02467c585e1e00a88125ba58`
-- Created: `2026-12-20T15:59:37.394460546Z`
+- Image ID: `sha256:1131bf17d342a7a518e692a0557dd2ca69016a7b871a71bf22847a34efc86257`
+- Created: `2026-12-21T16:36:29.70559893Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.11`
   - `PYTHON_SHA256=c30bb24b7f1e9a19b11b55a546434f74e739bb4c271a3e3a80ff4380d49f7adb`
-  - `DOCKER_IMAGE=demisto/python3-deb-bullseye:3.12.11.16085467`
+  - `DOCKER_IMAGE=demisto/python3-deb-bullseye:3.12.11.16131418`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:3.12.11.16085467`
-  - `panw.builtby.pipeline:16097061`
+  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
+  - `org.opencontainers.image.version:3.12.11.16131418`
+  - `panw.builtby.pipeline:16144425`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

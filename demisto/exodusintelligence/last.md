@@ -1,9 +1,9 @@
-# `demisto/exodusintelligence:1.0.0.16085467`
+# `demisto/exodusintelligence:1.0.0.16131418`
 
 ## Docker Metadata
 - Image Size: 70.67 MB
-- Image ID: `sha256:eee0b9c174608ea48934fc7bcb6df64c02f25550d3d66f9c0a4f1d3e8beb446f`
-- Created: `2026-12-20T15:56:18.904362439Z`
+- Image ID: `sha256:0c61a29dcd8279406f8e36c84c05c619351a63759b35cefa34a2c85ab3a7a857`
+- Created: `2026-12-21T16:20:37.171214747Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/exodusintelligence:1.0.0.16085467`
+  - `DOCKER_IMAGE=demisto/exodusintelligence:1.0.0.16131418`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:1.0.0.16085467`
-  - `panw.builtby.pipeline:16097065`
+  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
+  - `org.opencontainers.image.version:1.0.0.16131418`
+  - `panw.builtby.pipeline:16144357`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

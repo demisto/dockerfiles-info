@@ -1,9 +1,9 @@
-# `demisto/py-ews:5.6.0.15637497`
+# `demisto/py-ews:5.6.1.16159732`
 
 ## Docker Metadata
-- Image Size: 140.29 MB
-- Image ID: `sha256:fa1ef1338e43430a081c0ed2cf05c9553ba4516cb2066b4ade27cd643f355e3a`
-- Created: `2026-12-08T21:53:14.428180512Z`
+- Image Size: 130.62 MB
+- Image ID: `sha256:1730796c1d703bd1a3b78617be8d309120a5ece7a163ea7fca16f6f9d7159516`
+- Created: `2026-12-22T04:48:30.303272294Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/py-ews:5.6.0.15637497`
+  - `DOCKER_IMAGE=demisto/py-ews:5.6.1.16159732`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:e8faaf3dca37e323ed1942620dd75452b27b26af`
-  - `org.opencontainers.image.version:5.6.0.15637497`
-  - `panw.builtby.pipeline:15639226`
+  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
+  - `org.opencontainers.image.version:5.6.1.16159732`
+  - `panw.builtby.pipeline:16163710`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -96,7 +96,7 @@ No trust data is available
 ### `charset-normalizer`
 
 * Summary: The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.
-* Version: 3.5.2
+* Version: 3.5.3
 * Pypi: https://pypi.org/project/charset-normalizer/
 * Homepage: None
 * Author: "Ahmed R. TAHRI" <tahri.ahmed@proton.me>
@@ -139,7 +139,7 @@ No trust data is available
 ### `distlib`
 
 * Summary: Distribution utilities
-* Version: 0.4.4
+* Version: 0.4.5
 * Pypi: https://pypi.org/project/distlib/
 * Homepage: https://github.com/pypa/distlib
 * Author: Vinay Sajip vinay_sajip@red-dove.com
@@ -166,7 +166,7 @@ No trust data is available
 ### `exchangelib`
 
 * Summary: Client for Microsoft Exchange Web Services (EWS)
-* Version: 5.6.0
+* Version: 5.6.1
 * Pypi: https://pypi.org/project/exchangelib/
 * Homepage: None
 * Author: Erik Cederstrand <erik@cederstrand.dk>
@@ -236,7 +236,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -323,7 +323,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -332,7 +332,7 @@ No trust data is available
 ### `platformdirs`
 
 * Summary: A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`.
-* Version: 4.14.9
+* Version: 4.16.0
 * Pypi: https://pypi.org/project/platformdirs/
 * Homepage: None
 * Author: None
@@ -374,7 +374,7 @@ No trust data is available
 ### `pyspnego`
 
 * Summary: Windows Negotiate Authentication Client and Server
-* Version: 0.12.4
+* Version: 0.13.0
 * Pypi: https://pypi.org/project/pyspnego/
 * Homepage: None
 * Author: Jordan Borean <jborean93@gmail.com>
@@ -390,7 +390,7 @@ No trust data is available
 ### `python-discovery`
 
 * Summary: Python interpreter discovery
-* Version: 1.9.10
+* Version: 1.9.15
 * Pypi: https://pypi.org/project/python-discovery/
 * Homepage: None
 * Author: None
@@ -407,7 +407,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -528,7 +528,7 @@ No trust data is available
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.8.0
+* Version: 2.8.1
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>
@@ -536,7 +536,7 @@ No trust data is available
 ### `virtualenv`
 
 * Summary: Virtual Python Environment builder
-* Version: 21.16.0
+* Version: 21.19.0
 * Pypi: https://pypi.org/project/virtualenv/
 * Homepage: None
 * Author: None
@@ -632,7 +632,7 @@ No trust data is available
 * libxxhash0:amd64	0.8.3-2
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2+deb13u1
+* login.defs	1:4.17.5-0+deb13u1
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
 * ncurses-base	6.5+20250216-2
@@ -640,7 +640,7 @@ No trust data is available
 * netbase	6.5
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
-* passwd	1:4.17.4-2+deb13u1
+* passwd	1:4.17.5-0+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * readline-common	8.2-6

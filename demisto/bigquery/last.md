@@ -1,9 +1,9 @@
-# `demisto/bigquery:1.0.0.16085467`
+# `demisto/bigquery:1.0.0.16131418`
 
 ## Docker Metadata
 - Image Size: 86.81 MB
-- Image ID: `sha256:1dc90565c896476d680d28124d5b70951e96e307f113ed2272d7f65320fc180a`
-- Created: `2026-12-20T15:48:39.959331706Z`
+- Image ID: `sha256:cbe16fd5a4621e157a604688bded19840508fd762748793005ef2e0269145c6f`
+- Created: `2026-12-21T16:26:47.439242573Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/bigquery:1.0.0.16085467`
+  - `DOCKER_IMAGE=demisto/bigquery:1.0.0.16131418`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:1.0.0.16085467`
-  - `panw.builtby.pipeline:16097003`
+  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
+  - `org.opencontainers.image.version:1.0.0.16131418`
+  - `panw.builtby.pipeline:16144347`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

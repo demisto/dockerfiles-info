@@ -1,9 +1,9 @@
-# `demisto/ml:1.0.0.16085467`
+# `demisto/ml:1.0.0.16159732`
 
 ## Docker Metadata
-- Image Size: 1053.82 MB
-- Image ID: `sha256:b1aacbfcfa3986bf26d5fc59e6f5550cffa46637e085a4b44b5bc306b017cf0f`
-- Created: `2026-12-20T15:54:52.943681486Z`
+- Image Size: 1042.76 MB
+- Image ID: `sha256:04c759c0dcb10bdbbfec2f0d526dfac8360de609003abc8c7e7e8f3ebc8abaef`
+- Created: `2026-12-22T04:41:21.702563838Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/ml:1.0.0.16085467`
+  - `DOCKER_IMAGE=demisto/ml:1.0.0.16159732`
   - `HF_HOME=/ml/.cache`
   - `NLTK_DATA=/ml/nltk_data`
   - `MPLCONFIGDIR=/ml/matplotlib`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:1.0.0.16085467`
-  - `panw.builtby.pipeline:16097027`
+  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
+  - `org.opencontainers.image.version:1.0.0.16159732`
+  - `panw.builtby.pipeline:16163707`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -224,7 +224,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.6.1
+* Version: 4.6.2
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -979,7 +979,7 @@ No trust data is available
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.8.0
+* Version: 2.8.1
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>

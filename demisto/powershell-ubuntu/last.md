@@ -1,9 +1,9 @@
-# `demisto/powershell-ubuntu:7.5.0.16085467`
+# `demisto/powershell-ubuntu:7.5.0.16131418`
 
 ## Docker Metadata
 - Image Size: 194.26 MB
-- Image ID: `sha256:2b3855cee20f7459c8c0dc62e8af3fa0060462f6106b7d86fc24c044d7a76f8a`
-- Created: `2026-12-20T15:52:44.553214898Z`
+- Image ID: `sha256:19db1e940b2fe7f6fe6ab4b00515e2b3fcd5b67cd872d61e48f3716e20af1411`
+- Created: `2026-12-21T16:28:11.565577423Z`
 - Arch: `linux`/`amd64`
 - Command: `["pwsh-preview"]`
 - Environment:
@@ -14,7 +14,7 @@
   - `PS_INSTALL_FOLDER=/opt/microsoft/powershell/7`
   - `PSModuleAnalysisCachePath=/var/cache/microsoft/powershell/PSModuleAnalysisCache/ModuleAnalysisCache`
   - `POWERSHELL_DISTRIBUTION_CHANNEL=PSDocker-Ubuntu-22.04`
-  - `DOCKER_IMAGE=demisto/powershell-ubuntu:7.5.0.16085467`
+  - `DOCKER_IMAGE=demisto/powershell-ubuntu:7.5.0.16131418`
 - Labels:
   - `com.visualstudio.mscodehub.image.build.buildnumber:PSDocker-Build-561111-version_v7.5.0_channel_stable_01`
   - `com.visualstudio.mscodehub.image.build.builduri:vstfs:///Build/Build/561111`
@@ -28,9 +28,9 @@
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
   - `org.opencontainers.image.ref.name:ubuntu`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:7.5.0.16085467`
-  - `panw.builtby.pipeline:16097034`
+  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
+  - `org.opencontainers.image.version:7.5.0.16131418`
+  - `panw.builtby.pipeline:16144409`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -107,14 +107,14 @@ No trust data is available
 * libgmp10:amd64	2:6.2.1+dfsg-3ubuntu1
 * libgnutls30:amd64	3.7.3-4ubuntu1.9
 * libgpg-error0:amd64	1.43-3
-* libgssapi-krb5-2:amd64	1.19.2-2ubuntu0.12
+* libgssapi-krb5-2:amd64	1.19.2-2ubuntu0.13
 * libhogweed6:amd64	3.7.3-1build2
 * libicu70:amd64	70.1-2ubuntu1.2
 * libidn2-0:amd64	2.3.2-2build1
-* libk5crypto3:amd64	1.19.2-2ubuntu0.12
+* libk5crypto3:amd64	1.19.2-2ubuntu0.13
 * libkeyutils1:amd64	1.6.1-2ubuntu3
-* libkrb5-3:amd64	1.19.2-2ubuntu0.12
-* libkrb5support0:amd64	1.19.2-2ubuntu0.12
+* libkrb5-3:amd64	1.19.2-2ubuntu0.13
+* libkrb5support0:amd64	1.19.2-2ubuntu0.13
 * liblttng-ust1:amd64	2.13.1-1ubuntu1
 * liblttng-ust-common1:amd64	2.13.1-1ubuntu1
 * liblttng-ust-ctl5:amd64	2.13.1-1ubuntu1

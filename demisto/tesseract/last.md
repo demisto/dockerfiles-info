@@ -1,9 +1,9 @@
-# `demisto/tesseract:1.0.0.16085467`
+# `demisto/tesseract:1.0.0.16159732`
 
 ## Docker Metadata
-- Image Size: 349.25 MB
-- Image ID: `sha256:10298990ffe226709acaf01531783e373d926857c7bb6f67cbc2d4bbe5c571ea`
-- Created: `2026-12-20T15:57:44.380833067Z`
+- Image Size: 337.70 MB
+- Image ID: `sha256:df6075da5431db70658c7f3179e964f1b57a5d0bc154132426cd5f82666ff1a7`
+- Created: `2026-12-22T04:56:39.520194104Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/tesseract:1.0.0.16085467`
+  - `DOCKER_IMAGE=demisto/tesseract:1.0.0.16159732`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:1.0.0.16085467`
-  - `panw.builtby.pipeline:16097076`
+  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
+  - `org.opencontainers.image.version:1.0.0.16159732`
+  - `panw.builtby.pipeline:16163737`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -200,7 +200,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net

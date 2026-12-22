@@ -1,9 +1,9 @@
-# `demisto/qrcode:1.0.0.15705143`
+# `demisto/qrcode:1.0.0.16159732`
 
 ## Docker Metadata
-- Image Size: 256.88 MB
-- Image ID: `sha256:deec083503e2d50c3b67301b261154fdd67add115c58f243844588bdb65b9a3d`
-- Created: `2026-12-10T11:11:22.858695098Z`
+- Image Size: 257.69 MB
+- Image ID: `sha256:12ef5af4995bec14ebfcde9c8956f042b7d75de8baa47d5a20e092053b2c7fab`
+- Created: `2026-12-22T04:44:14.245192525Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/qrcode:1.0.0.15705143`
+  - `DOCKER_IMAGE=demisto/qrcode:1.0.0.16159732`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:f376fe43d9b416bef53ae9c0e189c9c801777e30`
-  - `org.opencontainers.image.version:1.0.0.15705143`
-  - `panw.builtby.pipeline:15709854`
+  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
+  - `org.opencontainers.image.version:1.0.0.16159732`
+  - `panw.builtby.pipeline:16163712`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -209,7 +209,7 @@ No trust data is available
 ### `platformdirs`
 
 * Summary: A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`.
-* Version: 4.14.10
+* Version: 4.16.0
 * Pypi: https://pypi.org/project/platformdirs/
 * Homepage: None
 * Author: None
@@ -234,7 +234,7 @@ No trust data is available
 ### `python-discovery`
 
 * Summary: Python interpreter discovery
-* Version: 1.9.11
+* Version: 1.9.15
 * Pypi: https://pypi.org/project/python-discovery/
 * Homepage: None
 * Author: None
@@ -362,7 +362,7 @@ No trust data is available
 ### `virtualenv`
 
 * Summary: Virtual Python Environment builder
-* Version: 21.17.2
+* Version: 21.19.0
 * Pypi: https://pypi.org/project/virtualenv/
 * Homepage: None
 * Author: None
@@ -509,7 +509,7 @@ No trust data is available
 * libzbar0t64:amd64	0.23.93-8
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2+deb13u1
+* login.defs	1:4.17.5-0+deb13u1
 * mawk	1.3.4.20250131-1
 * mesa-libgallium:amd64	25.0.7-2+deb13u1
 * mount	2.41.5-0+deb13u1
@@ -518,7 +518,7 @@ No trust data is available
 * netbase	6.5
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
-* passwd	1:4.17.4-2+deb13u1
+* passwd	1:4.17.5-0+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * readline-common	8.2-6

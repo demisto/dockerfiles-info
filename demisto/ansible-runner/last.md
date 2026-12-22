@@ -1,9 +1,9 @@
-# `demisto/ansible-runner:1.0.0.16085467`
+# `demisto/ansible-runner:1.0.0.16159732`
 
 ## Docker Metadata
-- Image Size: 276.34 MB
-- Image ID: `sha256:8380ddff0f9f254bc540bf575c82f4b2103ad1531053793e4d1648d06e02fb2f`
-- Created: `2026-12-20T15:57:07.298409Z`
+- Image Size: 288.20 MB
+- Image ID: `sha256:1551d9d21e667238169f3dec898bdcf53f1addc404c59dde900f16edc01f1050`
+- Created: `2026-12-22T04:45:01.10950172Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/ansible-runner:1.0.0.16085467`
+  - `DOCKER_IMAGE=demisto/ansible-runner:1.0.0.16159732`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:1.0.0.16085467`
-  - `panw.builtby.pipeline:16097006`
+  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
+  - `org.opencontainers.image.version:1.0.0.16159732`
+  - `panw.builtby.pipeline:16163671`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -251,17 +251,25 @@ No trust data is available
 ### `azure-cli-core`
 
 * Summary: Microsoft Azure Command-Line Tools Core Module
-* Version: 2.0.31
+* Version: 2.94.1
 * Pypi: https://pypi.org/project/azure-cli-core/
 * Homepage: None
 * Author: Microsoft Corporation <azpycli@microsoft.com>
-* License: MIT
 
 ### `azure-cli-nspkg`
 
 * Summary: Microsoft Azure CLI Namespace Package
 * Version: 3.0.2
 * Pypi: https://pypi.org/project/azure-cli-nspkg/
+* Homepage: https://github.com/Azure/azure-cli
+* Author: Microsoft Corporation azpycli@microsoft.com
+* License :: OSI Approved :: MIT License
+
+### `azure-cli-telemetry`
+
+* Summary: Microsoft Azure CLI Telemetry Package
+* Version: 1.1.0
+* Pypi: https://pypi.org/project/azure-cli-telemetry/
 * Homepage: https://github.com/Azure/azure-cli
 * Author: Microsoft Corporation azpycli@microsoft.com
 * License :: OSI Approved :: MIT License
@@ -273,6 +281,15 @@ No trust data is available
 * Pypi: https://pypi.org/project/azure-common/
 * Homepage: https://github.com/Azure/azure-sdk-for-python
 * Author: Microsoft Corporation azpysdkhelp@microsoft.com
+* License :: OSI Approved :: MIT License
+
+### `azure-containerregistry`
+
+* Summary: Microsoft Azure Azure Container Registry Client Library for Python
+* Version: 1.2.0
+* Pypi: https://pypi.org/project/azure-containerregistry/
+* Homepage: https://github.com/Azure/azure-sdk-for-python
+* Author: Microsoft Corporation azuresdkengsysadmins@microsoft.com
 * License :: OSI Approved :: MIT License
 
 ### `azure-core`
@@ -303,16 +320,51 @@ No trust data is available
 ### `azure-keyvault`
 
 * Summary: Microsoft Azure Key Vault Client Libraries for Python
-* Version: 1.0.0a1
+* Version: 4.2.0
 * Pypi: https://pypi.org/project/azure-keyvault/
 * Homepage: https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/keyvault/azure-keyvault
 * Author: Microsoft Corporation azurekeyvault@microsoft.com
 * License :: OSI Approved :: MIT License
 
+### `azure-keyvault-certificates`
+
+* Summary: Microsoft Corporation Key Vault Certificates Client Library for Python
+* Version: 4.12.0
+* Pypi: https://pypi.org/project/azure-keyvault-certificates/
+* Homepage: None
+* Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
+* License :: OSI Approved :: MIT License
+
+### `azure-keyvault-keys`
+
+* Summary: Microsoft Corporation Azure Key Vault Keys Client Library for Python
+* Version: 4.12.0
+* Pypi: https://pypi.org/project/azure-keyvault-keys/
+* Homepage: None
+* Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
+
+### `azure-keyvault-secrets`
+
+* Summary: Microsoft Corporation Key Vault Secrets Client Library for Python
+* Version: 4.12.0
+* Pypi: https://pypi.org/project/azure-keyvault-secrets/
+* Homepage: None
+* Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
+* License :: OSI Approved :: MIT License
+
+### `azure-keyvault-securitydomain`
+
+* Summary: Microsoft Corporation Azure Keyvault Securitydomain Client Library for Python
+* Version: 1.0.0b1
+* Pypi: https://pypi.org/project/azure-keyvault-securitydomain/
+* Homepage: None
+* Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
+* License: MIT License
+
 ### `azure-mgmt-apimanagement`
 
 * Summary: Microsoft Azure API Management Client Library for Python
-* Version: 0.2.0
+* Version: 4.0.1
 * Pypi: https://pypi.org/project/azure-mgmt-apimanagement/
 * Homepage: https://github.com/Azure/azure-sdk-for-python
 * Author: Microsoft Corporation azpysdkhelp@microsoft.com
@@ -321,7 +373,7 @@ No trust data is available
 ### `azure-mgmt-authorization`
 
 * Summary: Microsoft Azure Authorization Management Client Library for Python
-* Version: 0.51.1
+* Version: 4.0.0
 * Pypi: https://pypi.org/project/azure-mgmt-authorization/
 * Homepage: https://github.com/Azure/azure-sdk-for-python
 * Author: Microsoft Corporation azpysdkhelp@microsoft.com
@@ -330,7 +382,7 @@ No trust data is available
 ### `azure-mgmt-automation`
 
 * Summary: Microsoft Azure Automation Management Client Library for Python
-* Version: 0.1.1
+* Version: 1.1.0b4
 * Pypi: https://pypi.org/project/azure-mgmt-automation/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -339,7 +391,7 @@ No trust data is available
 ### `azure-mgmt-batch`
 
 * Summary: Microsoft Azure Batch Management Client Library for Python
-* Version: 5.0.1
+* Version: 17.3.0
 * Pypi: https://pypi.org/project/azure-mgmt-batch/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -348,7 +400,7 @@ No trust data is available
 ### `azure-mgmt-cdn`
 
 * Summary: Microsoft Azure Cdn Management Client Library for Python
-* Version: 3.0.0
+* Version: 13.1.1
 * Pypi: https://pypi.org/project/azure-mgmt-cdn/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -365,7 +417,7 @@ No trust data is available
 ### `azure-mgmt-containerinstance`
 
 * Summary: Microsoft Azure Containerinstance Management Client Library for Python
-* Version: 1.4.0
+* Version: 10.1.0
 * Pypi: https://pypi.org/project/azure-mgmt-containerinstance/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -374,7 +426,7 @@ No trust data is available
 ### `azure-mgmt-containerregistry`
 
 * Summary: Microsoft Azure Containerregistry Management Client Library for Python
-* Version: 2.8.0
+* Version: 10.3.0
 * Pypi: https://pypi.org/project/azure-mgmt-containerregistry/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -408,7 +460,7 @@ No trust data is available
 ### `azure-mgmt-datafactory`
 
 * Summary: Microsoft Azure Datafactory Management Client Library for Python
-* Version: 2.0.0
+* Version: 9.0.0
 * Pypi: https://pypi.org/project/azure-mgmt-datafactory/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -417,7 +469,7 @@ No trust data is available
 ### `azure-mgmt-devtestlabs`
 
 * Summary: Microsoft Azure Devtestlabs Management Client Library for Python
-* Version: 4.0.0
+* Version: 10.0.0b2
 * Pypi: https://pypi.org/project/azure-mgmt-devtestlabs/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com> License-Expression: MIT
@@ -435,7 +487,7 @@ No trust data is available
 ### `azure-mgmt-eventhub`
 
 * Summary: Microsoft Azure Eventhub Management Client Library for Python
-* Version: 2.0.0
+* Version: 11.1.0
 * Pypi: https://pypi.org/project/azure-mgmt-eventhub/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -444,15 +496,16 @@ No trust data is available
 ### `azure-mgmt-hdinsight`
 
 * Summary: Microsoft Azure Hdinsight Management Client Library for Python
-* Version: 9.0.1
+* Version: 9.1.0b1
 * Pypi: https://pypi.org/project/azure-mgmt-hdinsight/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com> License-Expression: MIT
+* License: MIT License
 
 ### `azure-mgmt-iothub`
 
 * Summary: Microsoft Azure Iothub Management Client Library for Python
-* Version: 0.7.0
+* Version: 3.0.0
 * Pypi: https://pypi.org/project/azure-mgmt-iothub/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -478,7 +531,7 @@ No trust data is available
 ### `azure-mgmt-managedservices`
 
 * Summary: Microsoft Azure Managedservices Management Client Library for Python
-* Version: 1.0.0
+* Version: 7.0.0b2
 * Pypi: https://pypi.org/project/azure-mgmt-managedservices/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com> License-Expression: MIT
@@ -487,7 +540,7 @@ No trust data is available
 ### `azure-mgmt-managementgroups`
 
 * Summary: Microsoft Azure Managementgroups Management Client Library for Python
-* Version: 0.2.0
+* Version: 1.1.0b2
 * Pypi: https://pypi.org/project/azure-mgmt-managementgroups/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -496,7 +549,7 @@ No trust data is available
 ### `azure-mgmt-marketplaceordering`
 
 * Summary: Microsoft Azure Marketplaceordering Management Client Library for Python
-* Version: 0.1.0
+* Version: 1.2.0b2
 * Pypi: https://pypi.org/project/azure-mgmt-marketplaceordering/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com> License-Expression: MIT
@@ -511,6 +564,15 @@ No trust data is available
 * Author: Microsoft Corporation azpysdkhelp@microsoft.com
 * License :: OSI Approved :: MIT License
 
+### `azure-mgmt-mysqlflexibleservers`
+
+* Summary: Microsoft Azure Mysqlflexibleservers Management Client Library for Python
+* Version: 1.0.0b3
+* Pypi: https://pypi.org/project/azure-mgmt-mysqlflexibleservers/
+* Homepage: None
+* Author: Microsoft Corporation <azpysdkhelp@microsoft.com> License-Expression: MIT
+* License: MIT License
+
 ### `azure-mgmt-network`
 
 * Summary: Microsoft Azure Network Management Client Library for Python
@@ -522,7 +584,7 @@ No trust data is available
 ### `azure-mgmt-notificationhubs`
 
 * Summary: Microsoft Azure Notification Hubs Management Client Library for Python
-* Version: 7.0.0
+* Version: 8.1.0b1
 * Pypi: https://pypi.org/project/azure-mgmt-notificationhubs/
 * Homepage: https://github.com/Azure/azure-sdk-for-python
 * Author: Microsoft Corporation azpysdkhelp@microsoft.com
@@ -531,16 +593,25 @@ No trust data is available
 ### `azure-mgmt-nspkg`
 
 * Summary: Microsoft Azure Resource Management Namespace Package [Internal]
-* Version: 2.0.0
+* Version: 3.0.2
 * Pypi: https://pypi.org/project/azure-mgmt-nspkg/
 * Homepage: https://github.com/Azure/azure-sdk-for-python
 * Author: Microsoft Corporation azpysdkhelp@microsoft.com
 * License :: OSI Approved :: MIT License
 
+### `azure-mgmt-postgresqlflexibleservers`
+
+* Summary: Microsoft Azure Postgresqlflexibleservers Management Client Library for Python
+* Version: 1.1.0
+* Pypi: https://pypi.org/project/azure-mgmt-postgresqlflexibleservers/
+* Homepage: None
+* Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
+* License: MIT License
+
 ### `azure-mgmt-privatedns`
 
 * Summary: Microsoft Azure Privatedns Management Client Library for Python
-* Version: 0.1.0
+* Version: 1.2.0
 * Pypi: https://pypi.org/project/azure-mgmt-privatedns/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -583,8 +654,26 @@ No trust data is available
 ### `azure-mgmt-resource`
 
 * Summary: Microsoft Azure Resource Management Client Library for Python
-* Version: 10.2.0
+* Version: 23.2.0
 * Pypi: https://pypi.org/project/azure-mgmt-resource/
+* Homepage: None
+* Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
+* License: MIT License
+
+### `azure-mgmt-resourcegraph`
+
+* Summary: Microsoft Azure Resourcegraph Management Client Library for Python
+* Version: 8.1.0b3
+* Pypi: https://pypi.org/project/azure-mgmt-resourcegraph/
+* Homepage: None
+* Author: Microsoft Corporation <azpysdkhelp@microsoft.com> License-Expression: MIT
+* License: MIT License
+
+### `azure-mgmt-resourcehealth`
+
+* Summary: Microsoft Azure Resourcehealth Management Client Library for Python
+* Version: 1.0.0b6
+* Pypi: https://pypi.org/project/azure-mgmt-resourcehealth/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
 * License: MIT License
@@ -610,7 +699,7 @@ No trust data is available
 ### `azure-mgmt-sql`
 
 * Summary: Microsoft Azure Sql Management Client Library for Python
-* Version: 3.0.1
+* Version: 4.0.0b19
 * Pypi: https://pypi.org/project/azure-mgmt-sql/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -628,7 +717,7 @@ No trust data is available
 ### `azure-mgmt-trafficmanager`
 
 * Summary: Microsoft Azure Trafficmanager Management Client Library for Python
-* Version: 0.51.0
+* Version: 1.1.0
 * Pypi: https://pypi.org/project/azure-mgmt-trafficmanager/
 * Homepage: None
 * Author: Microsoft Corporation <azpysdkhelp@microsoft.com>
@@ -645,7 +734,7 @@ No trust data is available
 ### `azure-nspkg`
 
 * Summary: Microsoft Azure Namespace Package [Internal]
-* Version: 2.0.0
+* Version: 3.0.2
 * Pypi: https://pypi.org/project/azure-nspkg/
 * Homepage: https://github.com/Azure/azure-sdk-for-python
 * Author: Microsoft Corporation azpysdkhelp@microsoft.com
@@ -704,15 +793,6 @@ No trust data is available
 * Author: "Ahmed R. TAHRI" <tahri.ahmed@proton.me>
 * License: MIT
 
-### `colorama`
-
-* Summary: Cross-platform colored terminal text.
-* Version: 0.4.6
-* Pypi: https://pypi.org/project/colorama/
-* Homepage: 
-* Author: Jonathan Hartley <tartley@tartley.com>
-* License :: OSI Approved :: BSD License
-
 ### `crcmod`
 
 * Summary: CRC Generator
@@ -725,7 +805,7 @@ No trust data is available
 ### `cryptography`
 
 * Summary: cryptography is a package which provides cryptographic recipes and primitives to Python developers.
-* Version: 50.0.1
+* Version: 50.0.2
 * Pypi: https://pypi.org/project/cryptography/
 * Homepage: None
 * Author: The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>
@@ -746,6 +826,15 @@ No trust data is available
 * Homepage: https://github.com/tiran/defusedxml
 * Author: Christian Heimes christian@python.org
 * License :: OSI Approved :: Python Software Foundation License
+
+### `distro`
+
+* Summary: Distro - an OS platform information API
+* Version: 1.9.0
+* Pypi: https://pypi.org/project/distro/
+* Homepage: https://github.com/python-distro/distro
+* Author: Nir Cohen nir36g@gmail.com
+* License :: OSI Approved :: Apache Software License
 
 ### `dnspython`
 
@@ -916,7 +1005,7 @@ No trust data is available
 ### `knack`
 
 * Summary: A Command-Line Interface framework
-* Version: 0.3.2
+* Version: 0.14.0
 * Pypi: https://pypi.org/project/knack/
 * Homepage: https://github.com/microsoft/knack
 * Author: Microsoft Corporation azpycli@microsoft.com
@@ -1020,6 +1109,15 @@ No trust data is available
 * Author: Microsoft <graphtooling+python@microsoft.com>
 * License :: OSI Approved :: MIT License
 
+### `microsoft-security-utilities-secret-masker`
+
+* Summary: A tool for detecting and masking secrets
+* Version: 1.0.0b4
+* Pypi: https://pypi.org/project/microsoft-security-utilities-secret-masker/
+* Homepage: None
+* Author: Microsoft Corporation azpycli@microsoft.com
+* License: MIT
+
 ### `more-itertools`
 
 * Summary: More routines for operating on iterables, beyond itertools
@@ -1031,7 +1129,7 @@ No trust data is available
 ### `msal`
 
 * Summary: The Microsoft Authentication Library (MSAL) for Python library enables your app to access the Microsoft Cloud by supporting authentication of users with Microsoft Azure Active Directory accounts (AAD) and Microsoft Accounts (MSA) using industry standard OAuth2 and OpenID Connect.
-* Version: 1.38.0
+* Version: 1.39.0
 * Pypi: https://pypi.org/project/msal/
 * Homepage: https://github.com/AzureAD/microsoft-authentication-library-for-python
 * Author: Microsoft Corporation nugetaad@microsoft.com
@@ -1219,6 +1317,24 @@ No trust data is available
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
 
+### `pkginfo`
+
+* Summary: Query metadata from sdists / bdists / installed packages
+* Version: 2.0
+* Pypi: https://pypi.org/project/pkginfo/
+* Homepage: None
+* Author: "Tres Seaver, Agendaless Consulting" <tseaver@agendaless.com>
+* License :: MIT License
+
+### `portalocker`
+
+* Summary: Cross-platform file locking, with Redis, PID-file and bounded-semaphore locks
+* Version: 2.10.1
+* Pypi: https://pypi.org/project/portalocker/
+* Homepage: None
+* Author: Rick van Hattem Rick van Hattem <wolph@wol.ph>
+* License :: PSF license
+
 ### `propcache`
 
 * Summary: Accelerated property cache
@@ -1245,6 +1361,15 @@ No trust data is available
 * Homepage: https://github.com/pexpect/ptyprocess
 * Author: Thomas Kluyver thomas@kluyver.me.uk
 * License :: OSI Approved :: ISC License (ISCL)
+
+### `py-deviceid`
+
+* Summary: A simple library to get or create a unique device id for a device in Python.
+* Version: 0.1.1
+* Pypi: https://pypi.org/project/py-deviceid/
+* Homepage: None
+* Author: Microsoft Corporation <vstelinstr@microsoft.com>
+* License :: OSI Approved :: MIT License
 
 ### `pycparser`
 
@@ -1720,7 +1845,7 @@ No trust data is available
 * libxxhash0:amd64	0.8.3-2
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2+deb13u1
+* login.defs	1:4.17.5-0+deb13u1
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
 * ncurses-base	6.5+20250216-2
@@ -1729,7 +1854,7 @@ No trust data is available
 * openssh-client	1:10.0p1-7+deb13u4
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
-* passwd	1:4.17.4-2+deb13u1
+* passwd	1:4.17.5-0+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * readline-common	8.2-6

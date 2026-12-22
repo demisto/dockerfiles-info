@@ -1,9 +1,9 @@
-# `demisto/office-utils:2.0.0.16085467`
+# `demisto/office-utils:2.0.0.16159732`
 
 ## Docker Metadata
-- Image Size: 397.95 MB
-- Image ID: `sha256:bbd0e18ad8aa5914d0828b70f936d6ea855b6eced77de667b0a11ea373b96547`
-- Created: `2026-12-20T15:51:54.105253154Z`
+- Image Size: 387.14 MB
+- Image ID: `sha256:96297c9be92d07c83b392f6c621cd4e2922fe67174de90611fe1ae4b07446810`
+- Created: `2026-12-22T04:42:58.306143905Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/office-utils:2.0.0.16085467`
+  - `DOCKER_IMAGE=demisto/office-utils:2.0.0.16159732`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:2.0.0.16085467`
-  - `panw.builtby.pipeline:16097050`
+  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
+  - `org.opencontainers.image.version:2.0.0.16159732`
+  - `panw.builtby.pipeline:16163702`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -269,7 +269,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -650,7 +650,7 @@ No trust data is available
 * libzxcvbn0:amd64	2.5+dfsg-2+b2
 * libzxing3:amd64	2.3.0-4
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2+deb13u1
+* login.defs	1:4.17.5-0+deb13u1
 * mawk	1.3.4.20250131-1
 * media-types	13.0.0
 * mount	2.41.5-0+deb13u1
@@ -660,7 +660,7 @@ No trust data is available
 * openjdk-21-jre-headless:amd64	21.0.13.1+2-1~deb13u1
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
-* passwd	1:4.17.4-2+deb13u1
+* passwd	1:4.17.5-0+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * pinentry-curses	1.3.1-2
 * procps	2:4.0.4-9

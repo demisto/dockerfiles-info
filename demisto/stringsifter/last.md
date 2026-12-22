@@ -1,9 +1,9 @@
-# `demisto/stringsifter:3.20230711.16085467`
+# `demisto/stringsifter:3.20230711.16131418`
 
 ## Docker Metadata
 - Image Size: 187.86 MB
-- Image ID: `sha256:779109b9d932dc0f35ee5f1d8ecf5ff973a288437a11287facc5fb5270281448`
-- Created: `2026-12-20T15:56:04.600332113Z`
+- Image ID: `sha256:ae3266a304c092cf822c027e7204c187fd834056b852f8bd5e46debbe38eaed7`
+- Created: `2026-12-21T16:33:15.174517636Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D`
   - `PYTHON_VERSION=3.11.10`
   - `PYTHON_SHA256=07a4356e912900e61a15cb0949a06c4a05012e213ecd6b4e84d0f67aabbee372`
-  - `DOCKER_IMAGE=demisto/stringsifter:3.20230711.16085467`
+  - `DOCKER_IMAGE=demisto/stringsifter:3.20230711.16131418`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:3.20230711.16085467`
-  - `panw.builtby.pipeline:16097069`
+  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
+  - `org.opencontainers.image.version:3.20230711.16131418`
+  - `panw.builtby.pipeline:16144435`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

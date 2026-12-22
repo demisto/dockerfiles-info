@@ -1,9 +1,9 @@
-# `demisto/sublime:0.0.32.16085467`
+# `demisto/sublime:0.0.32.16131418`
 
 ## Docker Metadata
 - Image Size: 43.74 MB
-- Image ID: `sha256:a049c16c6eabb70715636e0b1a8f96880ce61bdcfde02700df42a1a2bbd1a08a`
-- Created: `2026-12-20T15:54:11.781746852Z`
+- Image ID: `sha256:c2f2a69e418f5ec0e12eaa01e1f395e89087fcc851da32ea7c8c9c4fcbbc27bb`
+- Created: `2026-12-21T16:39:24.868333322Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/sublime:0.0.32.16085467`
+  - `DOCKER_IMAGE=demisto/sublime:0.0.32.16131418`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:0.0.32.16085467`
-  - `panw.builtby.pipeline:16097068`
+  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
+  - `org.opencontainers.image.version:0.0.32.16131418`
+  - `panw.builtby.pipeline:16144440`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

@@ -1,9 +1,9 @@
-# `demisto/feed-performance-test:1.0.15755182`
+# `demisto/feed-performance-test:1.0.16159732`
 
 ## Docker Metadata
-- Image Size: 229.12 MB
-- Image ID: `sha256:e33aa5382620584f9b06cfcaaaa693ea6909c5c70ec3abfc01c01e377ed052b5`
-- Created: `2026-12-11T14:53:47.434929213Z`
+- Image Size: 229.67 MB
+- Image ID: `sha256:0bfb1361fd0c6b3c0caf1358b1a8c7e816ad2d5ed4786c285ef8b46b3ce07552`
+- Created: `2026-12-22T04:32:57.026053781Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/feed-performance-test:1.0.15755182`
+  - `DOCKER_IMAGE=demisto/feed-performance-test:1.0.16159732`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:965decd464f2fed18d12cadcbb7151f6fec6f544`
-  - `org.opencontainers.image.version:1.0.15755182`
-  - `panw.builtby.pipeline:15756042`
+  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
+  - `org.opencontainers.image.version:1.0.16159732`
+  - `panw.builtby.pipeline:16163683`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -311,8 +311,8 @@ No trust data is available
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
 * alpine-release-3.25.0-r0 x86_64 {alpine-base}
 * apk-tools-3.0.11-r0 x86_64 {apk-tools}
-* busybox-1.38.0-r9 x86_64 {busybox}
-* busybox-binsh-1.38.0-r9 x86_64 {busybox}
+* busybox-1.38.0-r13 x86_64 {busybox}
+* busybox-binsh-1.38.0-r13 x86_64 {busybox}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
 * ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * gdbm-1.26-r0 x86_64 {gdbm}
@@ -339,7 +339,7 @@ No trust data is available
 * readline-8.3.3-r1 x86_64 {readline}
 * scanelf-1.3.11-r0 x86_64 {pax-utils}
 * sqlite-libs-3.54.1-r0 x86_64 {sqlite}
-* ssl_client-1.38.0-r9 x86_64 {busybox}
+* ssl_client-1.38.0-r13 x86_64 {busybox}
 * tzdata-2026f-r0 x86_64 {tzdata}
 * xz-libs-5.8.5-r0 x86_64 {xz}
 * zlib-1.4-r0 x86_64 {zlib}

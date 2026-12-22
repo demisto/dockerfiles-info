@@ -1,9 +1,9 @@
-# `demisto/sklearn:1.0.0.16085467`
+# `demisto/sklearn:1.0.0.16131418`
 
 ## Docker Metadata
-- Image Size: 284.60 MB
-- Image ID: `sha256:959d0dfb2aac09d3ce8ffedc1f1d5b04608f73eee4600249e34d36e988f5f50f`
-- Created: `2026-12-20T16:00:55.044252912Z`
+- Image Size: 286.10 MB
+- Image ID: `sha256:4f4b1c71350e2535454da1a612c8dd981928034b8360a79ef6302ea53bf3ba5d`
+- Created: `2026-12-21T16:31:26.884044395Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,23 +12,23 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/sklearn:1.0.0.16085467`
+  - `DOCKER_IMAGE=demisto/sklearn:1.0.0.16131418`
   - `NLTK_DATA=/ml/nltk_data`
   - `OPENBLAS_NUM_THREADS=1`
   - `OMP_NUM_THREADS=4`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:1.0.0.16085467`
-  - `panw.builtby.pipeline:16097071`
+  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
+  - `org.opencontainers.image.version:1.0.0.16131418`
+  - `panw.builtby.pipeline:16144452`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.25.0`
+  - `VERSION_ID=3.25.1`
   - `PRETTY_NAME="Alpine Linux v3.25"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
@@ -130,7 +130,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.3.3
+* Version: 4.7.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -174,7 +174,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -291,7 +291,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -300,7 +300,7 @@ No trust data is available
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.11.15
+* Version: 2026.12.19
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -360,7 +360,7 @@ No trust data is available
 ### `soupsieve`
 
 * Summary: A modern CSS selector implementation for Beautiful Soup.
-* Version: 4.1.1
+* Version: 4.1.6
 * Pypi: https://pypi.org/project/soupsieve/
 * Homepage: None
 * Author: Isaac Muse <Isaac.Muse@gmail.com>
@@ -385,7 +385,7 @@ No trust data is available
 ### `tqdm`
 
 * Summary: Fast, Extensible Progress Meter
-* Version: 4.70.1
+* Version: 4.70.2
 * Pypi: https://pypi.org/project/tqdm/
 * Homepage: None
 * Author: None
@@ -419,7 +419,7 @@ No trust data is available
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.8.0
+* Version: 2.8.1
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>
@@ -434,22 +434,22 @@ No trust data is available
 
 ## `OS Packages`
 
-* .python-rundeps-20261208.012857 noarch {.python-rundeps}
+* .python-rundeps-20261216.025244 noarch {.python-rundeps}
 * alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.25.0-r0 x86_64 {alpine-base}
-* apk-tools-3.0.11-r0 x86_64 {apk-tools}
+* alpine-release-3.25.1-r0 x86_64 {alpine-base}
+* apk-tools-3.0.13-r0 x86_64 {apk-tools}
 * bash-5.3.9-r2 x86_64 {bash}
-* busybox-1.38.0-r9 x86_64 {busybox}
-* busybox-binsh-1.38.0-r9 x86_64 {busybox}
+* busybox-1.38.0-r13 x86_64 {busybox}
+* busybox-binsh-1.38.0-r13 x86_64 {busybox}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
 * ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * gdbm-1.26-r0 x86_64 {gdbm}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
-* krb5-libs-1.22.3-r0 x86_64 {krb5}
-* libapk-3.0.11-r0 x86_64 {apk-tools}
+* krb5-libs-1.22.5-r0 x86_64 {krb5}
+* libapk-3.0.13-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
 * libcrypto3-3.5.10-r0 x86_64 {openssl}
@@ -474,8 +474,8 @@ No trust data is available
 * openblas-0.3.30-r2 x86_64 {openblas}
 * readline-8.3.3-r1 x86_64 {readline}
 * scanelf-1.3.11-r0 x86_64 {pax-utils}
-* sqlite-libs-3.54.1-r0 x86_64 {sqlite}
-* ssl_client-1.38.0-r9 x86_64 {busybox}
+* sqlite-libs-3.54.1-r1 x86_64 {sqlite}
+* ssl_client-1.38.0-r13 x86_64 {busybox}
 * tzdata-2026f-r0 x86_64 {tzdata}
 * xz-libs-5.8.5-r0 x86_64 {xz}
 * zlib-1.4-r0 x86_64 {zlib}

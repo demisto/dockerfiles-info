@@ -1,9 +1,9 @@
-# `demisto/keepercommander:1.0.0.16085467`
+# `demisto/keepercommander:1.0.0.16159732`
 
 ## Docker Metadata
-- Image Size: 126.56 MB
-- Image ID: `sha256:39c3c872f3385fe3fa2a973c2f47ed1b99a049b804c0bda944d757feceb34389`
-- Created: `2026-12-20T15:54:56.337296954Z`
+- Image Size: 117.02 MB
+- Image ID: `sha256:17c2e009c340a4d57e58d2de8d3be4b85f813e63f5f8dd599bdad69fe0e1c0e1`
+- Created: `2026-12-22T05:00:23.748440887Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/keepercommander:1.0.0.16085467`
+  - `DOCKER_IMAGE=demisto/keepercommander:1.0.0.16159732`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:5b56d49fc0cedd8fd05540ade3c102c949b590b8`
-  - `org.opencontainers.image.version:1.0.0.16085467`
-  - `panw.builtby.pipeline:16097041`
+  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
+  - `org.opencontainers.image.version:1.0.0.16159732`
+  - `panw.builtby.pipeline:16163701`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -164,7 +164,7 @@ No trust data is available
 ### `fido2`
 
 * Summary: FIDO2/WebAuthn library for implementing clients and servers.
-* Version: 2.2.1
+* Version: 2.3.0
 * Pypi: https://pypi.org/project/fido2/
 * Homepage: None
 * Author: Dain Nilsson <dain@yubico.com>
@@ -260,7 +260,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -345,7 +345,7 @@ No trust data is available
 ### `keepercommander`
 
 * Summary: Keeper Commander for Python 3
-* Version: 18.1.12
+* Version: 18.2.0
 * Pypi: https://pypi.org/project/keepercommander/
 * Homepage: https://keepersecurity.com/
 * Author: Craig Lurey craig@keepersecurity.com
@@ -371,7 +371,7 @@ No trust data is available
 ### `linkify-it-py`
 
 * Summary: Links recognition library with FULL unicode support.
-* Version: 2.2.0
+* Version: 2.2.3
 * Pypi: https://pypi.org/project/linkify-it-py/
 * Homepage: None
 * Author: tsutsu3
@@ -380,7 +380,7 @@ No trust data is available
 ### `markdown-it-py`
 
 * Summary: Python port of markdown-it. Markdown parsing, done right!
-* Version: 4.3.0
+* Version: 4.4.0
 * Pypi: https://pypi.org/project/markdown-it-py/
 * Homepage: None
 * Author: Chris Sewell <chrisj_sewell@hotmail.com>
@@ -397,7 +397,7 @@ No trust data is available
 ### `mdit-py-plugins`
 
 * Summary: Collection of plugins for markdown-it-py
-* Version: 0.7.0
+* Version: 0.8.0
 * Pypi: https://pypi.org/project/mdit-py-plugins/
 * Homepage: None
 * Author: Chris Sewell <chrisj_sewell@hotmail.com>
@@ -466,7 +466,7 @@ No trust data is available
 ### `platformdirs`
 
 * Summary: A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`.
-* Version: 4.14.9
+* Version: 4.16.0
 * Pypi: https://pypi.org/project/platformdirs/
 * Homepage: None
 * Author: None
@@ -595,7 +595,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -731,7 +731,7 @@ No trust data is available
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.8.0
+* Version: 2.8.1
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>
@@ -858,7 +858,7 @@ No trust data is available
 * libxxhash0:amd64	0.8.3-2
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2+deb13u1
+* login.defs	1:4.17.5-0+deb13u1
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
 * ncurses-base	6.5+20250216-2
@@ -866,7 +866,7 @@ No trust data is available
 * netbase	6.5
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
-* passwd	1:4.17.4-2+deb13u1
+* passwd	1:4.17.5-0+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * readline-common	8.2-6

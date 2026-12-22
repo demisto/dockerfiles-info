@@ -1,9 +1,9 @@
-# `demisto/carbon-black-cloud:1.0.0.15744606`
+# `demisto/carbon-black-cloud:1.0.0.16159732`
 
 ## Docker Metadata
-- Image Size: 60.98 MB
-- Image ID: `sha256:15505ef2ded8045f324f95d402ab004cb9afc5f28ece7b5a46dbd484e49c6fb9`
-- Created: `2026-12-11T02:01:39.984943581Z`
+- Image Size: 63.18 MB
+- Image ID: `sha256:607109534bb7153c524687d5f9bd742de9242d4f2df4f7bc4259cd7456425085`
+- Created: `2026-12-22T04:47:49.23175734Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,20 +12,20 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/carbon-black-cloud:1.0.0.15744606`
+  - `DOCKER_IMAGE=demisto/carbon-black-cloud:1.0.0.16159732`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:6c9c97f10d20b9fa1fe2ca4b5f90e20c3dac66fe`
-  - `org.opencontainers.image.version:1.0.0.15744606`
-  - `panw.builtby.pipeline:15746523`
+  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
+  - `org.opencontainers.image.version:1.0.0.16159732`
+  - `panw.builtby.pipeline:16163673`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
 - OS Release:
   - `NAME="Alpine Linux"`
   - `ID=alpine`
-  - `VERSION_ID=3.25.0`
+  - `VERSION_ID=3.25.1`
   - `PRETTY_NAME="Alpine Linux v3.25"`
   - `HOME_URL="https://alpinelinux.org/"`
   - `BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"`
@@ -58,7 +58,7 @@ No trust data is available
 ### `boto3`
 
 * Summary: The AWS SDK for Python (Boto3)
-* Version: 1.44.20
+* Version: 1.45.5
 * Pypi: https://pypi.org/project/boto3/
 * Homepage: https://github.com/boto/boto3
 * Author: Amazon Web Services
@@ -67,7 +67,7 @@ No trust data is available
 ### `botocore`
 
 * Summary: Low-level, data-driven core of boto 3.
-* Version: 1.44.20
+* Version: 1.45.5
 * Pypi: https://pypi.org/project/botocore/
 * Homepage: https://github.com/boto/botocore
 * Author: Amazon Web Services
@@ -146,7 +146,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.3.3
+* Version: 4.7.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -190,7 +190,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -248,7 +248,7 @@ No trust data is available
 ### `pika`
 
 * Summary: Pika Python AMQP Client Library
-* Version: 1.5.1
+* Version: 1.5.2
 * Pypi: https://pypi.org/project/pika/
 * Homepage: None
 * Author: None
@@ -275,11 +275,11 @@ No trust data is available
 ### `protobuf`
 
 * Summary: None
-* Version: 7.36.2
+* Version: 7.37.1
 * Pypi: https://pypi.org/project/protobuf/
 * Homepage: https://developers.google.com/protocol-buffers/
 * Author: protobuf@googlegroups.com protobuf@googlegroups.com
-* License: 3-Clause BSD License
+* License: BSD-3-Clause
 
 ### `Pygments`
 
@@ -301,11 +301,10 @@ No trust data is available
 ### `python-dateutil`
 
 * Summary: Extensions to the standard Python datetime module
-* Version: 2.9.0.post0
+* Version: 4.0.0
 * Pypi: https://pypi.org/project/python-dateutil/
 * Homepage: None
 * Author: Gustavo Niemeyer <gustavo@niemeyer.net>
-* License: Dual License
 
 ### `pytz`
 
@@ -319,7 +318,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -336,7 +335,7 @@ No trust data is available
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.12.6
+* Version: 2026.12.19
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -379,7 +378,7 @@ No trust data is available
 ### `s3transfer`
 
 * Summary: An Amazon S3 Transfer Manager
-* Version: 0.19.3
+* Version: 0.19.4
 * Pypi: https://pypi.org/project/s3transfer/
 * Homepage: https://github.com/boto/s3transfer
 * Author: Amazon Web Services kyknapp1@gmail.com
@@ -401,15 +400,6 @@ No trust data is available
 * Pypi: https://pypi.org/project/setuptools/
 * Homepage: None
 * Author: Python Packaging Authority <distutils-sig@python.org>
-
-### `six`
-
-* Summary: Python 2 and 3 compatibility utilities
-* Version: 1.17.0
-* Pypi: https://pypi.org/project/six/
-* Homepage: https://github.com/benjaminp/six
-* Author: Benjamin Peterson benjamin@python.org
-* License :: OSI Approved :: MIT License
 
 ### `solrq`
 
@@ -456,7 +446,7 @@ No trust data is available
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.8.0
+* Version: 2.8.1
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>
@@ -489,21 +479,21 @@ No trust data is available
 
 ## `OS Packages`
 
-* .python-rundeps-20261208.012857 noarch {.python-rundeps}
+* .python-rundeps-20261216.025244 noarch {.python-rundeps}
 * alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
-* alpine-release-3.25.0-r0 x86_64 {alpine-base}
-* apk-tools-3.0.11-r0 x86_64 {apk-tools}
-* busybox-1.38.0-r9 x86_64 {busybox}
-* busybox-binsh-1.38.0-r9 x86_64 {busybox}
+* alpine-release-3.25.1-r0 x86_64 {alpine-base}
+* apk-tools-3.0.13-r0 x86_64 {apk-tools}
+* busybox-1.38.0-r13 x86_64 {busybox}
+* busybox-binsh-1.38.0-r13 x86_64 {busybox}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
 * ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates}
 * gdbm-1.26-r0 x86_64 {gdbm}
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
-* krb5-libs-1.22.3-r0 x86_64 {krb5}
-* libapk-3.0.11-r0 x86_64 {apk-tools}
+* krb5-libs-1.22.5-r0 x86_64 {krb5}
+* libapk-3.0.13-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
 * libcrypto3-3.5.10-r0 x86_64 {openssl}
@@ -522,8 +512,8 @@ No trust data is available
 * ncurses-terminfo-base-6.6_p20261114-r0 x86_64 {ncurses}
 * readline-8.3.3-r1 x86_64 {readline}
 * scanelf-1.3.11-r0 x86_64 {pax-utils}
-* sqlite-libs-3.54.1-r0 x86_64 {sqlite}
-* ssl_client-1.38.0-r9 x86_64 {busybox}
+* sqlite-libs-3.54.1-r1 x86_64 {sqlite}
+* ssl_client-1.38.0-r13 x86_64 {busybox}
 * tzdata-2026f-r0 x86_64 {tzdata}
 * xz-libs-5.8.5-r0 x86_64 {xz}
 * zlib-1.4-r0 x86_64 {zlib}

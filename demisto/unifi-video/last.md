@@ -1,9 +1,9 @@
-# `demisto/unifi-video:1.0.0.15655244`
+# `demisto/unifi-video:1.0.0.16159732`
 
 ## Docker Metadata
-- Image Size: 264.21 MB
-- Image ID: `sha256:f2e3328c1110b19f27f446e8ede68888b9ab30281c5850c05563eecd78fe0f7c`
-- Created: `2026-12-09T11:31:39.288679992Z`
+- Image Size: 265.01 MB
+- Image ID: `sha256:0dcfb8bbebb5860369a1fd38bd665004114584c3f834b1345cca8000ac930bd1`
+- Created: `2026-12-22T04:46:35.648669002Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/unifi-video:1.0.0.15655244`
+  - `DOCKER_IMAGE=demisto/unifi-video:1.0.0.16159732`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:d582f50f1e3948db51693ed995f0fc6bf6e6a521`
-  - `org.opencontainers.image.version:1.0.0.15655244`
-  - `panw.builtby.pipeline:15661924`
+  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
+  - `org.opencontainers.image.version:1.0.0.16159732`
+  - `panw.builtby.pipeline:16163735`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -191,7 +191,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -464,7 +464,7 @@ No trust data is available
 * libz3-4:amd64	4.13.3-1
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2+deb13u1
+* login.defs	1:4.17.5-0+deb13u1
 * mawk	1.3.4.20250131-1
 * mesa-libgallium:amd64	25.0.7-2+deb13u1
 * mount	2.41.5-0+deb13u1
@@ -473,7 +473,7 @@ No trust data is available
 * netbase	6.5
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
-* passwd	1:4.17.4-2+deb13u1
+* passwd	1:4.17.5-0+deb13u1
 * perl	5.40.1-6+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * perl-modules-5.40	5.40.1-6+deb13u1
