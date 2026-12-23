@@ -1,9 +1,9 @@
-# `demisto/tidy:1.0.0.16159732`
+# `demisto/tidy:1.0.0.16199151`
 
 ## Docker Metadata
 - Image Size: 137.55 MB
-- Image ID: `sha256:8d008ea077d46cff571cc8f0e11aeaf28bf4ee7e3d0181cbec92980844066645`
-- Created: `2026-12-22T04:49:20.246785371Z`
+- Image ID: `sha256:3399ff840779ae69dec62cc299087a0c1433d3ef92c060be7a5365ea55af5f20`
+- Created: `2026-12-22T19:59:12.892515768Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/tidy:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/tidy:1.0.0.16199151`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163740`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201822`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

@@ -1,9 +1,9 @@
-# `demisto/unifi-video:1.0.0.16159732`
+# `demisto/unifi-video:1.0.0.16211938`
 
 ## Docker Metadata
-- Image Size: 265.01 MB
-- Image ID: `sha256:0dcfb8bbebb5860369a1fd38bd665004114584c3f834b1345cca8000ac930bd1`
-- Created: `2026-12-22T04:46:35.648669002Z`
+- Image Size: 253.35 MB
+- Image ID: `sha256:7d20349d6e9350f66d88a4cc7b108781223347b0a54302dce947a21833ef183b`
+- Created: `2026-12-23T03:45:14.11438114Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/unifi-video:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/unifi-video:1.0.0.16211938`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163735`
+  - `org.opencontainers.image.revision:02f7f9a972ba6b27d44b3710f2e5127cd790b5a1`
+  - `org.opencontainers.image.version:1.0.0.16211938`
+  - `panw.builtby.pipeline:16212203`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -226,7 +226,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net

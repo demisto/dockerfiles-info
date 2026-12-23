@@ -1,9 +1,9 @@
-# `demisto/xsoar-tools:1.0.0.16150741`
+# `demisto/xsoar-tools:1.0.0.16199151`
 
 ## Docker Metadata
 - Image Size: 150.43 MB
-- Image ID: `sha256:fb8c47aee78c8f77eb29e5a05a2e3221106387d49c38e1e81f92dec1d18c3856`
-- Created: `2026-12-21T19:27:13.602376697Z`
+- Image ID: `sha256:4673818eafce8174a3e8048cee2df3f49bfd88356757300db688caaceff61b9e`
+- Created: `2026-12-22T20:03:32.02598035Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,15 +12,15 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/xsoar-tools:1.0.0.16150741`
+  - `DOCKER_IMAGE=demisto/xsoar-tools:1.0.0.16199151`
   - `DEMISTO_SDK_IGNORE_CONTENT_WARNING=true`
   - `DEMISTO_SDK_SKIP_LOGGER_SETUP=true`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:2c9fefa0c98bf0a375317562e0b21edd284ef4b7`
-  - `org.opencontainers.image.version:1.0.0.16150741`
-  - `panw.builtby.pipeline:16152557`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201825`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -874,7 +874,7 @@ No trust data is available
 ### `protobuf`
 
 * Summary: None
-* Version: 7.37.0
+* Version: 7.37.1
 * Pypi: https://pypi.org/project/protobuf/
 * Homepage: https://developers.google.com/protocol-buffers/
 * Author: protobuf@googlegroups.com protobuf@googlegroups.com

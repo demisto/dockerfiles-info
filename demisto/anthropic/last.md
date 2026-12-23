@@ -1,9 +1,9 @@
-# `demisto/anthropic:1.0.0.16159732`
+# `demisto/anthropic:1.0.0.16199151`
 
 ## Docker Metadata
-- Image Size: 70.73 MB
-- Image ID: `sha256:550e2070d66d0210e0d8db63525a97f6106e9f10c8a0f0d99e9ee479da4094b8`
-- Created: `2026-12-22T05:05:19.497598368Z`
+- Image Size: 70.84 MB
+- Image ID: `sha256:0897e63ce673b250004c7f934cae0a3f9c014095518aedf9ec56d079ca87d40e`
+- Created: `2026-12-22T19:56:40.082662668Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/anthropic:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/anthropic:1.0.0.16199151`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163665`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201826`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -50,7 +50,7 @@ No trust data is available
 ### `anthropic`
 
 * Summary: The official Python library for the anthropic API
-* Version: 2.21.0
+* Version: 2.23.0
 * Pypi: https://pypi.org/project/anthropic/
 * Homepage: None
 * Author: Anthropic <support@anthropic.com>
@@ -67,7 +67,7 @@ No trust data is available
 ### `boto3`
 
 * Summary: The AWS SDK for Python (Boto3)
-* Version: 1.45.3
+* Version: 1.45.6
 * Pypi: https://pypi.org/project/boto3/
 * Homepage: https://github.com/boto/boto3
 * Author: Amazon Web Services
@@ -76,7 +76,7 @@ No trust data is available
 ### `botocore`
 
 * Summary: Low-level, data-driven core of boto 3.
-* Version: 1.45.3
+* Version: 1.45.6
 * Pypi: https://pypi.org/project/botocore/
 * Homepage: https://github.com/boto/botocore
 * Author: Amazon Web Services
@@ -404,7 +404,7 @@ No trust data is available
 ### `s3transfer`
 
 * Summary: An Amazon S3 Transfer Manager
-* Version: 0.19.4
+* Version: 0.19.5
 * Pypi: https://pypi.org/project/s3transfer/
 * Homepage: https://github.com/boto/s3transfer
 * Author: Amazon Web Services kyknapp1@gmail.com

@@ -1,9 +1,9 @@
-# `demisto/bs4-tld:1.0.0.16159732`
+# `demisto/bs4-tld:1.0.0.16184205`
 
 ## Docker Metadata
 - Image Size: 44.59 MB
-- Image ID: `sha256:6f994f38bce8218a1cbc69a6820eafef0043fdbb0ccf83c22d3c5dececd7cf08`
-- Created: `2026-12-22T05:05:36.586825372Z`
+- Image ID: `sha256:68258641048b5188d2bba7fbe72f2ae83a429d3f9acb167c6692d4172a0578a5`
+- Created: `2026-12-22T16:34:59.901156012Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/bs4-tld:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/bs4-tld:1.0.0.16184205`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163682`
+  - `org.opencontainers.image.revision:b6af3faedff722e59dc830ba57d85bf179675998`
+  - `org.opencontainers.image.version:1.0.0.16184205`
+  - `panw.builtby.pipeline:16194384`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

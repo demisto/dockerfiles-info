@@ -1,9 +1,9 @@
-# `demisto/illumio:1.0.0.16131418`
+# `demisto/illumio:1.0.0.16172561`
 
 ## Docker Metadata
 - Image Size: 36.80 MB
-- Image ID: `sha256:a2bc66c1dd1b62e04b504717b617b2c3f581adc92393f25534417fe09fbdd84b`
-- Created: `2026-12-21T16:23:41.054514251Z`
+- Image ID: `sha256:c9a196e258e736bf26f75e5e65fbdea5b4d6238089a991144b6a1f48e4e64199`
+- Created: `2026-12-22T10:35:49.559003972Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/illumio:1.0.0.16131418`
+  - `DOCKER_IMAGE=demisto/illumio:1.0.0.16172561`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
-  - `org.opencontainers.image.version:1.0.0.16131418`
-  - `panw.builtby.pipeline:16144377`
+  - `org.opencontainers.image.revision:726362c36dad09794339b816ab075993b382a4b6`
+  - `org.opencontainers.image.version:1.0.0.16172561`
+  - `panw.builtby.pipeline:16176136`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

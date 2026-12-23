@@ -1,9 +1,9 @@
-# `demisto/pcap-miner:1.0.0.16131418`
+# `demisto/pcap-miner:1.0.0.16172561`
 
 ## Docker Metadata
-- Image Size: 85.74 MB
-- Image ID: `sha256:387448785af8d40db40287c4759d0bc1706358700d894a75cb031e73889f5cdf`
-- Created: `2026-12-21T16:22:37.318623362Z`
+- Image Size: 85.63 MB
+- Image ID: `sha256:c48f7e7de6a7e83e8f212a6321b84a5a87c3a8727368c2ce2a354269ec5f2989`
+- Created: `2026-12-22T10:36:18.017950091Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/pcap-miner:1.0.0.16131418`
+  - `DOCKER_IMAGE=demisto/pcap-miner:1.0.0.16172561`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
-  - `org.opencontainers.image.version:1.0.0.16131418`
-  - `panw.builtby.pipeline:16144405`
+  - `org.opencontainers.image.revision:726362c36dad09794339b816ab075993b382a4b6`
+  - `org.opencontainers.image.version:1.0.0.16172561`
+  - `panw.builtby.pipeline:16176140`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -102,7 +102,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.3.3
+* Version: 4.7.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -146,7 +146,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -241,7 +241,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -250,7 +250,7 @@ No trust data is available
 ### `regex`
 
 * Summary: Alternative regular expression module, to replace re.
-* Version: 2026.12.6
+* Version: 2026.12.19
 * Pypi: https://pypi.org/project/regex/
 * Homepage: None
 * Author: Matthew Barnett <regex@mrabarnett.plus.com>
@@ -349,12 +349,12 @@ No trust data is available
 
 ## `OS Packages`
 
-* .python-rundeps-20261208.012857 noarch {.python-rundeps}
+* .python-rundeps-20261216.025244 noarch {.python-rundeps}
 * alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
 * alpine-release-3.25.1-r0 x86_64 {alpine-base}
-* apk-tools-3.0.13-r0 x86_64 {apk-tools}
+* apk-tools-3.0.14-r0 x86_64 {apk-tools}
 * brotli-libs-1.2.1-r0 x86_64 {brotli}
 * busybox-1.38.0-r13 x86_64 {busybox}
 * busybox-binsh-1.38.0-r13 x86_64 {busybox}
@@ -368,7 +368,7 @@ No trust data is available
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
 * krb5-libs-1.22.5-r0 x86_64 {krb5}
-* libapk-3.0.13-r0 x86_64 {apk-tools}
+* libapk-3.0.14-r0 x86_64 {apk-tools}
 * libblkid-2.42.4-r4 x86_64 {util-linux}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcap2-2.78-r1 x86_64 {libcap}

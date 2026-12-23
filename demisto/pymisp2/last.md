@@ -1,9 +1,9 @@
-# `demisto/pymisp2:3.0.0.16131418`
+# `demisto/pymisp2:3.0.0.16199151`
 
 ## Docker Metadata
 - Image Size: 52.90 MB
-- Image ID: `sha256:10b6f26c9337d92842b8390b763b544f0c7b0f2518b4251c6a7d256193059d1d`
-- Created: `2026-12-21T16:37:34.643110642Z`
+- Image ID: `sha256:55ebdef51045000970a904bfbd0de26c52628a07d954739865855cfa31287c70`
+- Created: `2026-12-22T20:04:07.533369556Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/pymisp2:3.0.0.16131418`
+  - `DOCKER_IMAGE=demisto/pymisp2:3.0.0.16199151`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
-  - `org.opencontainers.image.version:3.0.0.16131418`
-  - `panw.builtby.pipeline:16144420`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:3.0.0.16199151`
+  - `panw.builtby.pipeline:16201828`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -396,7 +396,7 @@ No trust data is available
 ### `soupsieve`
 
 * Summary: A modern CSS selector implementation for Beautiful Soup.
-* Version: 4.1.4
+* Version: 4.1.5
 * Pypi: https://pypi.org/project/soupsieve/
 * Homepage: None
 * Author: Isaac Muse <Isaac.Muse@gmail.com>

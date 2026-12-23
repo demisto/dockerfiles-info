@@ -1,9 +1,9 @@
-# `demisto/snowflake:1.0.0.16159732`
+# `demisto/snowflake:1.0.0.16199151`
 
 ## Docker Metadata
-- Image Size: 83.08 MB
-- Image ID: `sha256:8451d5d98b60bae2efc9258f6647c233c2d2dfd9dcf966bf6773ce536e247964`
-- Created: `2026-12-22T04:54:10.823670241Z`
+- Image Size: 83.22 MB
+- Image ID: `sha256:73921a026ffeef62ddbfc678ad57c650600020a2a016f7561f7e3d93c822c0ba`
+- Created: `2026-12-22T19:58:32.277391423Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/snowflake:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/snowflake:1.0.0.16199151`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163726`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201833`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -294,7 +294,7 @@ No trust data is available
 ### `snowflake-connector-python`
 
 * Summary: Snowflake DB driver for Python
-* Version: 5.3.0
+* Version: 5.4.0
 * Pypi: https://pypi.org/project/snowflake-connector-python/
 * Homepage: None
 * Author: None

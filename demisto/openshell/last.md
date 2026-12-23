@@ -1,9 +1,9 @@
-# `demisto/openshell:0.1.13.16150741`
+# `demisto/openshell:0.1.13.16172561`
 
 ## Docker Metadata
 - Image Size: 46.69 MB
-- Image ID: `sha256:a3c7214c53bc1b4c350793717a1a923ea17c2fc15060e4e5e082119302d55fbd`
-- Created: `2026-12-21T19:24:30.400182241Z`
+- Image ID: `sha256:0c7229a828d73135e3579ca09c69b4043fc8369d79167d9e32fbeab1741abe8f`
+- Created: `2026-12-22T10:34:41.904791176Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/openshell:0.1.13.16150741`
+  - `DOCKER_IMAGE=demisto/openshell:0.1.13.16172561`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:2c9fefa0c98bf0a375317562e0b21edd284ef4b7`
-  - `org.opencontainers.image.version:0.1.13.16150741`
-  - `panw.builtby.pipeline:16152555`
+  - `org.opencontainers.image.revision:726362c36dad09794339b816ab075993b382a4b6`
+  - `org.opencontainers.image.version:0.1.13.16172561`
+  - `panw.builtby.pipeline:16176138`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

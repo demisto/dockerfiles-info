@@ -1,9 +1,9 @@
-# `demisto/qrcode:1.0.0.16159732`
+# `demisto/qrcode:1.0.0.16211938`
 
 ## Docker Metadata
-- Image Size: 257.69 MB
-- Image ID: `sha256:12ef5af4995bec14ebfcde9c8956f042b7d75de8baa47d5a20e092053b2c7fab`
-- Created: `2026-12-22T04:44:14.245192525Z`
+- Image Size: 246.03 MB
+- Image ID: `sha256:39ad660071113b9b8e55a61546783e8dd8a4a5315e51a736407a2a549006a814`
+- Created: `2026-12-23T03:45:33.805962892Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/qrcode:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/qrcode:1.0.0.16211938`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163712`
+  - `org.opencontainers.image.revision:02f7f9a972ba6b27d44b3710f2e5127cd790b5a1`
+  - `org.opencontainers.image.version:1.0.0.16211938`
+  - `panw.builtby.pipeline:16212201`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -251,7 +251,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net

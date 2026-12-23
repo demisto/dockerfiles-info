@@ -1,9 +1,9 @@
-# `demisto/flask-nginx:1.30.9.16159732`
+# `demisto/flask-nginx:1.30.9.16184205`
 
 ## Docker Metadata
 - Image Size: 67.92 MB
-- Image ID: `sha256:a3d66c04a290bb98bd03013901c4e1ed3ecefd4056f4eb9ed1f495532f6ea4ca`
-- Created: `2026-12-22T04:55:39.731193306Z`
+- Image ID: `sha256:787d3fd3b21bd47b6ff6fab41e293e1081adba3df06a35feb8b0a051d0d14b29`
+- Created: `2026-12-22T16:30:17.784544902Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,14 +12,14 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/flask-nginx:1.30.9.16159732`
+  - `DOCKER_IMAGE=demisto/flask-nginx:1.30.9.16184205`
   - `TLDEXTRACT_CACHE=/tldextractcahce`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.30.9.16159732`
-  - `panw.builtby.pipeline:16163688`
+  - `org.opencontainers.image.revision:b6af3faedff722e59dc830ba57d85bf179675998`
+  - `org.opencontainers.image.version:1.30.9.16184205`
+  - `panw.builtby.pipeline:16194393`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

@@ -1,9 +1,9 @@
-# `demisto/media-analysis:1.0.0.16159732`
+# `demisto/media-analysis:1.0.0.16199151`
 
 ## Docker Metadata
-- Image Size: 1137.32 MB
-- Image ID: `sha256:be4353b58ccf3e44e1c367fda22de6d0c04a9f6cbea525cf8f1a2f565800175b`
-- Created: `2026-12-22T04:42:42.826180005Z`
+- Image Size: 1152.21 MB
+- Image ID: `sha256:cd1432106ad1e3624e882dd5d62c130f6cef21acd5c7fe91ee0b7ff46448639c`
+- Created: `2026-12-22T19:58:42.581905339Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/media-analysis:1.0.0.16199151`
   - `PYTHONUNBUFFERED=1`
   - `PIP_NO_CACHE_DIR=1`
   - `EASYOCR_MODULE_PATH=/root/.EasyOCR`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163706`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201811`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -285,7 +285,7 @@ No trust data is available
 ### `playwright`
 
 * Summary: A high-level API to automate web browsers
-* Version: 1.65.3
+* Version: 1.66.1
 * Pypi: https://pypi.org/project/playwright/
 * Homepage: None
 * Author: Microsoft Corporation
@@ -517,7 +517,7 @@ No trust data is available
 ### `yt-dlp`
 
 * Summary: A feature-rich command-line audio/video downloader
-* Version: 2026.12.6
+* Version: 2026.12.12
 * Pypi: https://pypi.org/project/yt-dlp/
 * Homepage: None
 * Author: pukkandan <pukkandan.ytdlp@gmail.com>

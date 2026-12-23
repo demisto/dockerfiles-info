@@ -1,9 +1,9 @@
-# `demisto/feed-performance-test:1.0.16159732`
+# `demisto/feed-performance-test:1.0.16184205`
 
 ## Docker Metadata
 - Image Size: 229.67 MB
-- Image ID: `sha256:0bfb1361fd0c6b3c0caf1358b1a8c7e816ad2d5ed4786c285ef8b46b3ce07552`
-- Created: `2026-12-22T04:32:57.026053781Z`
+- Image ID: `sha256:dfe0a53315aeec1f3ce4fc79daa005c6b8ced9ce235bad8977e9bece33c85c61`
+- Created: `2026-12-22T16:32:21.279776144Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/feed-performance-test:1.0.16159732`
+  - `DOCKER_IMAGE=demisto/feed-performance-test:1.0.16184205`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.16159732`
-  - `panw.builtby.pipeline:16163683`
+  - `org.opencontainers.image.revision:b6af3faedff722e59dc830ba57d85bf179675998`
+  - `org.opencontainers.image.version:1.0.16184205`
+  - `panw.builtby.pipeline:16194392`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

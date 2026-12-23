@@ -1,9 +1,9 @@
-# `demisto/chromium:159.0.8154.16159732`
+# `demisto/chromium:159.0.8154.16199151`
 
 ## Docker Metadata
-- Image Size: 882.15 MB
-- Image ID: `sha256:29664da2e1d193fd5c3573d601fb51aec17d871e8944106be50ae4de7d6ca1bb`
-- Created: `2026-12-22T04:36:42.924937554Z`
+- Image Size: 881.88 MB
+- Image ID: `sha256:f7a6e8cceacbf21b9424677ec0b76cf1da829e8b4d665faa862ac6a775d3a967`
+- Created: `2026-12-22T20:05:08.520321586Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,14 +12,14 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/chromium:159.0.8154.16159732`
+  - `DOCKER_IMAGE=demisto/chromium:159.0.8154.16199151`
   - `CHROME_EXE=/opt/google/chrome/google-chrome`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:159.0.8154.16159732`
-  - `panw.builtby.pipeline:16163672`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:159.0.8154.16199151`
+  - `panw.builtby.pipeline:16201830`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -150,7 +150,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -245,7 +245,7 @@ No trust data is available
 ### `pycryptodome`
 
 * Summary: Self-contained cryptographic library for Python, classical and post-quantum
-* Version: 4.7.0
+* Version: 4.8.0
 * Pypi: https://pypi.org/project/pycryptodome/
 * Homepage: None
 * Author: Helder Eijs <helderijs@gmail.com>
@@ -350,7 +350,7 @@ No trust data is available
 ### `selenium`
 
 * Summary: Official Python bindings for Selenium WebDriver
-* Version: 4.54.0
+* Version: 4.55.0
 * Pypi: https://pypi.org/project/selenium/
 * Homepage: https://www.selenium.dev
 * Author: None

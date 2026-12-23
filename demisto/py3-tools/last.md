@@ -1,9 +1,9 @@
-# `demisto/py3-tools:1.0.0.16131418`
+# `demisto/py3-tools:1.0.0.16199151`
 
 ## Docker Metadata
-- Image Size: 83.89 MB
-- Image ID: `sha256:2cdc1314e099896ef3d1d443e90c7efa9fcc45519d72a92cd3c2186c95988dcf`
-- Created: `2026-12-21T16:46:46.148726834Z`
+- Image Size: 83.80 MB
+- Image ID: `sha256:959d2a59c8cc8901cb9afa60039b3700dcaa5d89183f6f82278bbbfb79261f4e`
+- Created: `2026-12-22T19:56:59.945221388Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/py3-tools:1.0.0.16131418`
+  - `DOCKER_IMAGE=demisto/py3-tools:1.0.0.16199151`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
-  - `org.opencontainers.image.version:1.0.0.16131418`
-  - `panw.builtby.pipeline:16144422`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201820`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -436,7 +436,7 @@ No trust data is available
 ### `imap-tools`
 
 * Summary: Work with email by IMAP
-* Version: 1.16.0
+* Version: 1.17.2
 * Pypi: https://pypi.org/project/imap-tools/
 * Homepage: https://github.com/ikvk/imap_tools
 * Author: Vladimir Kaukin KaukinVK@ya.ru
@@ -664,7 +664,7 @@ No trust data is available
 ### `pycryptodome`
 
 * Summary: Self-contained cryptographic library for Python, classical and post-quantum
-* Version: 4.7.0
+* Version: 4.8.0
 * Pypi: https://pypi.org/project/pycryptodome/
 * Homepage: None
 * Author: Helder Eijs <helderijs@gmail.com>
@@ -707,7 +707,7 @@ No trust data is available
 ### `pymongo`
 
 * Summary: PyMongo - the Official MongoDB Python driver
-* Version: 4.19.0
+* Version: 4.20.3
 * Pypi: https://pypi.org/project/pymongo/
 * Homepage: None
 * Author: The MongoDB Python Team
@@ -873,7 +873,7 @@ No trust data is available
 ### `soupsieve`
 
 * Summary: A modern CSS selector implementation for Beautiful Soup.
-* Version: 4.1.4
+* Version: 4.1.5
 * Pypi: https://pypi.org/project/soupsieve/
 * Homepage: None
 * Author: Isaac Muse <Isaac.Muse@gmail.com>
@@ -986,7 +986,7 @@ No trust data is available
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.8.0
+* Version: 2.8.1
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>

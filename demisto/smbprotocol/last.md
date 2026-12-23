@@ -1,9 +1,9 @@
-# `demisto/smbprotocol:1.0.0.16159732`
+# `demisto/smbprotocol:1.0.0.16184205`
 
 ## Docker Metadata
 - Image Size: 63.62 MB
-- Image ID: `sha256:f6d024fee18c53b76e6405e4ef5d7f8cdbf5171c31feecde668567199630acc4`
-- Created: `2026-12-22T04:52:34.711097009Z`
+- Image ID: `sha256:f7c5d5de20b13ac0592c5767fa1fa7f17721afe4f4a8eaacaa7409bd8e2a1777`
+- Created: `2026-12-22T16:30:21.80022174Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/smbprotocol:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/smbprotocol:1.0.0.16184205`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163715`
+  - `org.opencontainers.image.revision:b6af3faedff722e59dc830ba57d85bf179675998`
+  - `org.opencontainers.image.version:1.0.0.16184205`
+  - `panw.builtby.pipeline:16194354`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

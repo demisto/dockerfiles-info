@@ -1,9 +1,9 @@
-# `demisto/aquatone:2.0.0.16159732`
+# `demisto/aquatone:2.0.0.16184205`
 
 ## Docker Metadata
 - Image Size: 69.19 MB
-- Image ID: `sha256:93593e32c0430550b36a13fab185580ddbfbf24641d289bd5dd9f170587fad9a`
-- Created: `2026-12-22T04:39:24.607972694Z`
+- Image ID: `sha256:a7c5d1ab0d2fe3decccbce84b995745f725f0e03396a44993ea657b587c95d47`
+- Created: `2026-12-22T16:29:43.683240067Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/aquatone:2.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/aquatone:2.0.0.16184205`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:2.0.0.16159732`
-  - `panw.builtby.pipeline:16163663`
+  - `org.opencontainers.image.revision:b6af3faedff722e59dc830ba57d85bf179675998`
+  - `org.opencontainers.image.version:2.0.0.16184205`
+  - `panw.builtby.pipeline:16194378`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

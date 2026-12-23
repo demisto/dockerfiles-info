@@ -1,9 +1,9 @@
-# `demisto/mlclustering:1.0.0.16159732`
+# `demisto/mlclustering:1.0.0.16199151`
 
 ## Docker Metadata
-- Image Size: 185.26 MB
-- Image ID: `sha256:0d5602fa76be5f07c547263f82c4653d50c186ca918dcefd1de7ed87b2770305`
-- Created: `2026-12-22T04:47:16.995291714Z`
+- Image Size: 185.03 MB
+- Image ID: `sha256:0be85d1fbf9c8c240a191205b190039b33a35825a0d492e9ad1c5ab60fbeca8b`
+- Created: `2026-12-22T19:57:33.039158196Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/mlclustering:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/mlclustering:1.0.0.16199151`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163708`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201812`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

@@ -1,9 +1,9 @@
-# `demisto/yolo-coco:1.0.0.16159732`
+# `demisto/yolo-coco:1.0.0.16211938`
 
 ## Docker Metadata
-- Image Size: 489.28 MB
-- Image ID: `sha256:ea1c4a3f7e3db10bc254d397b16d94fbe48fc4cf519bad1ebe9d2eaded5128b7`
-- Created: `2026-12-22T05:03:54.319048638Z`
+- Image Size: 477.62 MB
+- Image ID: `sha256:e19fe8f503c42a1a484fef085c624183083c6ada0f11458cdbc5f9dc04356090`
+- Created: `2026-12-23T03:45:45.296513506Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/yolo-coco:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/yolo-coco:1.0.0.16211938`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163730`
+  - `org.opencontainers.image.revision:02f7f9a972ba6b27d44b3710f2e5127cd790b5a1`
+  - `org.opencontainers.image.version:1.0.0.16211938`
+  - `panw.builtby.pipeline:16212204`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -226,7 +226,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net

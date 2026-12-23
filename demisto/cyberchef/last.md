@@ -1,9 +1,9 @@
-# `demisto/cyberchef:1.0.0.16131418`
+# `demisto/cyberchef:1.0.0.16199151`
 
 ## Docker Metadata
 - Image Size: 156.05 MB
-- Image ID: `sha256:a850282fc1e860e7f1c50692cc5ede26ccf2f888fd920ba7ff8c99a04711284a`
-- Created: `2026-12-21T16:45:55.60074876Z`
+- Image ID: `sha256:afbd13368211d5e2bda8d37bf1998a531faf0ff704648aac247eedce9ffbe3eb`
+- Created: `2026-12-22T19:56:48.109611966Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,14 +12,14 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/cyberchef:1.0.0.16131418`
+  - `DOCKER_IMAGE=demisto/cyberchef:1.0.0.16199151`
   - `NODE_PATH=/usr/local/lib/node_modules`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
-  - `org.opencontainers.image.version:1.0.0.16131418`
-  - `panw.builtby.pipeline:16144354`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201832`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

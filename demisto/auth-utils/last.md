@@ -1,9 +1,9 @@
-# `demisto/auth-utils:1.0.0.16159732`
+# `demisto/auth-utils:1.0.0.16199151`
 
 ## Docker Metadata
-- Image Size: 63.90 MB
-- Image ID: `sha256:66ac3440df59509cd978f028cd4f37f5e0fcd4b96af0f648b1ed52a3c2cc78e6`
-- Created: `2026-12-22T05:02:32.857154526Z`
+- Image Size: 63.75 MB
+- Image ID: `sha256:e3e18d0f07010d1dd4da0719858a146eb70363560aa2a9e5db6eda312b66adac`
+- Created: `2026-12-22T19:56:10.482868162Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/auth-utils:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/auth-utils:1.0.0.16199151`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163669`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201837`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -109,7 +109,7 @@ No trust data is available
 ### `azure-kusto-data`
 
 * Summary: Kusto Data Client: query Azure Data Explorer and Microsoft Fabric Eventhouse with KQL
-* Version: 6.0.6
+* Version: 7.0.0
 * Pypi: https://pypi.org/project/azure-kusto-data/
 * Homepage: None
 * Author: Microsoft Corporation Microsoft Corporation <kustalk@microsoft.com>
@@ -509,7 +509,7 @@ No trust data is available
 ### `requests`
 
 * Summary: Python HTTP for Humans.
-* Version: 2.32.4
+* Version: 2.34.2
 * Pypi: https://pypi.org/project/requests/
 * Homepage: None
 * Author: Kenneth Reitz <me@kennethreitz.org>

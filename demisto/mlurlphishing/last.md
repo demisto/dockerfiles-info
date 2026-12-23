@@ -1,9 +1,9 @@
-# `demisto/mlurlphishing:1.0.0.16159732`
+# `demisto/mlurlphishing:1.0.0.16184205`
 
 ## Docker Metadata
-- Image Size: 493.15 MB
-- Image ID: `sha256:98124f5149d0a7b32d45786e5d0c5af7dd873c583c4ef3c6cc20ddddcdd4dea8`
-- Created: `2026-12-22T04:34:07.187282289Z`
+- Image Size: 493.14 MB
+- Image ID: `sha256:d86f6e37be2d58c5605b6a1299b44b6d6ec99c05d6a72205421e376d55cc6a1b`
+- Created: `2026-12-22T16:33:28.809600087Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/mlurlphishing:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/mlurlphishing:1.0.0.16184205`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163700`
+  - `org.opencontainers.image.revision:b6af3faedff722e59dc830ba57d85bf179675998`
+  - `org.opencontainers.image.version:1.0.0.16184205`
+  - `panw.builtby.pipeline:16194376`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

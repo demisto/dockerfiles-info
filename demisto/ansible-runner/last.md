@@ -1,9 +1,9 @@
-# `demisto/ansible-runner:1.0.0.16159732`
+# `demisto/ansible-runner:1.0.0.16199151`
 
 ## Docker Metadata
 - Image Size: 288.20 MB
-- Image ID: `sha256:1551d9d21e667238169f3dec898bdcf53f1addc404c59dde900f16edc01f1050`
-- Created: `2026-12-22T04:45:01.10950172Z`
+- Image ID: `sha256:58c0708c5df6f1cd96d48b7fd66b748b99a65c885b8c5343ab8e2e0b771f53d8`
+- Created: `2026-12-22T20:00:00.84581977Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/ansible-runner:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/ansible-runner:1.0.0.16199151`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163671`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201840`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

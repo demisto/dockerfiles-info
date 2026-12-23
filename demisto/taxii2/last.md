@@ -1,9 +1,9 @@
-# `demisto/taxii2:1.0.0.15655244`
+# `demisto/taxii2:1.0.0.16211938`
 
 ## Docker Metadata
-- Image Size: 92.94 MB
-- Image ID: `sha256:8f8a3c5a2642a5ff6f36042386783343af48b1d48fe3f85d1ab4efe4ba16b1dd`
-- Created: `2026-12-09T11:28:58.881993949Z`
+- Image Size: 82.11 MB
+- Image ID: `sha256:bff7b6e41808f77ea0a47ef1eaa1900522f3e0d08250b04631603b3ca87c1a75`
+- Created: `2026-12-23T03:45:25.991411763Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/taxii2:1.0.0.15655244`
+  - `DOCKER_IMAGE=demisto/taxii2:1.0.0.16211938`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:d582f50f1e3948db51693ed995f0fc6bf6e6a521`
-  - `org.opencontainers.image.version:1.0.0.15655244`
-  - `panw.builtby.pipeline:15661942`
+  - `org.opencontainers.image.revision:02f7f9a972ba6b27d44b3710f2e5127cd790b5a1`
+  - `org.opencontainers.image.version:1.0.0.16211938`
+  - `panw.builtby.pipeline:16212202`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -174,7 +174,7 @@ No trust data is available
 ### `pip`
 
 * Summary: The PyPA recommended tool for installing Python packages.
-* Version: 26.3
+* Version: 26.3.1
 * Pypi: https://pypi.org/project/pip/
 * Homepage: None
 * Author: The pip developers <distutils-sig@python.org>
@@ -218,7 +218,7 @@ No trust data is available
 ### `PyYAML`
 
 * Summary: YAML parser and emitter for Python
-* Version: 6.0.4
+* Version: 6.0.5
 * Pypi: https://pypi.org/project/PyYAML/
 * Homepage: https://pyyaml.org/
 * Author: Kirill Simonov xi@resolvent.net
@@ -448,7 +448,7 @@ No trust data is available
 * libyara10:amd64	4.5.2-1
 * libzstd1:amd64	1.5.7+dfsg-1+deb13u1
 * login	1:4.16.0-2+really2.41.5-0+deb13u1
-* login.defs	1:4.17.4-2+deb13u1
+* login.defs	1:4.17.5-0+deb13u1
 * mawk	1.3.4.20250131-1
 * mount	2.41.5-0+deb13u1
 * ncurses-base	6.5+20250216-2
@@ -456,7 +456,7 @@ No trust data is available
 * netbase	6.5
 * openssl	3.5.10-1~deb13u1
 * openssl-provider-legacy	3.5.10-1~deb13u1
-* passwd	1:4.17.4-2+deb13u1
+* passwd	1:4.17.5-0+deb13u1
 * perl-base	5.40.1-6+deb13u1
 * procps	2:4.0.4-9
 * readline-common	8.2-6

@@ -1,9 +1,9 @@
-# `demisto/office-utils:2.0.0.16159732`
+# `demisto/office-utils:2.0.0.16184205`
 
 ## Docker Metadata
 - Image Size: 387.14 MB
-- Image ID: `sha256:96297c9be92d07c83b392f6c621cd4e2922fe67174de90611fe1ae4b07446810`
-- Created: `2026-12-22T04:42:58.306143905Z`
+- Image ID: `sha256:4345a77576308f1e8276bf5c2353711368e1a0a1fb482d6f51ca7ccbc6cecb33`
+- Created: `2026-12-22T16:33:47.066697347Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/office-utils:2.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/office-utils:2.0.0.16184205`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:2.0.0.16159732`
-  - `panw.builtby.pipeline:16163702`
+  - `org.opencontainers.image.revision:b6af3faedff722e59dc830ba57d85bf179675998`
+  - `org.opencontainers.image.version:2.0.0.16184205`
+  - `panw.builtby.pipeline:16194379`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

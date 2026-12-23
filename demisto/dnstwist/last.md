@@ -1,9 +1,9 @@
-# `demisto/dnstwist:1.0.0.16131418`
+# `demisto/dnstwist:1.0.0.16199151`
 
 ## Docker Metadata
 - Image Size: 38.46 MB
-- Image ID: `sha256:400bc9b9aa9e005b171e1813da927c0a898c4e1accd187492c3640c9a61c9339`
-- Created: `2026-12-21T16:26:41.688109244Z`
+- Image ID: `sha256:c77894536beab96ada698865e3c7ddc5f4b7cd8cf33d9a7d4a64808dde7859c0`
+- Created: `2026-12-22T19:56:49.625865485Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/dnstwist:1.0.0.16131418`
+  - `DOCKER_IMAGE=demisto/dnstwist:1.0.0.16199151`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
-  - `org.opencontainers.image.version:1.0.0.16131418`
-  - `panw.builtby.pipeline:16144341`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201835`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

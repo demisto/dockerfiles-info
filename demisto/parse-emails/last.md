@@ -1,9 +1,9 @@
-# `demisto/parse-emails:0.2.2.16131418`
+# `demisto/parse-emails:0.2.2.16172561`
 
 ## Docker Metadata
 - Image Size: 70.14 MB
-- Image ID: `sha256:1dc3fe09088745a9b96f0998a08b2cef0c6fa1b91826c95a04c9321b962c83b5`
-- Created: `2026-12-21T16:25:52.550753313Z`
+- Image ID: `sha256:b9b2ba26778c329822f6a5f2d8ff68ff1bfa922bb1f068987eaf652e70cfe372`
+- Created: `2026-12-22T10:35:25.345529829Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/parse-emails:0.2.2.16131418`
+  - `DOCKER_IMAGE=demisto/parse-emails:0.2.2.16172561`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
-  - `org.opencontainers.image.version:0.2.2.16131418`
-  - `panw.builtby.pipeline:16144412`
+  - `org.opencontainers.image.revision:726362c36dad09794339b816ab075993b382a4b6`
+  - `org.opencontainers.image.version:0.2.2.16172561`
+  - `panw.builtby.pipeline:16176160`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

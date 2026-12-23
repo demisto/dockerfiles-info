@@ -1,9 +1,9 @@
-# `demisto/ml:1.0.0.16159732`
+# `demisto/ml:1.0.0.16199151`
 
 ## Docker Metadata
-- Image Size: 1042.76 MB
-- Image ID: `sha256:04c759c0dcb10bdbbfec2f0d526dfac8360de609003abc8c7e7e8f3ebc8abaef`
-- Created: `2026-12-22T04:41:21.702563838Z`
+- Image Size: 1043.66 MB
+- Image ID: `sha256:664661a1fe85431ee375e238b56881c719c26775795cd6e1f824cb4f8567a8c1`
+- Created: `2026-12-22T20:01:56.561409782Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/ml:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/ml:1.0.0.16199151`
   - `HF_HOME=/ml/.cache`
   - `NLTK_DATA=/ml/nltk_data`
   - `MPLCONFIGDIR=/ml/matplotlib`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163707`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:1.0.0.16199151`
+  - `panw.builtby.pipeline:16201834`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -224,7 +224,7 @@ No trust data is available
 ### `filelock`
 
 * Summary: A platform independent file lock.
-* Version: 4.6.2
+* Version: 4.7.0
 * Pypi: https://pypi.org/project/filelock/
 * Homepage: None
 * Author: None
@@ -550,11 +550,10 @@ No trust data is available
 ### `pandas`
 
 * Summary: Powerful data structures for data analysis, time series, and statistics
-* Version: 2.3.3
+* Version: 3.1.2
 * Pypi: https://pypi.org/project/pandas/
 * Homepage: None
 * Author: The Pandas Development Team <pandas-dev@python.org>
-* License: BSD 3-Clause License
 
 ### `pillow`
 
@@ -594,7 +593,7 @@ No trust data is available
 ### `protobuf`
 
 * Summary: None
-* Version: 7.37.0
+* Version: 7.37.1
 * Pypi: https://pypi.org/project/protobuf/
 * Homepage: https://developers.google.com/protocol-buffers/
 * Author: protobuf@googlegroups.com protobuf@googlegroups.com
@@ -672,7 +671,7 @@ No trust data is available
 ### `pytz`
 
 * Summary: World timezone definitions, modern and historical
-* Version: 2025.2
+* Version: 2026.6
 * Pypi: https://pypi.org/project/pytz/
 * Homepage: http://pythonhosted.org/pytz
 * Author: Stuart Bishop stuart@stuartbishop.net
@@ -962,7 +961,7 @@ No trust data is available
 ### `tzdata`
 
 * Summary: Provider of IANA time zone data
-* Version: 2025.2
+* Version: 2026.6
 * Pypi: https://pypi.org/project/tzdata/
 * Homepage: https://github.com/python/tzdata
 * Author: Python Software Foundation datetime-sig@python.org

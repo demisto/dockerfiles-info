@@ -1,9 +1,9 @@
-# `demisto/genericsql:1.2.0.16159732`
+# `demisto/genericsql:1.2.0.16184205`
 
 ## Docker Metadata
-- Image Size: 301.92 MB
-- Image ID: `sha256:8fb54eb11fd49b4ead86d309b4d3bc05fbf34a628a8b4ac7b73a7a5e164c7936`
-- Created: `2026-12-22T04:46:09.092596774Z`
+- Image Size: 301.82 MB
+- Image ID: `sha256:2e2d4829c7e2ad34bb3133e312803bb7c656b13779e038aeabede2454dfd0793`
+- Created: `2026-12-22T16:27:50.596204682Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/genericsql:1.2.0.16159732`
+  - `DOCKER_IMAGE=demisto/genericsql:1.2.0.16184205`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.2.0.16159732`
-  - `panw.builtby.pipeline:16163693`
+  - `org.opencontainers.image.revision:b6af3faedff722e59dc830ba57d85bf179675998`
+  - `org.opencontainers.image.version:1.2.0.16184205`
+  - `panw.builtby.pipeline:16194389`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

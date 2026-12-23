@@ -1,9 +1,9 @@
-# `demisto/google-api-py3:1.0.0.16159732`
+# `demisto/google-api-py3:1.0.0.16184205`
 
 ## Docker Metadata
 - Image Size: 84.06 MB
-- Image ID: `sha256:c796d09f42ed47fe389d571d9ae8e55afe54d79662fd8ec9ad204722b8b3c0cb`
-- Created: `2026-12-22T04:43:57.331174008Z`
+- Image ID: `sha256:32e2490f9eda8c2374554d67e127334ec3d8cd59050838b19f0f45e31ca7b2e7`
+- Created: `2026-12-22T16:31:37.979016281Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/google-api-py3:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/google-api-py3:1.0.0.16184205`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163691`
+  - `org.opencontainers.image.revision:b6af3faedff722e59dc830ba57d85bf179675998`
+  - `org.opencontainers.image.version:1.0.0.16184205`
+  - `panw.builtby.pipeline:16194402`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

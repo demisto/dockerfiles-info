@@ -1,9 +1,9 @@
-# `demisto/xpanse-ml-ev2:1.0.0.16159732`
+# `demisto/xpanse-ml-ev2:1.0.0.16184205`
 
 ## Docker Metadata
-- Image Size: 188.65 MB
-- Image ID: `sha256:bbb8c24fea785460c99664330f52d89640969b45452d7c151cc85e20d026516d`
-- Created: `2026-12-22T04:48:11.792993116Z`
+- Image Size: 189.60 MB
+- Image ID: `sha256:dd55a3a3c99170b72b5fabcb21cde78d4ee83819d4c6e62126e3ca885afb3fa9`
+- Created: `2026-12-22T16:32:44.206306217Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/xpanse-ml-ev2:1.0.0.16159732`
+  - `DOCKER_IMAGE=demisto/xpanse-ml-ev2:1.0.0.16184205`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:1.0.0.16159732`
-  - `panw.builtby.pipeline:16163725`
+  - `org.opencontainers.image.revision:b6af3faedff722e59dc830ba57d85bf179675998`
+  - `org.opencontainers.image.version:1.0.0.16184205`
+  - `panw.builtby.pipeline:16194370`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 

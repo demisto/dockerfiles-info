@@ -1,9 +1,9 @@
-# `demisto/py3ews:5.6.0.16159732`
+# `demisto/py3ews:5.6.1.16199151`
 
 ## Docker Metadata
-- Image Size: 65.33 MB
-- Image ID: `sha256:9a3133401c9ecb57fb961bec984e63e65b1e6e376d7942c34648b943fd630c64`
-- Created: `2026-12-22T05:00:51.093240167Z`
+- Image Size: 64.87 MB
+- Image ID: `sha256:0012c6ed6a370f3fa8ce19856cf08d8e1614523062b67a21fbb45184a9ec0277`
+- Created: `2026-12-22T19:56:34.052346217Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/py3ews:5.6.0.16159732`
+  - `DOCKER_IMAGE=demisto/py3ews:5.6.1.16199151`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1028d322f0335e305e868c39ed4048e57109d43e`
-  - `org.opencontainers.image.version:5.6.0.16159732`
-  - `panw.builtby.pipeline:16163736`
+  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
+  - `org.opencontainers.image.version:5.6.1.16199151`
+  - `panw.builtby.pipeline:16201817`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -162,7 +162,7 @@ No trust data is available
 ### `exchangelib`
 
 * Summary: Client for Microsoft Exchange Web Services (EWS)
-* Version: 5.6.0
+* Version: 5.6.1
 * Pypi: https://pypi.org/project/exchangelib/
 * Homepage: None
 * Author: Erik Cederstrand <erik@cederstrand.dk>
@@ -223,7 +223,7 @@ No trust data is available
 ### `idna`
 
 * Summary: Internationalized Domain Names in Applications (IDNA)
-* Version: 3.21
+* Version: 3.22
 * Pypi: https://pypi.org/project/idna/
 * Homepage: None
 * Author: Kim Davies <kim+pypi@gumleaf.org>
@@ -507,7 +507,7 @@ No trust data is available
 ### `urllib3`
 
 * Summary: HTTP library with thread-safe connection pooling, file post, and more.
-* Version: 2.8.0
+* Version: 2.8.1
 * Pypi: https://pypi.org/project/urllib3/
 * Homepage: None
 * Author: Andrey Petrov <andrey.petrov@shazow.net>

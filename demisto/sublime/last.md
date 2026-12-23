@@ -1,9 +1,9 @@
-# `demisto/sublime:0.0.32.16131418`
+# `demisto/sublime:0.0.32.16172561`
 
 ## Docker Metadata
-- Image Size: 43.74 MB
-- Image ID: `sha256:c2f2a69e418f5ec0e12eaa01e1f395e89087fcc851da32ea7c8c9c4fcbbc27bb`
-- Created: `2026-12-21T16:39:24.868333322Z`
+- Image Size: 43.23 MB
+- Image ID: `sha256:e98fd558e5ad969185af3f7d6871159122e9f604583f318b3d29bd769bfa0948`
+- Created: `2026-12-22T10:34:22.958636737Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,13 +12,13 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/sublime:0.0.32.16131418`
+  - `DOCKER_IMAGE=demisto/sublime:0.0.32.16172561`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:1f843035efc9c19f4cec13c5d4aa889f121cd5a0`
-  - `org.opencontainers.image.version:0.0.32.16131418`
-  - `panw.builtby.pipeline:16144440`
+  - `org.opencontainers.image.revision:726362c36dad09794339b816ab075993b382a4b6`
+  - `org.opencontainers.image.version:0.0.32.16172561`
+  - `panw.builtby.pipeline:16176150`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -498,12 +498,12 @@ No trust data is available
 
 ## `OS Packages`
 
-* .python-rundeps-20261208.012857 noarch {.python-rundeps}
+* .python-rundeps-20261216.025244 noarch {.python-rundeps}
 * alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout}
 * alpine-keys-2.6-r0 x86_64 {alpine-keys}
 * alpine-release-3.25.1-r0 x86_64 {alpine-base}
-* apk-tools-3.0.13-r0 x86_64 {apk-tools}
+* apk-tools-3.0.14-r0 x86_64 {apk-tools}
 * busybox-1.38.0-r13 x86_64 {busybox}
 * busybox-binsh-1.38.0-r13 x86_64 {busybox}
 * ca-certificates-20261020-r0 x86_64 {ca-certificates}
@@ -512,7 +512,7 @@ No trust data is available
 * keyutils-libs-1.6.3-r4 x86_64 {keyutils}
 * krb5-conf-1.0-r2 x86_64 {krb5-conf}
 * krb5-libs-1.22.5-r0 x86_64 {krb5}
-* libapk-3.0.13-r0 x86_64 {apk-tools}
+* libapk-3.0.14-r0 x86_64 {apk-tools}
 * libbz2-1.0.8-r6 x86_64 {bzip2}
 * libcom_err-1.47.4-r0 x86_64 {e2fsprogs}
 * libcrypto3-3.5.10-r0 x86_64 {openssl}
