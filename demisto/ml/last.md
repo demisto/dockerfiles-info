@@ -1,9 +1,9 @@
-# `demisto/ml:1.0.0.16199151`
+# `demisto/ml:1.0.0.16221045`
 
 ## Docker Metadata
-- Image Size: 1043.66 MB
-- Image ID: `sha256:664661a1fe85431ee375e238b56881c719c26775795cd6e1f824cb4f8567a8c1`
-- Created: `2026-12-22T20:01:56.561409782Z`
+- Image Size: 1038.49 MB
+- Image ID: `sha256:7aa4de8ed66a9a96afa2559e5deaac396d31a0c54ef5b168f929d605b883fc4b`
+- Created: `2026-12-23T10:06:25.701045477Z`
 - Arch: `linux`/`amd64`
 - Command: `["python3"]`
 - Environment:
@@ -12,16 +12,16 @@
   - `GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305`
   - `PYTHON_VERSION=3.12.16`
   - `PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c`
-  - `DOCKER_IMAGE=demisto/ml:1.0.0.16199151`
+  - `DOCKER_IMAGE=demisto/ml:1.0.0.16221045`
   - `HF_HOME=/ml/.cache`
   - `NLTK_DATA=/ml/nltk_data`
   - `MPLCONFIGDIR=/ml/matplotlib`
 - Labels:
   - `io.buildah.version:1.37.5`
   - `org.opencontainers.image.authors:Demisto <containers@demisto.com>`
-  - `org.opencontainers.image.revision:a29ba891a3683808b5db9d88dd1b6855201cc463`
-  - `org.opencontainers.image.version:1.0.0.16199151`
-  - `panw.builtby.pipeline:16201834`
+  - `org.opencontainers.image.revision:9dd7847088255a1c0d192b209b1abc07f6025275`
+  - `org.opencontainers.image.version:1.0.0.16221045`
+  - `panw.builtby.pipeline:16223040`
   - `panw.builtby.project:xdr/cortex-content/dockerfiles`
   - `panw.builtby.template:build-scan-publish`
 
@@ -524,7 +524,7 @@ No trust data is available
 ### `onnx`
 
 * Summary: Open Neural Network Exchange
-* Version: 1.23.2
+* Version: 1.24.0
 * Pypi: https://pypi.org/project/onnx/
 * Homepage: None
 * Author: ONNX Contributors <onnx-technical-discuss@lists.lfaidata.foundation>
